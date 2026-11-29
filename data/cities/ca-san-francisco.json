@@ -1,0 +1,725 @@
+{
+  "slug": "ca-san-francisco",
+  "city": "San Francisco",
+  "citySlug": "san-francisco",
+  "state": "CA",
+  "stateName": "California",
+  "focus": "City of San Francisco — Mission Bay, North Beach, Nob Hill, Polk Gulch, the Marina, Pacific Heights, the Castro, Noe Valley, Bernal Heights, the Mission, West Portal, Lakeshore and the Outer Richmond — plus mobile notaries who travel across San Francisco and the Bay Area",
+  "lastUpdated": "2026-11-28",
+  "intro": "After work in San Francisco, the realistic notary options are mobile notaries who come to you and UPS Stores that post weekend notary hours. This first San Francisco page lists 7 mobile notaries whose own websites publish 24-hour, evening, or weekend service — five list hospital or care-facility visits and three of those also list jail visits — plus 12 UPS Store locations in city neighborhoods whose official notary pages post both Saturday and Sunday notary hours. Only 7 of those stores post weekday notary hours past 6:00 PM, so evenings are mostly a mobile-notary job. It is not a complete inventory: ten more UPS Stores in the city post weekday-only or no-Sunday notary hours and are not listed here, and independent shops in the Sunset, Richmond and Excelsior are covered only through the mobile services that list them. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+  "listings": [
+    {
+      "name": "SF Notary Near Me",
+      "area": "San Francisco, Alameda, San Mateo, Contra Costa and Marin counties (mobile)",
+      "address": null,
+      "phone": "(415) 236-3652",
+      "website": "https://sfnotarynearme.com/",
+      "bookingUrl": "https://sfnotarynearme.com/",
+      "hours": {
+        "monday": "9:00 AM–10:00 PM",
+        "tuesday": "9:00 AM–10:00 PM",
+        "wednesday": "9:00 AM–10:00 PM",
+        "thursday": "9:00 AM–10:00 PM",
+        "friday": "9:00 AM–10:00 PM",
+        "saturday": "10:00 AM–6:00 PM",
+        "sunday": "10:00 AM–6:00 PM",
+        "notes": "Hours as published on the business’s home page: Monday–Friday 9:00 AM–10:00 PM, Saturday and Sunday 10:00 AM–6:00 PM. The site recommends its online booking platform."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary that comes to you. Hospital, jail and remote online notarization are not mentioned on the page we checked.",
+      "feeNotes": "As listed on 2026-11-28: $15 per acknowledgment or jurat signature; travel fee $45 in San Francisco County ($55–$65 elsewhere); evenings (4 p.m. to 10 p.m.) add $25; Saturday and Sunday add $35.",
+      "sources": [
+        {
+          "label": "SF Notary Near Me home page (hours, pricing, service area)",
+          "url": "https://sfnotarynearme.com/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Mission Doc Prep — notary and mobile notary",
+      "area": "Mission District office (2492 Mission St) plus mobile service across San Francisco, the Peninsula and the Bay Area",
+      "address": "2492 Mission St, San Francisco, CA 94110",
+      "phone": "(415) 206-1697",
+      "website": "https://missiondocprep.com/notary-public/",
+      "bookingUrl": "https://missiondocprep.com/notary-public/",
+      "hours": {
+        "monday": "8:00 AM–8:00 PM (mobile)",
+        "tuesday": "8:00 AM–8:00 PM (mobile)",
+        "wednesday": "8:00 AM–8:00 PM (mobile)",
+        "thursday": "8:00 AM–8:00 PM (mobile)",
+        "friday": "8:00 AM–8:00 PM (mobile)",
+        "saturday": "8:00 AM–8:00 PM (mobile)",
+        "sunday": "8:00 AM–8:00 PM (mobile)",
+        "notes": "The notary page publishes mobile notary service 8:00 AM–8:00 PM every day. In-office hours on the same page: Monday–Friday 8:00 AM–6:00 PM, Saturday 11:00 AM–12:00 PM, Sunday closed. The page also says after-hours, evening, weekend and Sunday appointments are available for an additional convenience fee."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "The page lists mobile visits to homes, offices, hospitals and care facilities. Walk-ins are welcome at the Mission St office, but the page recommends calling ahead. Text/WhatsApp line listed: (510) 333-1380. Jail visits are not offered on the page, so the hospital/jail flag reflects hospital visits only.",
+      "feeNotes": "As listed on 2026-11-28: $15.00 per signature notarized. Mobile and after-hours convenience fees are not published as fixed amounts.",
+      "sources": [
+        {
+          "label": "Mission Doc Prep notary public page",
+          "url": "https://missiondocprep.com/notary-public/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Mobile Notary Co-op",
+      "area": "San Francisco and Bay Area counties (mobile)",
+      "address": null,
+      "phone": "(510) 859-3083",
+      "website": "https://www.mobilenotarycoop.com/",
+      "bookingUrl": "https://www.mobilenotarycoop.com/",
+      "hours": {
+        "monday": "Mobile 24/7 by appointment",
+        "tuesday": "Mobile 24/7 by appointment",
+        "wednesday": "Mobile 24/7 by appointment",
+        "thursday": "Mobile 24/7 by appointment",
+        "friday": "Mobile 24/7 by appointment",
+        "saturday": "Mobile 24/7 by appointment",
+        "sunday": "Mobile 24/7 by appointment",
+        "notes": "The home page says it provides “24 hours, 7 days a week” mobile notary and document signing at a location of your choice. Book online or by phone."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "The page lists hospitals and care facilities among the clients it serves, and San Francisco County in its mobile service area. Jail visits are not mentioned, so the hospital/jail flag reflects hospital visits only.",
+      "feeNotes": "No fee published on the page we checked.",
+      "sources": [
+        {
+          "label": "Mobile Notary Co-op home page",
+          "url": "https://www.mobilenotarycoop.com/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "LDE Ink Notary Services",
+      "area": "San Francisco, San Mateo, Alameda, Contra Costa and Solano counties (mobile)",
+      "address": null,
+      "phone": "(415) 214-5684",
+      "website": "https://www.ldeinknotary.com/",
+      "bookingUrl": "https://www.ldeinknotary.com/",
+      "hours": {
+        "monday": "Mobile by appointment, 7 days",
+        "tuesday": "Mobile by appointment, 7 days",
+        "wednesday": "Mobile by appointment, 7 days",
+        "thursday": "Mobile by appointment, 7 days",
+        "friday": "Mobile by appointment, 7 days",
+        "saturday": "Mobile by appointment, 7 days",
+        "sunday": "Mobile by appointment, 7 days",
+        "notes": "The home page says it is available 7 days a week with flexible scheduling “including evenings and weekends.” No clock hours are published."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "The home page lists hospital signings (hospitals, care facilities and hospice) and jail signings at correctional facilities across the Bay Area. Call, text, email or book online.",
+      "feeNotes": "No fee published on the page we checked.",
+      "sources": [
+        {
+          "label": "LDE Ink Notary Services home page",
+          "url": "https://www.ldeinknotary.com/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Bay Area Notary",
+      "area": "San Francisco and much of the Bay Area (mobile)",
+      "address": null,
+      "phone": "(510) 409-1334",
+      "website": "https://www.bayareanotary.com/",
+      "bookingUrl": "https://www.bayareanotary.com/work/services/",
+      "hours": {
+        "monday": "Mobile, 24 hours based on availability",
+        "tuesday": "Mobile, 24 hours based on availability",
+        "wednesday": "Mobile, 24 hours based on availability",
+        "thursday": "Mobile, 24 hours based on availability",
+        "friday": "Mobile, 24 hours based on availability",
+        "saturday": "Mobile, 24 hours based on availability",
+        "sunday": "Mobile, 24 hours based on availability",
+        "notes": "The services page says: “Our notaries are available 24 hours based upon availability.” San Francisco is in the published service-area list."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "The services page lists hospitals, senior living facilities, homes, offices, airports and jail facilities among the places it travels to.",
+      "feeNotes": "No fee published; the page says to contact it to confirm availability and rates.",
+      "sources": [
+        {
+          "label": "Bay Area Notary services page",
+          "url": "https://www.bayareanotary.com/work/services/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Seven Stars Notary & Document Services",
+      "area": "Sunset / Richmond, with mobile service within San Francisco and the Bay Area",
+      "address": null,
+      "phone": "(415) 425-6010",
+      "website": "https://www.sevenstarsnotary.com/",
+      "bookingUrl": "https://www.sevenstarsnotary.com/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The page’s fee table lists standard hours as 9am–5pm and an after-hours option for an additional fee; it says to contact the business for availability outside the normal hours. Weekend availability is not stated."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": false,
+        "sunday": false,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Mobile and in-office notarization. The fee table includes hospital and jail/detention facility visits.",
+      "feeNotes": "As listed on 2026-11-28: $15 per signature; mobile service within San Francisco $45.00 during standard hours (9am–5pm); after hours add $35.00; hospitals add $25.00; jail/detention facility add $80.00.",
+      "sources": [
+        {
+          "label": "Seven Stars Notary home page (rates and booking)",
+          "url": "https://www.sevenstarsnotary.com/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "SF Mobile Notary (OrderNotary)",
+      "area": "San Francisco (mobile; Kearny St mailing address)",
+      "address": null,
+      "phone": "(415) 505-5046",
+      "website": "https://ordernotary.com/",
+      "bookingUrl": "https://ordernotary.com/",
+      "hours": {
+        "monday": "Mobile 24/7 — call or text first",
+        "tuesday": "Mobile 24/7 — call or text first",
+        "wednesday": "Mobile 24/7 — call or text first",
+        "thursday": "Mobile 24/7 — call or text first",
+        "friday": "Mobile 24/7 — call or text first",
+        "saturday": "Mobile 24/7 — call or text first",
+        "sunday": "Mobile 24/7 — call or text first",
+        "notes": "The page says “I AM OPEN 24/7 – PREMIUM FEES APPLY AFTER 8PM-8AM” and asks clients to call or text about an hour ahead, including for walk-ins."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Mostly mobile. The page lists 9 Kearny Street #400, San Francisco, as a contact address. Hospital, jail and remote online notarization are not mentioned.",
+      "feeNotes": "As listed on 2026-11-28: $15 per notarization; San Francisco mobile fee $49 (inner), $79 (mid) or $99 (outer); 8pm–8am premium fee $50–$175.",
+      "sources": [
+        {
+          "label": "OrderNotary home page (hours and fees)",
+          "url": "https://ordernotary.com/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store (1225 4th Street)",
+      "area": "Mission Bay · 4th St (walk-in)",
+      "address": "1225 4th Street, San Francisco, CA 94158",
+      "phone": "(415) 896-4685",
+      "website": "https://locations.theupsstore.com/ca/san-francisco/1225-4th-street/notary",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-francisco/1225-4th-street/notary",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–5:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. Store hours are longer on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM–3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/1225-4th-street/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/1225-4th-street"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store (1288 Columbus Ave)",
+      "area": "North Beach / Fisherman’s Wharf · Columbus Ave (walk-in)",
+      "address": "1288 Columbus Ave, San Francisco, CA 94133",
+      "phone": "(415) 885-7177",
+      "website": "https://locations.theupsstore.com/ca/san-francisco/1288-columbus-ave/notary",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-francisco/1288-columbus-ave/notary",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. Store hours are longer on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM–3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/1288-columbus-ave/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/1288-columbus-ave"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store (1559 Sloat Blvd)",
+      "area": "Lakeshore · Sloat Blvd (walk-in)",
+      "address": "1559 Sloat Blvd, Ste B, San Francisco, CA 94132",
+      "phone": "(415) 681-4877",
+      "website": "https://locations.theupsstore.com/ca/san-francisco/1559-sloat-blvd/notary",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-francisco/1559-sloat-blvd/notary",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. Store hours are longer on some days. Holiday hours can differ; the store page lists December 24 as 8:30 AM–3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/1559-sloat-blvd/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/1559-sloat-blvd"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store (1819 Polk St)",
+      "area": "Polk Gulch / Nob Hill · Polk St (walk-in)",
+      "address": "1819 Polk St, San Francisco, CA 94109",
+      "phone": "(415) 441-4954",
+      "website": "https://locations.theupsstore.com/ca/san-francisco/1819-polk-st/notary",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-francisco/1819-polk-st/notary",
+      "hours": {
+        "monday": "10:00 AM–7:00 PM",
+        "tuesday": "10:00 AM–7:00 PM",
+        "wednesday": "10:00 AM–7:00 PM",
+        "thursday": "10:00 AM–7:00 PM",
+        "friday": "10:00 AM–7:00 PM",
+        "saturday": "12:00 PM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. Store hours are longer on some days. Holiday hours can differ; the store page lists December 24 as 9:00 AM–3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/1819-polk-st/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/1819-polk-st"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store (2269 Chestnut St)",
+      "area": "Marina · Chestnut St (walk-in)",
+      "address": "2269 Chestnut St, San Francisco, CA 94123",
+      "phone": "(415) 922-4500",
+      "website": "https://locations.theupsstore.com/ca/san-francisco/2269-chestnut-st/notary",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-francisco/2269-chestnut-st/notary",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–5:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. Store hours are longer on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM–3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/2269-chestnut-st/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/2269-chestnut-st"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store (236 West Portal Ave)",
+      "area": "West Portal · West Portal Ave (walk-in)",
+      "address": "236 West Portal Ave, San Francisco, CA 94127",
+      "phone": "(415) 665-5085",
+      "website": "https://locations.theupsstore.com/ca/san-francisco/236-west-portal-ave/notary",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-francisco/236-west-portal-ave/notary",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. Store hours are longer on some days. Holiday hours can differ; the store page lists December 24 as 8:30 AM–3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/236-west-portal-ave/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/236-west-portal-ave"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store (2370 Market St)",
+      "area": "Castro · Market St (walk-in)",
+      "address": "2370 Market St, Suite 103, San Francisco, CA 94114",
+      "phone": "(415) 431-0121",
+      "website": "https://locations.theupsstore.com/ca/san-francisco/2370-market-st/notary",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-francisco/2370-market-st/notary",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–5:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. Store hours are longer on some days. Holiday hours can differ; the store page lists December 24 as 9:00 AM–3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/2370-market-st/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/2370-market-st"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store (2443 Fillmore St)",
+      "area": "Pacific Heights · Fillmore St (walk-in)",
+      "address": "2443 Fillmore St, San Francisco, CA 94115",
+      "phone": "(415) 922-6245",
+      "website": "https://locations.theupsstore.com/ca/san-francisco/2443-fillmore-st/notary",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-francisco/2443-fillmore-st/notary",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. Store hours are longer on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM–3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/2443-fillmore-st/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/2443-fillmore-st"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store (4104 24th St)",
+      "area": "Noe Valley · 24th St (walk-in)",
+      "address": "4104 24th St, San Francisco, CA 94114",
+      "phone": "(415) 824-3200",
+      "website": "https://locations.theupsstore.com/ca/san-francisco/4104-24th-st/notary",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-francisco/4104-24th-st/notary",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–5:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. Store hours are longer on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM–3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/4104-24th-st/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/4104-24th-st"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store (5758 Geary Blvd)",
+      "area": "Outer Richmond · Geary Blvd (walk-in)",
+      "address": "5758 Geary Blvd, San Francisco, CA 94121",
+      "phone": "(415) 750-3738",
+      "website": "https://locations.theupsstore.com/ca/san-francisco/5758-geary-blvd/notary",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-francisco/5758-geary-blvd/notary",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. Store hours are longer on some days. Holiday hours can differ; the store page lists December 24 as 8:30 AM–3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/5758-geary-blvd/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/5758-geary-blvd"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store (60 29th St)",
+      "area": "Bernal Heights / Mission · 29th St (walk-in)",
+      "address": "60 29th St, San Francisco, CA 94110",
+      "phone": "(415) 550-6488",
+      "website": "https://locations.theupsstore.com/ca/san-francisco/60-29th-st/notary",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-francisco/60-29th-st/notary",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. Store hours are longer on some days. Holiday hours can differ; the store page lists December 24 as 8:30 AM–3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/60-29th-st/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/60-29th-st"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store (950 Mason St)",
+      "area": "Nob Hill · Mason St (walk-in)",
+      "address": "950 Mason St, San Francisco, CA 94108",
+      "phone": "(415) 402-0910",
+      "website": "https://locations.theupsstore.com/ca/san-francisco/950-mason-st/notary",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-francisco/950-mason-st/notary",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "8:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. Store hours are longer on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM–3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/950-mason-st/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/ca/san-francisco/950-mason-st"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    }
+  ]
+}
