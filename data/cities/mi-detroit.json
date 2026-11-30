@@ -1,0 +1,698 @@
+{
+  "slug": "mi-detroit",
+  "city": "Detroit",
+  "citySlug": "detroit",
+  "state": "MI",
+  "stateName": "Michigan",
+  "focus": "Detroit — Rivertown, Northwest Detroit and the East Side — plus UPS Stores in Dearborn, Dearborn Heights, Ferndale, Oak Park, Royal Oak, Southfield, Eastpointe and Madison Heights, and mobile notaries who travel across Detroit and Wayne, Oakland and Macomb counties",
+  "lastUpdated": "2026-11-29",
+  "intro": "After work in Detroit, the realistic notary options are mobile notaries who come to you and UPS Stores that post weekend notary hours. This first Detroit page lists 5 mobile notaries whose own websites publish 24/7, evening, after-hours or weekend service — all five list hospital or care-facility visits, three also list jail visits, and two publish 24/7 availability — plus 13 UPS Store locations whose official notary pages post both Saturday and Sunday notary hours: 3 inside the city and 10 in the suburbs just past the city line. 10 of those stores post weekday notary hours past 6:00 PM. It is not a complete inventory: Downtown and Midtown UPS Stores that post no Sunday notary hours are not listed, and banks, currency exchanges and independent shops are not covered. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+  "listings": [
+    {
+      "name": "Signed and Sorted",
+      "area": "Detroit, Wayne County and Oakland County (mobile; based in Southfield)",
+      "address": null,
+      "phone": "(248) 975-7129",
+      "website": "https://signedandsorted.com/mobile-notary-detroit-mi/",
+      "bookingUrl": "https://signedandsorted.com/mobile-notary-detroit-mi/",
+      "hours": {
+        "monday": "Mobile 24/7",
+        "tuesday": "Mobile 24/7",
+        "wednesday": "Mobile 24/7",
+        "thursday": "Mobile 24/7",
+        "friday": "Mobile 24/7",
+        "saturday": "Mobile 24/7",
+        "sunday": "Mobile 24/7",
+        "notes": "The Detroit page says it is “Available 24/7, including evenings, weekends and holidays.” Call or book online."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "The Detroit page lists bedside hospital visits and jail and detention-center signings (call first so the visit fits the facility’s rules), and travel across Downtown, Midtown, Corktown, New Center and the neighborhoods, plus Dearborn, Hamtramck and the Grosse Pointes. The same page says it also offers remote online notarization.",
+      "feeNotes": "No fee published on the page we checked.",
+      "sources": [
+        {
+          "label": "Signed and Sorted Detroit mobile notary page",
+          "url": "https://signedandsorted.com/mobile-notary-detroit-mi/"
+        },
+        {
+          "label": "Signed and Sorted Wayne County page",
+          "url": "https://signedandsorted.com/mobile-notary-wayne-county-mi/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Rai’s Mobile Notary",
+      "area": "City of Detroit and Metro Detroit — Wayne, Oakland and Macomb counties (mobile)",
+      "address": null,
+      "phone": "1-800-766-5146",
+      "website": "https://www.raismobilenotary.com/notary-services-mobile-notary/mi-michigan/detroit",
+      "bookingUrl": "https://www.raismobilenotary.com/notary-services-mobile-notary/mi-michigan/detroit",
+      "hours": {
+        "monday": "Mobile 24/7",
+        "tuesday": "Mobile 24/7",
+        "wednesday": "Mobile 24/7",
+        "thursday": "Mobile 24/7",
+        "friday": "Mobile 24/7",
+        "saturday": "Mobile 24/7",
+        "sunday": "Mobile 24/7",
+        "notes": "The Detroit page lists hours as “24/7, including weekends and holidays,” subject to notary availability, with typical arrival about an hour after confirmation."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "A national mobile-notary booking service with a Detroit page. It lists hospital, nursing-home and hospice visits (DMC, Henry Ford, Ascension and Beaumont are named) and jail visits including the Wayne County Jail, with the visit approved in advance. Booking is by phone or the online form.",
+      "feeNotes": "The page says it quotes one flat price (the notarial fee plus travel) before dispatch, with no added charge for nights, weekends or holidays. No dollar amounts are published.",
+      "sources": [
+        {
+          "label": "Rai’s Mobile Notary Detroit page",
+          "url": "https://www.raismobilenotary.com/notary-services-mobile-notary/mi-michigan/detroit"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Exemplary Notary Services",
+      "area": "Detroit, Dearborn, Grosse Pointe, St. Clair Shores and Eastpointe (mobile)",
+      "address": null,
+      "phone": "(313) 744-1039",
+      "website": "https://exemplarynotary.com/mobile-notary-detroit-mi",
+      "bookingUrl": "https://exemplarynotary.com/mobile-notary-detroit-mi",
+      "hours": {
+        "monday": "Mobile by appointment",
+        "tuesday": "Mobile by appointment",
+        "wednesday": "Mobile by appointment",
+        "thursday": "Mobile by appointment",
+        "friday": "Mobile by appointment",
+        "saturday": "Mobile by appointment",
+        "sunday": "Mobile by appointment",
+        "notes": "No clock hours are published. The Detroit page says the notary comes to you “days, evenings, and weekends,” with same-day and after-hours appointments."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Detroit-based mobile notary. The page lists hospital and bedside signings across Detroit and assisted-living and memory-care visits. Jail visits and remote online notarization are not mentioned.",
+      "feeNotes": "No fee published on the page we checked.",
+      "sources": [
+        {
+          "label": "Exemplary Notary Detroit page",
+          "url": "https://exemplarynotary.com/mobile-notary-detroit-mi"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Amanah Mobile Notary",
+      "area": "Detroit, Dearborn, Livonia, Southfield, Canton, Westland, Taylor, Romulus and Wayne County (mobile)",
+      "address": null,
+      "phone": "(313) 306-7297",
+      "website": "https://amanahmobilenotary.com/",
+      "bookingUrl": "https://amanahmobilenotary.com/contact/",
+      "hours": {
+        "monday": "Mobile by appointment",
+        "tuesday": "Mobile by appointment",
+        "wednesday": "Mobile by appointment",
+        "thursday": "Mobile by appointment",
+        "friday": "Mobile by appointment",
+        "saturday": "Mobile by appointment",
+        "sunday": "Mobile by appointment",
+        "notes": "No clock hours are published. The home page lists “Evening & weekend appointments.”"
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "The home page lists hospital and nursing-home signings and jail signings, and visits to homes, offices and agreed meeting places across Metro Detroit. Remote online notarization is not mentioned.",
+      "feeNotes": "The page mentions transparent pricing but publishes no dollar amounts.",
+      "sources": [
+        {
+          "label": "Amanah Mobile Notary home page",
+          "url": "https://amanahmobilenotary.com/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Malkiyah Mobile Notary",
+      "area": "Wayne, Oakland and Macomb counties, including Detroit, Dearborn, Southfield, Royal Oak, Ferndale and Warren (mobile)",
+      "address": null,
+      "phone": "(810) 337-8585",
+      "website": "https://malkiyahnotary.com/",
+      "bookingUrl": "https://malkiyahnotary.com/",
+      "hours": {
+        "monday": "By appointment",
+        "tuesday": "By appointment",
+        "wednesday": "By appointment",
+        "thursday": "By appointment",
+        "friday": "By appointment",
+        "saturday": "By appointment",
+        "sunday": "By appointment",
+        "notes": "The site’s business-hours section says “By appointment,” “Flexible scheduling” and “After-hours available.” Weekend days are not specifically mentioned."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": false,
+        "sunday": false,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "The home page lists visits to homes, offices, hospitals, nursing facilities and agreed public locations. Jail visits and remote online notarization are not mentioned.",
+      "feeNotes": "The FAQ says Michigan permits up to $10 per notarial act, plus an agreed travel fee and possible optional service fees, with the price given before you confirm. No travel-fee amounts are published.",
+      "sources": [
+        {
+          "label": "Malkiyah Mobile Notary home page",
+          "url": "https://malkiyahnotary.com/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store (269 Walker St)",
+      "area": "Rivertown / East Riverfront · Walker St (walk-in)",
+      "address": "269 Walker St, Detroit, MI 48207",
+      "phone": "(313) 392-6000",
+      "website": "https://locations.theupsstore.com/mi/detroit/269-walker-st/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mi/detroit/269-walker-st/notary",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "10:00 AM–6:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mi/detroit/269-walker-st/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mi/detroit/269-walker-st"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store (18701 Grand River)",
+      "area": "Northwest Detroit · Grand River Ave (walk-in)",
+      "address": "18701 Grand River, Detroit, MI 48223",
+      "phone": "(313) 659-0500",
+      "website": "https://locations.theupsstore.com/mi/detroit/18701-grand-river/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mi/detroit/18701-grand-river/notary",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mi/detroit/18701-grand-river/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mi/detroit/18701-grand-river"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store (7715 E Seven Mile Rd)",
+      "area": "East Side · E Seven Mile Rd (walk-in)",
+      "address": "7715 E Seven Mile Rd, Detroit, MI 48234",
+      "phone": "(313) 826-0403",
+      "website": "https://locations.theupsstore.com/mi/detroit/7715-e-seven-mile-rd/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mi/detroit/7715-e-seven-mile-rd/notary",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "10:00 AM–4:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mi/detroit/7715-e-seven-mile-rd/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mi/detroit/7715-e-seven-mile-rd"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store (3319 Greenfield Rd, Dearborn)",
+      "area": "Dearborn · Greenfield Rd (walk-in)",
+      "address": "3319 Greenfield Rd, Dearborn, MI 48120",
+      "phone": "(313) 336-6099",
+      "website": "https://locations.theupsstore.com/mi/dearborn/3319-greenfield-rd/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mi/dearborn/3319-greenfield-rd/notary",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "10:00 AM–2:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mi/dearborn/3319-greenfield-rd/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mi/dearborn/3319-greenfield-rd"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store (26300 Ford Rd, Dearborn Heights)",
+      "area": "Dearborn Heights · Ford Rd (walk-in)",
+      "address": "26300 Ford Rd, Dearborn Heights, MI 48127",
+      "phone": "(313) 563-5270",
+      "website": "https://locations.theupsstore.com/mi/dearborn-heights/26300-ford-rd/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mi/dearborn-heights/26300-ford-rd/notary",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "8:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mi/dearborn-heights/26300-ford-rd/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mi/dearborn-heights/26300-ford-rd"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store (23133 Woodward Ave, Ferndale)",
+      "area": "Ferndale · Woodward Ave (walk-in)",
+      "address": "23133 Woodward Ave, Ferndale, MI 48220",
+      "phone": "(248) 629-6226",
+      "website": "https://locations.theupsstore.com/mi/ferndale/23133-woodward-ave/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mi/ferndale/23133-woodward-ave/notary",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mi/ferndale/23133-woodward-ave/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mi/ferndale/23133-woodward-ave"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store (26142 Greenfield Rd, Oak Park)",
+      "area": "Oak Park · Greenfield Rd (walk-in)",
+      "address": "26142 Greenfield Rd, Oak Park, MI 48237",
+      "phone": "(248) 268-1499",
+      "website": "https://locations.theupsstore.com/mi/oak-park/26142-greenfield-rd/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mi/oak-park/26142-greenfield-rd/notary",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–4:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mi/oak-park/26142-greenfield-rd/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mi/oak-park/26142-greenfield-rd"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store (29488 Woodward Ave, Royal Oak)",
+      "area": "Royal Oak · Woodward Ave (walk-in)",
+      "address": "29488 Woodward Ave, Royal Oak, MI 48073",
+      "phone": "(248) 548-8178",
+      "website": "https://locations.theupsstore.com/mi/royal-oak/29488-woodward-ave/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mi/royal-oak/29488-woodward-ave/notary",
+      "hours": {
+        "monday": "10:00 AM–7:00 PM",
+        "tuesday": "10:00 AM–7:00 PM",
+        "wednesday": "10:00 AM–7:00 PM",
+        "thursday": "10:00 AM–7:00 PM",
+        "friday": "10:00 AM–7:00 PM",
+        "saturday": "10:00 AM–4:30 PM",
+        "sunday": "10:00 AM–2:30 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. Store hours are longer on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mi/royal-oak/29488-woodward-ave/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mi/royal-oak/29488-woodward-ave"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store (21321 Telegraph Road, Southfield)",
+      "area": "Southfield · Telegraph Rd (walk-in)",
+      "address": "21321 Telegraph Road, Southfield, MI 48033",
+      "phone": "(248) 546-7234",
+      "website": "https://locations.theupsstore.com/mi/southfield/21321-telegraph-road/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mi/southfield/21321-telegraph-road/notary",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "10:00 AM–5:00 PM",
+        "sunday": "10:00 AM–5:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mi/southfield/21321-telegraph-road/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mi/southfield/21321-telegraph-road"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store (29476 Northwestern Hwy, Southfield)",
+      "area": "Southfield · Northwestern Hwy (walk-in)",
+      "address": "29476 Northwestern Hwy, Southfield, MI 48034",
+      "phone": "(248) 352-6968",
+      "website": "https://locations.theupsstore.com/mi/southfield/29476-northwestern-hwy/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mi/southfield/29476-northwestern-hwy/notary",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mi/southfield/29476-northwestern-hwy/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mi/southfield/29476-northwestern-hwy"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store (19785 W 12 Mile Rd, Southfield)",
+      "area": "Southfield · W 12 Mile Rd (walk-in)",
+      "address": "19785 W 12 Mile Rd, Southfield, MI 48076",
+      "phone": "(248) 559-1690",
+      "website": "https://locations.theupsstore.com/mi/southfield/19785-w-12-mile-rd/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mi/southfield/19785-w-12-mile-rd/notary",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "10:30 AM–3:30 PM",
+        "sunday": "10:30 AM–3:30 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. Store hours are longer on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mi/southfield/19785-w-12-mile-rd/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mi/southfield/19785-w-12-mile-rd"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store (23205 Gratiot Ave, Eastpointe)",
+      "area": "Eastpointe · Gratiot Ave (walk-in)",
+      "address": "23205 Gratiot Ave, Eastpointe, MI 48021",
+      "phone": "(586) 779-5240",
+      "website": "https://locations.theupsstore.com/mi/eastpointe/23205-gratiot-ave/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mi/eastpointe/23205-gratiot-ave/notary",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "10:00 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. Store hours are longer on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mi/eastpointe/23205-gratiot-ave/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mi/eastpointe/23205-gratiot-ave"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store (28941 John R Road, Madison Heights)",
+      "area": "Madison Heights · John R Rd (walk-in)",
+      "address": "28941 John R Road, Madison Heights, MI 48071",
+      "phone": "(248) 206-7469",
+      "website": "https://locations.theupsstore.com/mi/madison-heights/28941-john-r-road/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mi/madison-heights/28941-john-r-road/notary",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mi/madison-heights/28941-john-r-road/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mi/madison-heights/28941-john-r-road"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    }
+  ]
+}
