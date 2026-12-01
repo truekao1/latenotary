@@ -1,0 +1,612 @@
+{
+  "slug": "wa-seattle",
+  "city": "Seattle",
+  "citySlug": "seattle",
+  "state": "WA",
+  "stateName": "Washington",
+  "focus": "Seattle — Downtown, Capitol Hill, South Lake Union, Lower Queen Anne, Interbay, Fremont, Wallingford, Ballard and West Seattle — plus mobile notaries who travel across Seattle, King County and Snohomish County",
+  "lastUpdated": "2026-11-30",
+  "intro": "After work in Seattle, the realistic notary options are mobile notaries who come to you and UPS Stores that post weekend notary hours. This first Seattle page lists 6 mobile notaries whose own websites publish evening, weekend, after-hours or by-appointment service — five list hospital or care-facility visits, two also list jail visits, and four offer remote online notarization — plus 10 UPS Store locations inside the city whose official notary pages post both Saturday and Sunday notary hours. 6 of those stores post weekday notary hours past 6:00 PM. It is not a complete inventory: UPS Stores without Sunday notary hours, suburban Eastside stores, banks and independent shops are not covered. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+  "listings": [
+    {
+      "name": "Anthony Moore, Notary Public",
+      "area": "Seattle and surrounding areas (mobile; based in Seattle 98106)",
+      "address": null,
+      "phone": "(309) 824-4683",
+      "website": "https://seanotary.com/",
+      "bookingUrl": "https://seanotary.com/",
+      "hours": {
+        "monday": "5:00 PM–10:00 PM",
+        "tuesday": "5:00 PM–10:00 PM",
+        "wednesday": "5:00 PM–10:00 PM",
+        "thursday": "5:00 PM–10:00 PM",
+        "friday": "5:00 PM–10:00 PM",
+        "saturday": "9:00 AM–10:00 PM",
+        "sunday": "9:00 AM–10:00 PM",
+        "notes": "The site lists typical availability as Monday–Friday 5:00–10:00 PM and Saturday–Sunday 9:00 AM–10:00 PM. Call, text, or use the form to book."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "Mobile notary who comes to your home, office, hospital, or another location you choose. The site also says remote online notarization is available for eligible documents.",
+      "feeNotes": "Fees as listed on 2026-11-30: $15 per in-person notarial act and $25 per remote online notarial act (Washington maximums), plus a flat travel fee of $50 in West Seattle, $75 elsewhere in Seattle, or $100 for the Lake Washington suburbs.",
+      "sources": [
+        {
+          "label": "Anthony Moore, Notary Public website",
+          "url": "https://seanotary.com/"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Julie – Notary Public",
+      "area": "Seattle and Snohomish County (mobile)",
+      "address": null,
+      "phone": "(425) 319-6502",
+      "website": "https://julie-notarypublic.org/seattle",
+      "bookingUrl": "https://julie-notarypublic.org/seattle",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "7:00 AM–7:00 PM",
+        "notes": "Business hours on the Seattle page: Monday–Friday 9 AM–7 PM, Saturday and Sunday 7 AM–7 PM. The page says evening and weekend appointments are offered."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "Travels to homes, offices, hospital rooms and skilled nursing facilities in Seattle; the page names UW Medical Center (Montlake and Northwest), Swedish Cherry Hill and Harborview. Remote online notarization is also offered. No jail visits are mentioned.",
+      "feeNotes": "No fee published on the page we checked.",
+      "sources": [
+        {
+          "label": "Julie – Notary Public Seattle page",
+          "url": "https://julie-notarypublic.org/seattle"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Alki Beach Notary",
+      "area": "All of Seattle plus nearby cities (mobile; based in West Seattle)",
+      "address": null,
+      "phone": "(206) 960-0787",
+      "website": "https://alkibeachnotary.com/mobile-notary-seattle/",
+      "bookingUrl": "https://alkibeachnotary.com/mobile-notary-seattle/",
+      "hours": {
+        "monday": "By appointment",
+        "tuesday": "By appointment",
+        "wednesday": "By appointment",
+        "thursday": "By appointment",
+        "friday": "By appointment",
+        "saturday": "By appointment",
+        "sunday": "By appointment",
+        "notes": "The Seattle page says: “7 days a week by appointment, including evenings, weekends and holidays.” Call or text to book."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Meets you at home, work, a coffee shop, or a hospital, rehab center, hospice or assisted-living facility anywhere in Seattle, plus Burien, White Center, Tukwila, Renton, Bellevue, Mercer Island, Kirkland and Shoreline. No jail visits are mentioned.",
+      "feeNotes": "Fees as listed on 2026-11-30: $15 per notarial act, travel $20 within West Seattle and from $40 elsewhere in Seattle, witnesses $50 each. The total is confirmed before the appointment.",
+      "sources": [
+        {
+          "label": "Alki Beach Notary Seattle page",
+          "url": "https://alkibeachnotary.com/mobile-notary-seattle/"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Hanes Notary",
+      "area": "King and Snohomish counties (mobile; based in Bothell)",
+      "address": null,
+      "phone": "(503) 798-6490",
+      "website": "https://hanesnotary.com/",
+      "bookingUrl": "https://hanesnotary.com/",
+      "hours": {
+        "monday": "9:00 AM–6:00 PM",
+        "tuesday": "9:00 AM–6:00 PM",
+        "wednesday": "9:00 AM–6:00 PM",
+        "thursday": "9:00 AM–6:00 PM",
+        "friday": "9:00 AM–6:00 PM",
+        "saturday": "After-hours by request",
+        "sunday": "After-hours by request",
+        "notes": "Standard hours are Monday–Friday 9 a.m.–6 p.m. Pacific. Evenings, weekends and holidays are available with an after-hours surcharge. The listed number is text only."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "Comes to homes, offices, hospitals, care facilities and other locations in King and Snohomish counties. The site lists bedside visits at hospitals and skilled nursing facilities and jail or correctional-facility visits with advance coordination. Remote online notarization through BlueNotary is also offered.",
+      "feeNotes": "Fees as listed on 2026-11-30: $15 per in-person notarial act plus travel from Bothell at $1.00/mile round trip ($35 minimum); remote online notarization $25 per act; after-hours (evenings, weekends, holidays) $30+; rush or same-day $35+; hospital, jail or correctional facility visit $50 plus travel.",
+      "sources": [
+        {
+          "label": "Hanes Notary website",
+          "url": "https://hanesnotary.com/"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "NotarizeRight",
+      "area": "King and Snohomish counties, including Seattle (mobile)",
+      "address": null,
+      "phone": "(425) 953-6229",
+      "website": "https://notarizeright.com/",
+      "bookingUrl": "https://notarizeright.com/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "No weekly hours are published. The site lists after-hours and emergency service and an after-hours fee for appointments before 8 a.m. or after 7 p.m. Weekend availability is not stated on the page; call or book online to confirm."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": false,
+        "sunday": false,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "The site lists hospital and nursing-home visits, jail and detention-center visits, and remote online notarization.",
+      "feeNotes": "Fees as listed on 2026-11-30: $15 per notarized signature (Washington State fee), mobile/travel fee from $25, after-hours or emergency fee +$50 before 8 a.m. or after 7 p.m.",
+      "sources": [
+        {
+          "label": "NotarizeRight website",
+          "url": "https://notarizeright.com/"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Jade’s Notary Service",
+      "area": "King County (mobile; based in Seattle)",
+      "address": null,
+      "phone": "(206) 535-4440",
+      "website": "https://jadesnotaryservice.com/",
+      "bookingUrl": "https://jadesnotaryservice.com/",
+      "hours": {
+        "monday": "Not available",
+        "tuesday": "Not available",
+        "wednesday": "Not available",
+        "thursday": "Not available",
+        "friday": "Not available",
+        "saturday": "By appointment",
+        "sunday": "By appointment",
+        "notes": "The site says mobile notary service is available on Saturdays and Sundays only. Call or email to book; it says replies come within 24 hours."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Weekend-only mobile notary who meets you at home or a location you choose anywhere in King County.",
+      "feeNotes": "Fees as listed on 2026-11-30: $15 per person per notarial act, $45 appointment/travel fee within Seattle, an additional $30 outside Seattle within King County, $50 per witness, and an additional $25 for appointments outside regular business hours.",
+      "sources": [
+        {
+          "label": "Jade’s Notary Service website",
+          "url": "https://jadesnotaryservice.com/"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store (1416 NW 46th St, Ballard)",
+      "area": "Ballard · 1416 NW 46th St (walk-in)",
+      "address": "1416 NW 46th St, Seattle, WA 98107",
+      "phone": "(206) 784-5514",
+      "website": "https://locations.theupsstore.com/wa/seattle/1416-nw-46th-st/notary",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/1416-nw-46th-st/notary",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:00 AM–7:00 PM",
+        "sunday": "10:00 AM–5:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked. Washington caps the in-person notary fee at $15 per act.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/wa/seattle/1416-nw-46th-st/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/wa/seattle/1416-nw-46th-st"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store (1425 Broadway, Capitol Hill)",
+      "area": "Capitol Hill · 1425 Broadway (walk-in)",
+      "address": "1425 Broadway, Seattle, WA 98122",
+      "phone": "(206) 324-5600",
+      "website": "https://locations.theupsstore.com/wa/seattle/1425-broadway/notary",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/1425-broadway/notary",
+      "hours": {
+        "monday": "9:00 AM–5:00 PM",
+        "tuesday": "9:00 AM–5:00 PM",
+        "wednesday": "9:00 AM–5:00 PM",
+        "thursday": "9:00 AM–5:00 PM",
+        "friday": "9:00 AM–5:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "2:00 PM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. The store itself is open longer; notary hours are shorter. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked. Washington caps the in-person notary fee at $15 per act.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/wa/seattle/1425-broadway/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/wa/seattle/1425-broadway"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store (1570 W Armory Way, Interbay)",
+      "area": "Interbay · 1570 W Armory Way (walk-in)",
+      "address": "1570 W Armory Way, Seattle, WA 98119",
+      "phone": "(206) 432-9198",
+      "website": "https://locations.theupsstore.com/wa/seattle/1570-w-armory-way/notary",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/1570-w-armory-way/notary",
+      "hours": {
+        "monday": "8:30 AM–6:00 PM",
+        "tuesday": "8:30 AM–6:00 PM",
+        "wednesday": "8:30 AM–6:00 PM",
+        "thursday": "8:30 AM–6:00 PM",
+        "friday": "8:30 AM–6:00 PM",
+        "saturday": "10:00 AM–3:00 PM",
+        "sunday": "10:00 AM–2:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. The store itself is open longer; notary hours are shorter. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked. Washington caps the in-person notary fee at $15 per act.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/wa/seattle/1570-w-armory-way/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/wa/seattle/1570-w-armory-way"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store (1700 7th Ave, Downtown)",
+      "area": "Downtown · 1700 7th Ave (walk-in)",
+      "address": "1700 7th Ave, Seattle, WA 98101",
+      "phone": "(206) 624-1550",
+      "website": "https://locations.theupsstore.com/wa/seattle/1700-7th-ave/notary",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/1700-7th-ave/notary",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "10:00 AM–3:00 PM",
+        "sunday": "10:00 AM–2:30 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. The store itself is open longer; notary hours are shorter. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked. Washington caps the in-person notary fee at $15 per act.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/wa/seattle/1700-7th-ave/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/wa/seattle/1700-7th-ave"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store (2311 N 45th St, Wallingford)",
+      "area": "Wallingford · 2311 N 45th St (walk-in)",
+      "address": "2311 N 45th St, Seattle, WA 98103",
+      "phone": "(206) 522-1971",
+      "website": "https://locations.theupsstore.com/wa/seattle/2311-n-45th-st/notary",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/2311-n-45th-st/notary",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked. Washington caps the in-person notary fee at $15 per act.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/wa/seattle/2311-n-45th-st/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/wa/seattle/2311-n-45th-st"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store (24 Roy St, Lower Queen Anne)",
+      "area": "Lower Queen Anne · 24 Roy St (walk-in)",
+      "address": "24 Roy St, Seattle, WA 98109",
+      "phone": "(206) 282-2888",
+      "website": "https://locations.theupsstore.com/wa/seattle/24-roy-st/notary",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/24-roy-st/notary",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:30 AM–5:30 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked. Washington caps the in-person notary fee at $15 per act.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/wa/seattle/24-roy-st/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/wa/seattle/24-roy-st"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store (2600 Southwest Barton St, West Seattle)",
+      "area": "West Seattle · 2600 Southwest Barton St (walk-in)",
+      "address": "2600 Southwest Barton St, Seattle, WA 98126",
+      "phone": "(206) 900-7155",
+      "website": "https://locations.theupsstore.com/wa/seattle/2600-southwest-barton-st/notary",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/2600-southwest-barton-st/notary",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked. Washington caps the in-person notary fee at $15 per act.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/wa/seattle/2600-southwest-barton-st/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/wa/seattle/2600-southwest-barton-st"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store (3518 Fremont Ave N, Fremont)",
+      "area": "Fremont · 3518 Fremont Ave N (walk-in)",
+      "address": "3518 Fremont Ave N, Seattle, WA 98103",
+      "phone": "(206) 547-4410",
+      "website": "https://locations.theupsstore.com/wa/seattle/3518-fremont-ave-n/notary",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/3518-fremont-ave-n/notary",
+      "hours": {
+        "monday": "9:00 AM–6:00 PM",
+        "tuesday": "9:00 AM–6:00 PM",
+        "wednesday": "9:00 AM–6:00 PM",
+        "thursday": "9:00 AM–6:00 PM",
+        "friday": "9:00 AM–6:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "11:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. The store itself is open longer; notary hours are shorter. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked. Washington caps the in-person notary fee at $15 per act.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/wa/seattle/3518-fremont-ave-n/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/wa/seattle/3518-fremont-ave-n"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store (505 Broadway E, Capitol Hill)",
+      "area": "Capitol Hill · 505 Broadway E (walk-in)",
+      "address": "505 Broadway E, Seattle, WA 98102",
+      "phone": "(206) 860-0818",
+      "website": "https://locations.theupsstore.com/wa/seattle/505-broadway-e/notary",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/505-broadway-e/notary",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "11:30 AM–4:30 PM",
+        "sunday": "12:00 PM–4:30 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. The store itself is open longer; notary hours are shorter. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked. Washington caps the in-person notary fee at $15 per act.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/wa/seattle/505-broadway-e/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/wa/seattle/505-broadway-e"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store (508 Yale Ave N, South Lake Union)",
+      "area": "South Lake Union · 508 Yale Ave N (walk-in)",
+      "address": "508 Yale Ave N, Seattle, WA 98109",
+      "phone": "(206) 588-0901",
+      "website": "https://locations.theupsstore.com/wa/seattle/508-yale-ave-n/notary",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/508-yale-ave-n/notary",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "10:00 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. The store itself is open longer; notary hours are shorter. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked. Washington caps the in-person notary fee at $15 per act.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/wa/seattle/508-yale-ave-n/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/wa/seattle/508-yale-ave-n"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    }
+  ]
+}
