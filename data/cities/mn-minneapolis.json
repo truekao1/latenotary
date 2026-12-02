@@ -1,0 +1,698 @@
+{
+  "slug": "mn-minneapolis",
+  "city": "Minneapolis",
+  "citySlug": "minneapolis",
+  "state": "MN",
+  "stateName": "Minnesota",
+  "focus": "Minneapolis — Downtown, Uptown, Northeast and Southwest — plus UPS Stores in Saint Paul, Edina, Roseville and Golden Valley, and mobile notaries who travel across the Twin Cities metro",
+  "lastUpdated": "2026-12-01",
+  "intro": "After work in Minneapolis, the realistic notary options are mobile notaries who come to you and UPS Stores that post evening or weekend notary hours. This first Minneapolis page lists 5 mobile notaries whose own websites publish evening, weekend, after-hours or by-appointment service — all 5 list hospital or care-facility visits, two also list jail or correctional-facility visits, and three offer remote online notarization — plus 13 UPS Store locations with published notary hours: 4 inside Minneapolis and 9 in Saint Paul, Edina, Roseville and Golden Valley. 11 of those stores post weekday notary hours past 6:00 PM, and 12 post Sunday hours. It is not a complete inventory: banks, independent shops, Bloomington, Richfield and most northern-suburb stores are not covered. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+  "listings": [
+    {
+      "name": "Velocity Signing Services",
+      "area": "Twin Cities metro, including Minneapolis and Saint Paul (mobile)",
+      "address": null,
+      "phone": "(952) 520-4004",
+      "website": "https://velocitysignings.com/",
+      "bookingUrl": "https://velocitysignings.com/",
+      "hours": {
+        "monday": "By appointment",
+        "tuesday": "By appointment",
+        "wednesday": "By appointment",
+        "thursday": "By appointment",
+        "friday": "By appointment",
+        "saturday": "By appointment",
+        "sunday": "By appointment",
+        "notes": "No weekly hours are published. The site says “Evenings & Weekends Available” and that urgent hospital requests can usually be handled the same day. Call, text or use the request form."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary and Minnesota closing agent who comes to homes, offices, hospitals, nursing homes, assisted living and memory care facilities across the metro; the site names HCMC, Regions, Fairview and Ebenezer. No jail visits or remote online notarization are mentioned.",
+      "feeNotes": "Fees as listed on 2026-12-01: general mobile notary visits start around $75 within the standard service area; travel and after-hours or urgent fees are itemized separately and quoted before the appointment.",
+      "sources": [
+        {
+          "label": "Velocity Signing Services website",
+          "url": "https://velocitysignings.com/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Twin Cities Notary",
+      "area": "Minneapolis, Saint Paul and the Twin Cities metro (mobile and online)",
+      "address": null,
+      "phone": "(612) 486-2424",
+      "website": "https://www.twincitiesnotary.com/",
+      "bookingUrl": "https://www.twincitiesnotary.com/",
+      "hours": {
+        "monday": "By appointment",
+        "tuesday": "By appointment",
+        "wednesday": "By appointment",
+        "thursday": "By appointment",
+        "friday": "By appointment",
+        "saturday": "By appointment",
+        "sunday": "By appointment",
+        "notes": "No weekly hours are published. The site lists “7 Days A Week Availability,” “Evening & Weekend Availability” and same-day appointments, and its hospital page says most bedside requests are scheduled same-day, including evenings. Call or text to book."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "Comes to homes, offices, hospitals, nursing homes, hospice, rehab and senior-living facilities across the metro; the hospital page names Regions, Abbott Northwestern, HCMC and M Health Fairview among the areas served. Online (remote) notarization is also offered. English and Somali service. No jail visits are mentioned.",
+      "feeNotes": "No fee published on the pages we checked.",
+      "sources": [
+        {
+          "label": "Twin Cities Notary website",
+          "url": "https://www.twincitiesnotary.com/"
+        },
+        {
+          "label": "Twin Cities Notary hospital and nursing home page",
+          "url": "https://www.twincitiesnotary.com/hospital-nursing-home-notary"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Nesting Heart Notary",
+      "area": "Hennepin, Ramsey and Anoka counties (mobile and online)",
+      "address": null,
+      "phone": "(651) 424-3432",
+      "website": "https://www.nesting-notary.com/",
+      "bookingUrl": "https://www.nesting-notary.com/",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–7:00 PM",
+        "sunday": "9:00 AM–7:00 PM",
+        "notes": "The site lists service hours of Monday–Sunday 9 AM–7 PM for mobile services."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "Mobile notary who comes to your home, a hospital or your place of business; the site names Hennepin County, Ramsey County, White Bear Lake and Anoka County as example service areas. Remote online notarization is also offered. No jail visits are mentioned.",
+      "feeNotes": "No fee published on the page we checked.",
+      "sources": [
+        {
+          "label": "Nesting Heart Notary website",
+          "url": "https://www.nesting-notary.com/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Notary Express Nation",
+      "area": "Minnesota (mobile and online; based in Oak Grove, north of the Twin Cities)",
+      "address": null,
+      "phone": "(612) 759-0895",
+      "website": "https://notaryexpressnation.com/",
+      "bookingUrl": "https://notaryexpressnation.com/",
+      "hours": {
+        "monday": "By appointment",
+        "tuesday": "By appointment",
+        "wednesday": "By appointment",
+        "thursday": "By appointment",
+        "friday": "By appointment",
+        "saturday": "By appointment",
+        "sunday": "By appointment",
+        "notes": "The site says it operates by appointment only, with after-hours and weekend services available by request, and describes “24/7 Availability” for urgent and after-hours needs."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "Mobile notary who travels to a home, office, hospital, jail, workplace or public location, with after-hours, weekend and holiday scheduling. Remote online notarization through a Minnesota-approved platform is also offered. Based in Oak Grove, so confirm travel to your part of Minneapolis.",
+      "feeNotes": "Fees as listed on 2026-12-01: mobile notary $5 base notarization plus a $50 travel fee; remote online notarization $25 standard notarization; extra documents quoted upfront. Payment is required before the appointment is confirmed, and cancellations within 24 hours are not refunded.",
+      "sources": [
+        {
+          "label": "Notary Express Nation website",
+          "url": "https://notaryexpressnation.com/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Public Notary Services (PNS)",
+      "area": "South Metro office in Burnsville; mobile across Hennepin, Scott and Carver counties",
+      "address": null,
+      "phone": "(651) 396-2901",
+      "website": "https://the-pns.com/",
+      "bookingUrl": "https://the-pns.com/",
+      "hours": {
+        "monday": "11:00 AM–5:00 PM",
+        "tuesday": "11:00 AM–5:00 PM",
+        "wednesday": "11:00 AM–5:00 PM",
+        "thursday": "11:00 AM–5:00 PM",
+        "friday": "11:00 AM–5:00 PM",
+        "saturday": "Mobile by appointment",
+        "sunday": "Mobile by appointment",
+        "notes": "The office at 11970 Portland Ave, Suite 1, Burnsville lists 11:00 AM–5:00 PM Monday to Friday. The site separately says mobile notary services are available “24 hours a day, 7 days a week” and that short-notice and emergency notarizations are welcome. Appointments are preferred over walk-ins."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Mobile notaries who come to your home or office, a restaurant, a nursing home or hospital, or a federal, state or county correctional facility. The office is in Burnsville, south of Minneapolis. Remote online notarization is not mentioned.",
+      "feeNotes": "No fee published on the page we checked.",
+      "sources": [
+        {
+          "label": "Public Notary Services website",
+          "url": "https://the-pns.com/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store (1730 New Brighton Blvd, Northeast)",
+      "area": "Northeast · 1730 New Brighton Blvd (walk-in)",
+      "address": "1730 New Brighton Blvd, Minneapolis, MN 55413",
+      "phone": "(612) 789-6904",
+      "website": "https://locations.theupsstore.com/mn/minneapolis/1730-new-brighton-blvd/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mn/minneapolis/1730-new-brighton-blvd/notary",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "12:00 PM–4:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mn/minneapolis/1730-new-brighton-blvd/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mn/minneapolis/1730-new-brighton-blvd"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store (2801 Hennepin Ave S, Uptown)",
+      "area": "Uptown · 2801 Hennepin Ave S (walk-in)",
+      "address": "2801 Hennepin Ave S, Minneapolis, MN 55408",
+      "phone": "(612) 822-0022",
+      "website": "https://locations.theupsstore.com/mn/minneapolis/2801-hennepin-ave-s/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mn/minneapolis/2801-hennepin-ave-s/notary",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mn/minneapolis/2801-hennepin-ave-s/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mn/minneapolis/2801-hennepin-ave-s"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store (3109 W 50th St, Southwest)",
+      "area": "Southwest · 3109 W 50th St (walk-in)",
+      "address": "3109 W 50th St, Minneapolis, MN 55410",
+      "phone": "(612) 925-0555",
+      "website": "https://locations.theupsstore.com/mn/minneapolis/3109-w-50th-st/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mn/minneapolis/3109-w-50th-st/notary",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mn/minneapolis/3109-w-50th-st/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mn/minneapolis/3109-w-50th-st"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store (40 S 7th St, Downtown)",
+      "area": "Downtown · 40 S 7th St (walk-in)",
+      "address": "40 S 7th St, Minneapolis, MN 55402",
+      "phone": "(612) 332-4117",
+      "website": "https://locations.theupsstore.com/mn/minneapolis/40-s-7th-st/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mn/minneapolis/40-s-7th-st/notary",
+      "hours": {
+        "monday": "7:30 AM–6:00 PM",
+        "tuesday": "7:30 AM–6:00 PM",
+        "wednesday": "7:30 AM–6:00 PM",
+        "thursday": "7:30 AM–6:00 PM",
+        "friday": "7:30 AM–6:00 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "Closed",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": false,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mn/minneapolis/40-s-7th-st/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mn/minneapolis/40-s-7th-st"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store (1041 Grand Ave, Saint Paul — Grand Ave)",
+      "area": "Saint Paul — Grand Ave · 1041 Grand Ave (walk-in)",
+      "address": "1041 Grand Ave, Saint Paul, MN 55105",
+      "phone": "(651) 222-2019",
+      "website": "https://locations.theupsstore.com/mn/saint-paul/1041-grand-ave/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mn/saint-paul/1041-grand-ave/notary",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "9:30 AM–3:30 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mn/saint-paul/1041-grand-ave/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mn/saint-paul/1041-grand-ave"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store (1360 University Ave W, Saint Paul — Midway)",
+      "area": "Saint Paul — Midway · 1360 University Ave W (walk-in)",
+      "address": "1360 University Ave W, Saint Paul, MN 55104",
+      "phone": "(651) 642-5972",
+      "website": "https://locations.theupsstore.com/mn/saint-paul/1360-university-ave-w/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mn/saint-paul/1360-university-ave-w/notary",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mn/saint-paul/1360-university-ave-w/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mn/saint-paul/1360-university-ave-w"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store (2038 Ford Pkwy, Saint Paul — Highland Park)",
+      "area": "Saint Paul — Highland Park · 2038 Ford Pkwy (walk-in)",
+      "address": "2038 Ford Pkwy, Saint Paul, MN 55116",
+      "phone": "(651) 698-1685",
+      "website": "https://locations.theupsstore.com/mn/saint-paul/2038-ford-pkwy/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mn/saint-paul/2038-ford-pkwy/notary",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mn/saint-paul/2038-ford-pkwy/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mn/saint-paul/2038-ford-pkwy"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store (5021 Vernon Ave, Edina)",
+      "area": "Edina · 5021 Vernon Ave (walk-in)",
+      "address": "5021 Vernon Ave, Edina, MN 55436",
+      "phone": "(952) 920-1024",
+      "website": "https://locations.theupsstore.com/mn/edina/5021-vernon-ave/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mn/edina/5021-vernon-ave/notary",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mn/edina/5021-vernon-ave/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mn/edina/5021-vernon-ave"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store (5832 Lincoln Dr, Edina)",
+      "area": "Edina · 5832 Lincoln Dr (walk-in)",
+      "address": "5832 Lincoln Dr, Edina, MN 55436",
+      "phone": "(952) 939-9980",
+      "website": "https://locations.theupsstore.com/mn/edina/5832-lincoln-dr/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mn/edina/5832-lincoln-dr/notary",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mn/edina/5832-lincoln-dr/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mn/edina/5832-lincoln-dr"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store (7455 France Ave S, Edina)",
+      "area": "Edina · 7455 France Ave S (walk-in)",
+      "address": "7455 France Ave S, Edina, MN 55435",
+      "phone": "(952) 835-7662",
+      "website": "https://locations.theupsstore.com/mn/edina/7455-france-ave-s/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mn/edina/7455-france-ave-s/notary",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "8:30 AM–4:00 PM",
+        "sunday": "9:30 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mn/edina/7455-france-ave-s/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mn/edina/7455-france-ave-s"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store (1769 Lexington Ave N, Roseville)",
+      "area": "Roseville · 1769 Lexington Ave N (walk-in)",
+      "address": "1769 Lexington Ave N, Roseville, MN 55113",
+      "phone": "(651) 489-5520",
+      "website": "https://locations.theupsstore.com/mn/roseville/1769-lexington-ave-n/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mn/roseville/1769-lexington-ave-n/notary",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "12:00 PM–4:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mn/roseville/1769-lexington-ave-n/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mn/roseville/1769-lexington-ave-n"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store (2355 Fairview Ave, Roseville)",
+      "area": "Roseville · 2355 Fairview Ave (walk-in)",
+      "address": "2355 Fairview Ave, Roseville, MN 55113",
+      "phone": "(651) 635-0636",
+      "website": "https://locations.theupsstore.com/mn/roseville/2355-fairview-ave/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mn/roseville/2355-fairview-ave/notary",
+      "hours": {
+        "monday": "8:00 AM–8:00 PM",
+        "tuesday": "8:00 AM–8:00 PM",
+        "wednesday": "8:00 AM–8:00 PM",
+        "thursday": "8:00 AM–8:00 PM",
+        "friday": "8:00 AM–8:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as closing at 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mn/roseville/2355-fairview-ave/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mn/roseville/2355-fairview-ave"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store (8014 Olson Memorial Hwy, Golden Valley)",
+      "area": "Golden Valley · 8014 Olson Memorial Hwy (walk-in)",
+      "address": "8014 Olson Memorial Hwy, Golden Valley, MN 55427",
+      "phone": "(763) 525-1590",
+      "website": "https://locations.theupsstore.com/mn/golden-valley/8014-olson-memorial-hwy/notary",
+      "bookingUrl": "https://locations.theupsstore.com/mn/golden-valley/8014-olson-memorial-hwy/notary",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists extra December weekend hours (December 12 and 19, 10:00 AM – 5:00 PM; December 13 and 20, 11:00 AM – 5:00 PM), December 24 as closing at 3:00 PM, December 31 as 8:00 AM – 7:00 PM, and Christmas Day, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/mn/golden-valley/8014-olson-memorial-hwy/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/mn/golden-valley/8014-olson-memorial-hwy"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    }
+  ]
+}
