@@ -1,0 +1,745 @@
+{
+  "slug": "fl-tampa",
+  "city": "Tampa",
+  "citySlug": "tampa",
+  "state": "FL",
+  "stateName": "Florida",
+  "focus": "Tampa — Downtown, Water Street, Hyde Park, SoHo, Westshore, West Tampa, the University area, North Tampa, New Tampa, Carrollwood, Northdale, Citrus Park and Town ’n’ Country — plus mobile notaries who travel across Hillsborough County",
+  "lastUpdated": "2026-12-02",
+  "intro": "After work in Tampa, the realistic notary options are mobile notaries who come to you and UPS Stores that post evening and weekend notary hours. This first Tampa page lists 4 mobile notaries whose own websites publish evening, weekend, after-hours or 24/7 emergency service — 3 of them list hospital or care-facility visits and 3 offer remote online notarization — plus 15 UPS Store locations inside the city of Tampa with published notary hours. All 15 post weekday notary hours until at least 6:30 PM (9 until 7:00 PM or later), and all 15 post Saturday and Sunday hours. It is not a complete inventory: banks, independent shops, other Tampa UPS Stores, and Brandon, St. Petersburg and Clearwater storefronts are not covered. Several listed mobile services publish fees, including the Florida $10-per-act notary fee; travel and after-hours charges are separate. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+  "listings": [
+    {
+      "name": "Rey Ethan Mobile Notary Services",
+      "area": "Tampa, Hillsborough County and Pasco County (mobile; based in Wesley Chapel)",
+      "address": null,
+      "phone": "(813) 576-8400",
+      "website": "https://www.reyethanmobilenotaryservices.com/",
+      "bookingUrl": "https://www.reyethanmobilenotaryservices.com/",
+      "hours": {
+        "monday": "By appointment",
+        "tuesday": "By appointment",
+        "wednesday": "By appointment",
+        "thursday": "By appointment",
+        "friday": "By appointment",
+        "saturday": "By appointment",
+        "sunday": "By appointment",
+        "notes": "No weekly hours are published. The hospital notary page offers “24/7 emergency hospital notary services, including nights, weekends, and holidays,” and says it is available 24 hours a day throughout Tampa, Wesley Chapel, Hillsborough and Pasco County. The homepage says it is available evenings and after hours."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "Mobile notary who travels to hospital rooms, ICU units, rehab centers, nursing homes and hospice facilities; the hospital page names Tampa General Hospital, AdventHealth Tampa, St. Joseph’s Hospital and HCA Florida South Tampa among others. The homepage also mentions meeting at a bail bond office and offers remote online notarization. The hospital page says the signer must be alert, acting willingly and able to show valid ID. Based in Wesley Chapel, so confirm travel to your part of Tampa.",
+      "feeNotes": "No fee published on the pages we checked.",
+      "sources": [
+        {
+          "label": "Rey Ethan Mobile Notary Services homepage",
+          "url": "https://www.reyethanmobilenotaryservices.com/"
+        },
+        {
+          "label": "Rey Ethan hospital notary page",
+          "url": "https://www.reyethanmobilenotaryservices.com/hospital-notary-services-1"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Notary Nehbur",
+      "area": "Hillsborough County, including Tampa, South Tampa, Ybor City, Westchase, Carrollwood, Brandon and Riverview (mobile)",
+      "address": null,
+      "phone": "(904) 580-6489",
+      "website": "https://notarynehbur.com/",
+      "bookingUrl": "https://notarynehbur.com/",
+      "hours": {
+        "monday": "8:00 AM–10:00 PM",
+        "tuesday": "8:00 AM–10:00 PM",
+        "wednesday": "8:00 AM–10:00 PM",
+        "thursday": "8:00 AM–10:00 PM",
+        "friday": "8:00 AM–10:00 PM",
+        "saturday": "8:00 AM–10:00 PM",
+        "sunday": "8:00 AM–10:00 PM",
+        "notes": "The homepage says “Open Daily 8 AM – 10 PM” for mobile visits to homes, offices, hospitals and care facilities, with same-day appointments first-come, first-served."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary who comes to homes, offices, hospitals and senior-living communities; the page names Tampa General Hospital, Moffitt Cancer Center and St. Joseph’s Hospital for urgent bedside visits. The page lists a Florida notary commission number. No jail visits or remote online notarization are mentioned.",
+      "feeNotes": "Prices as listed on 2026-12-02 on the homepage: $65 for the first document plus a $25 travel fee ($90 for a standard visit); urgent same-day visits $85 plus $25 travel; extra documents $10 each. The page advertises a $50 first visit for new customers in Hillsborough County. It says the price is confirmed before the visit.",
+      "sources": [
+        {
+          "label": "Notary Nehbur homepage",
+          "url": "https://notarynehbur.com/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Hillsborough Notary & Apostille",
+      "area": "Hillsborough, Pinellas, Pasco and Polk counties (mobile and online)",
+      "address": null,
+      "phone": "(813) 566-8279",
+      "website": "https://hillsboroughnotary.com/",
+      "bookingUrl": "https://hillsboroughnotary.com/contact/",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "8:00 AM–6:00 PM",
+        "sunday": "By appointment",
+        "notes": "The contact page lists Monday–Saturday 8:00 AM–6:00 PM and says after-hours appointments are available. The homepage says after-hours and weekend appointments are available and that remote online notarization appointments are available 24/7. Sunday hours are not published; we show it as by appointment because of the weekend-appointment offer."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "Mobile notary that comes to homes, offices, coffee shops, libraries, hospitals, assisted living, nursing homes and rehab centers. Remote online notarization and apostille services are also offered. No jail visits are mentioned.",
+      "feeNotes": "Prices as listed on 2026-12-02 on the homepage: Florida statutory fee of $10 per notarized signature; mobile travel fee from $65; remote online notarization sessions from $65.",
+      "sources": [
+        {
+          "label": "Hillsborough Notary homepage",
+          "url": "https://hillsboroughnotary.com/"
+        },
+        {
+          "label": "Hillsborough Notary contact page (hours)",
+          "url": "https://hillsboroughnotary.com/contact/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Remarkable FL Notary (Tampa associate)",
+      "area": "Tampa and Hillsborough County, including Brandon and Riverview (mobile and online)",
+      "address": null,
+      "phone": "(813) 494-5346",
+      "website": "https://remflnotary.com/tampa-hillsborough-county-notary",
+      "bookingUrl": "https://go.remflnotary.com/widget/booking/GaExj7FrCRY1fStYgKvA",
+      "hours": {
+        "monday": "Evenings by appointment",
+        "tuesday": "Evenings by appointment",
+        "wednesday": "Evenings by appointment",
+        "thursday": "Evenings by appointment",
+        "friday": "Evenings by appointment",
+        "saturday": "By appointment",
+        "sunday": "By appointment",
+        "notes": "The Tampa page says the Tampa associate offers in-person mobile appointments on weekday evenings and weekends, and online (RON) appointments on weekday evenings and weekends. Exact hours are not published. Same-day appointments are often possible for general notary work."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": true
+      },
+      "visitNotes": "The company’s main base is in Central Florida; its Tampa associate handles general notary work (affidavits, bills of sale, I-9 verification, estate-planning and trust documents) and remote online notarization. Some specialized services require the owner and are weekend-only by advance booking. The page does not mention hospital or jail visits, though it links a Tampa General notary appointment form.",
+      "feeNotes": "Prices as listed on 2026-12-02 on the Tampa page: mobile base price $50 (includes 2 notary stamps and travel fee), each additional stamp $10; online base price $50 (one notarial act and use of the RON platform). Travel fees apply.",
+      "sources": [
+        {
+          "label": "Remarkable FL Notary Tampa page",
+          "url": "https://remflnotary.com/tampa-hillsborough-county-notary"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store (503 E Jackson St, Downtown)",
+      "area": "Downtown · 503 E Jackson St (walk-in)",
+      "address": "503 E Jackson St, Tampa, FL 33602",
+      "phone": "(813) 387-3335",
+      "website": "https://locations.theupsstore.com/fl/tampa/503-e-jackson-st/notary",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/503-e-jackson-st/notary",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/fl/tampa/503-e-jackson-st/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/fl/tampa/503-e-jackson-st"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store (510 Water St, Water Street)",
+      "area": "Water Street · 510 Water St (walk-in)",
+      "address": "510 Water St, Tampa, FL 33602",
+      "phone": "(813) 314-6667",
+      "website": "https://locations.theupsstore.com/fl/tampa/510-water-st/notary",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/510-water-st/notary",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–3:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/fl/tampa/510-water-st/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/fl/tampa/510-water-st"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store (301 West Platt St, Hyde Park)",
+      "area": "Hyde Park · 301 West Platt St (walk-in)",
+      "address": "301 West Platt St, Tampa, FL 33606",
+      "phone": "(813) 251-9593",
+      "website": "https://locations.theupsstore.com/fl/tampa/301-west-platt-st/notary",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/301-west-platt-st/notary",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–5:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/fl/tampa/301-west-platt-st/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/fl/tampa/301-west-platt-st"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store (701 S Howard Ave, SoHo)",
+      "area": "SoHo · 701 S Howard Ave (walk-in)",
+      "address": "701 S Howard Ave, Tampa, FL 33606",
+      "phone": "(813) 250-0611",
+      "website": "https://locations.theupsstore.com/fl/tampa/701-s-howard-ave/notary",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/701-s-howard-ave/notary",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/fl/tampa/701-s-howard-ave/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/fl/tampa/701-s-howard-ave"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store (4532 W Kennedy Blvd, Westshore)",
+      "area": "Westshore · 4532 W Kennedy Blvd (walk-in)",
+      "address": "4532 W Kennedy Blvd, Tampa, FL 33609",
+      "phone": "(813) 286-7775",
+      "website": "https://locations.theupsstore.com/fl/tampa/4532-w-kennedy-blvd/notary",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/4532-w-kennedy-blvd/notary",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/fl/tampa/4532-w-kennedy-blvd/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/fl/tampa/4532-w-kennedy-blvd"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store (2541 N Dale Mabry Hwy, West Tampa)",
+      "area": "West Tampa · 2541 N Dale Mabry Hwy (walk-in)",
+      "address": "2541 N Dale Mabry Hwy, Tampa, FL 33607",
+      "phone": "(813) 542-3836",
+      "website": "https://locations.theupsstore.com/fl/tampa/2541-n-dale-mabry-hwy/notary",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/2541-n-dale-mabry-hwy/notary",
+      "hours": {
+        "monday": "9:00 AM–7:30 PM",
+        "tuesday": "9:00 AM–7:30 PM",
+        "wednesday": "9:00 AM–7:30 PM",
+        "thursday": "9:00 AM–7:30 PM",
+        "friday": "9:00 AM–7:30 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "10:00 AM–4:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/fl/tampa/2541-n-dale-mabry-hwy/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/fl/tampa/2541-n-dale-mabry-hwy"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store (5004 E Fowler Ave, University area)",
+      "area": "University area · 5004 E Fowler Ave (walk-in)",
+      "address": "5004 E Fowler Ave, Tampa, FL 33617",
+      "phone": "(813) 514-2511",
+      "website": "https://locations.theupsstore.com/fl/tampa/5004-e-fowler-ave/notary",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/5004-e-fowler-ave/notary",
+      "hours": {
+        "monday": "9:00 AM–7:30 PM",
+        "tuesday": "9:00 AM–7:30 PM",
+        "wednesday": "9:00 AM–7:30 PM",
+        "thursday": "9:00 AM–7:30 PM",
+        "friday": "9:00 AM–7:30 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "10:00 AM–4:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/fl/tampa/5004-e-fowler-ave/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/fl/tampa/5004-e-fowler-ave"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store (218 E Bearss Ave, North Tampa)",
+      "area": "North Tampa · 218 E Bearss Ave (walk-in)",
+      "address": "218 E Bearss Ave, Tampa, FL 33613",
+      "phone": "(813) 960-5500",
+      "website": "https://locations.theupsstore.com/fl/tampa/218-e-bearss-ave/notary",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/218-e-bearss-ave/notary",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–6:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/fl/tampa/218-e-bearss-ave/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/fl/tampa/218-e-bearss-ave"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store (16057 Tampa Palms Blvd W, Tampa Palms)",
+      "area": "Tampa Palms · 16057 Tampa Palms Blvd W (walk-in)",
+      "address": "16057 Tampa Palms Blvd W, Tampa, FL 33647",
+      "phone": "(813) 971-2345",
+      "website": "https://locations.theupsstore.com/fl/tampa/16057-tampa-palms-blvd-w/notary",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/16057-tampa-palms-blvd-w/notary",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "8:30 AM–4:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/fl/tampa/16057-tampa-palms-blvd-w/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/fl/tampa/16057-tampa-palms-blvd-w"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store (10006 Cross Creek Blvd, New Tampa)",
+      "area": "New Tampa · 10006 Cross Creek Blvd (walk-in)",
+      "address": "10006 Cross Creek Blvd, Tampa, FL 33647",
+      "phone": "(813) 907-7200",
+      "website": "https://locations.theupsstore.com/fl/tampa/10006-cross-creek-blvd/notary",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/10006-cross-creek-blvd/notary",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/fl/tampa/10006-cross-creek-blvd/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/fl/tampa/10006-cross-creek-blvd"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store (13014 N Dale Mabry Hwy, Carrollwood)",
+      "area": "Carrollwood · 13014 N Dale Mabry Hwy (walk-in)",
+      "address": "13014 N Dale Mabry Hwy, Tampa, FL 33618",
+      "phone": "(813) 969-1848",
+      "website": "https://locations.theupsstore.com/fl/tampa/13014-n-dale-mabry-hwy/notary",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/13014-n-dale-mabry-hwy/notary",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/fl/tampa/13014-n-dale-mabry-hwy/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/fl/tampa/13014-n-dale-mabry-hwy"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store (3853 Northdale Blvd, Northdale)",
+      "area": "Northdale · 3853 Northdale Blvd (walk-in)",
+      "address": "3853 Northdale Blvd, Tampa, FL 33624",
+      "phone": "(813) 960-4447",
+      "website": "https://locations.theupsstore.com/fl/tampa/3853-northdale-blvd/notary",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/3853-northdale-blvd/notary",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–6:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/fl/tampa/3853-northdale-blvd/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/fl/tampa/3853-northdale-blvd"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store (12094 Anderson Rd, Northwest Tampa)",
+      "area": "Northwest Tampa · 12094 Anderson Rd (walk-in)",
+      "address": "12094 Anderson Rd, Tampa, FL 33625",
+      "phone": "(813) 397-1599",
+      "website": "https://locations.theupsstore.com/fl/tampa/12094-anderson-rd/notary",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/12094-anderson-rd/notary",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/fl/tampa/12094-anderson-rd/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/fl/tampa/12094-anderson-rd"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store (7853 Gunn Highway, Citrus Park)",
+      "area": "Citrus Park · 7853 Gunn Highway (walk-in)",
+      "address": "7853 Gunn Highway, Tampa, FL 33626",
+      "phone": "(813) 616-8039",
+      "website": "https://locations.theupsstore.com/fl/tampa/7853-gunn-highway/notary",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/7853-gunn-highway/notary",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "8:30 AM–6:00 PM",
+        "sunday": "10:00 AM–5:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/fl/tampa/7853-gunn-highway/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/fl/tampa/7853-gunn-highway"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store (7028 W Waters Ave, Town ’n’ Country)",
+      "area": "Town ’n’ Country · 7028 W Waters Ave (walk-in)",
+      "address": "7028 W Waters Ave, Tampa, FL 33634",
+      "phone": "(813) 889-8900",
+      "website": "https://locations.theupsstore.com/fl/tampa/7028-w-waters-ave/notary",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/7028-w-waters-ave/notary",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "8:30 AM–4:30 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+      "feeNotes": "No notary fee published on the location page we checked.",
+      "sources": [
+        {
+          "label": "UPS Store location notary page",
+          "url": "https://locations.theupsstore.com/fl/tampa/7028-w-waters-ave/notary"
+        },
+        {
+          "label": "UPS Store location page (address and holiday hours)",
+          "url": "https://locations.theupsstore.com/fl/tampa/7028-w-waters-ave"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    }
+  ]
+}
