@@ -1,0 +1,503 @@
+{
+ "slug": "ca-riverside",
+ "city": "Riverside",
+ "citySlug": "riverside",
+ "state": "CA",
+ "stateName": "California",
+ "focus": "Riverside — La Sierra, Arlington, Magnolia Center, Arlington Heights, Canyon Crest, Mission Grove / Orangecrest, Woodcrest and the Limonite Ave corridor in Jurupa Valley — plus mobile notaries who travel across Riverside County and the Inland Empire",
+ "lastUpdated": "2026-12-03",
+ "intro": "After work in Riverside, the realistic notary options are mobile notaries who come to you and UPS Stores that post evening and weekend notary hours. This first Riverside page lists 4 mobile notaries whose own websites publish 24/7, evening, weekend or holiday service — all 4 list jail or hospital visits — plus the 9 UPS Store locations The UPS Store lists for Riverside, each with published notary hours. 4 of the 9 post weekday notary hours past 6:00 PM (3 until 7:00 PM), all 9 post Saturday hours, and 5 post Sunday hours. None of the pages we checked offer remote online notarization, so no listing is flagged for it. It is not a complete inventory: banks, independent shops, and Moreno Valley, Corona and San Bernardino storefronts are not covered. Several mobile services cite California’s $15-per-signature notary fee cap; travel and after-hours charges are separate. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+ "listings": [
+  {
+   "name": "Espinoza Notary & Multi Services",
+   "area": "Riverside, Corona, Moreno Valley, Jurupa Valley, Eastvale, Norco, Perris and nearby San Bernardino County cities (mobile)",
+   "address": null,
+   "phone": "(951) 712-7498",
+   "website": "https://espimobilenotary.com/",
+   "bookingUrl": "https://espimobilenotary.com/",
+   "hours": {
+    "monday": "By appointment",
+    "tuesday": "By appointment",
+    "wednesday": "By appointment",
+    "thursday": "By appointment",
+    "friday": "By appointment",
+    "saturday": "By appointment",
+    "sunday": "By appointment",
+    "notes": "No weekly hours are published. The homepage says “Available 24/7 for urgent notarizations” and offers same-day, evening, weekend, holiday and urgent after-hours appointments based on availability."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary that travels to homes, offices, hospitals, assisted-living and rehabilitation centers, law offices and care facilities; the site also lists jail signings, apostille services and estate documents. The homepage says its notaries are NNA certified, background screened, bonded and insured. Bring the complete unsigned document and a valid government-issued photo ID.",
+   "feeNotes": "No dollar amounts published on the homepage; it says pricing is the state-regulated notarization fee plus a travel fee based on location and appointment time, quoted before booking.",
+   "sources": [
+    {
+     "label": "Espinoza Notary homepage",
+     "url": "https://espimobilenotary.com/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "SMC 24/7 Mobile Notary",
+   "area": "Riverside, the Inland Empire, Orange County and Los Angeles (mobile)",
+   "address": null,
+   "phone": "(951) 990-2794",
+   "website": "https://smcmobilenotary.com/",
+   "bookingUrl": "https://smcmobilenotary.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The homepage says “Open 24 hours · 7 days a week” and welcomes emergency and same-day appointments, including nights, weekends and holidays."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Commissioned California notary and certified loan signing agent who travels to homes, offices, hospital rooms, care facilities and jobsites; the site lists hospital and jail visits, loan signings, auto title/DMV work and bank coverage. For hospital and jail visits it asks you to call early so it can check facility rules. Email: smc247mobilenotary@gmail.com.",
+   "feeNotes": "As listed on 2026-12-03: California caps the notarial fee at $15 per signature; the travel fee depends on distance and time of day and is quoted before the notary leaves.",
+   "sources": [
+    {
+     "label": "SMC 24/7 Mobile Notary homepage",
+     "url": "https://smcmobilenotary.com/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Turning Point Notary Services",
+   "area": "Riverside County, San Bernardino County and Los Angeles County / San Gabriel Valley (mobile; jail and detention specialists)",
+   "address": null,
+   "phone": "909-699-0707",
+   "website": "https://turningpointnotary.services/",
+   "bookingUrl": "https://turningpointnotary.services/",
+   "hours": {
+    "monday": "By appointment",
+    "tuesday": "By appointment",
+    "wednesday": "By appointment",
+    "thursday": "By appointment",
+    "friday": "By appointment",
+    "saturday": "By appointment",
+    "sunday": "By appointment",
+    "notes": "The homepage says “Available 24/7 by appointment” and, in its FAQ, that it is available 24 hours a day, 7 days a week, including holidays; after-hours fees may apply."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Specializes in notarizations at county jails and detention facilities in Riverside, San Bernardino and Los Angeles counties, and also offers general mobile notary work at homes, workplaces and public places. For a jail visit, have the signer’s full legal name, booking or inmate number and facility ready; it coordinates the visit window with facility staff. The homepage does not mention hospital visits.",
+   "feeNotes": "As listed on 2026-12-03: California sets a $15 maximum notarial fee per signature for most acts; travel and after-hours fees are separate and disclosed before the appointment.",
+   "sources": [
+    {
+     "label": "Turning Point Notary Services homepage",
+     "url": "https://turningpointnotary.services/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Roadrunner Mobile Notary",
+   "area": "Riverside, San Bernardino and Los Angeles counties (mobile; within about 50 miles)",
+   "address": null,
+   "phone": "(909) 488-8183",
+   "website": "https://roadmobilenotary.com/",
+   "bookingUrl": "https://roadmobilenotary.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The homepage says “24 hours a day, 7 days a week” and that same-day appointments are available 24/7; emergency and after-hours service carries additional fees."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary for homes, businesses, hospitals and jails, with separate hospital and jail notary pages. The homepage says it can typically arrive within 1–2 hours in its service area and that remote online notarization is not available.",
+   "feeNotes": "Prices as listed on 2026-12-03 on the homepage: $15.00 per signature (California statutory maximum); travel fee from $50.00; jail visits from $125.00; hospital visits from $100.00. After-hours, emergency and rush fees are extra.",
+   "sources": [
+    {
+     "label": "Roadrunner Mobile Notary homepage",
+     "url": "https://roadmobilenotary.com/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "The UPS Store (3380 La Sierra Ave, La Sierra)",
+   "area": "La Sierra · 3380 La Sierra Ave (walk-in)",
+   "address": "3380 La Sierra Ave, Riverside, CA 92503",
+   "phone": "(951) 688-5671",
+   "website": "https://locations.theupsstore.com/ca/riverside/3380-la-sierra-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/3380-la-sierra-ave/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/riverside/3380-la-sierra-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/riverside/3380-la-sierra-ave"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "The UPS Store (5198 Arlington Ave, Arlington Heights / Magnolia Center)",
+   "area": "Arlington Heights / Magnolia Center · 5198 Arlington Ave (walk-in)",
+   "address": "5198 Arlington Ave, Riverside, CA 92504",
+   "phone": "(951) 354-0191",
+   "website": "https://locations.theupsstore.com/ca/riverside/5198-arlington-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/5198-arlington-ave/notary",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "8:30 AM–4:30 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They differ from the store’s general hours, so go by the notary hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/riverside/5198-arlington-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/riverside/5198-arlington-ave"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "The UPS Store (5225 Canyon Crest Dr, Canyon Crest, near UCR)",
+   "area": "Canyon Crest, near UCR · 5225 Canyon Crest Dr (walk-in)",
+   "address": "5225 Canyon Crest Dr, Riverside, CA 92507",
+   "phone": "(951) 781-8486",
+   "website": "https://locations.theupsstore.com/ca/riverside/5225-canyon-crest-dr/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/5225-canyon-crest-dr/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/riverside/5225-canyon-crest-dr/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/riverside/5225-canyon-crest-dr"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "The UPS Store (6185 Magnolia Ave, Magnolia Center)",
+   "area": "Magnolia Center · 6185 Magnolia Ave (walk-in)",
+   "address": "6185 Magnolia Ave, Riverside, CA 92506",
+   "phone": "(951) 781-9928",
+   "website": "https://locations.theupsstore.com/ca/riverside/6185-magnolia-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/6185-magnolia-ave/notary",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "10:30 AM–2:30 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They differ from the store’s general hours, so go by the notary hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/riverside/6185-magnolia-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/riverside/6185-magnolia-ave"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "The UPS Store (8207 Arlington Ave, Arlington)",
+   "area": "Arlington · 8207 Arlington Ave (walk-in)",
+   "address": "8207 Arlington Ave, Riverside, CA 92503",
+   "phone": "(951) 525-3838",
+   "website": "https://locations.theupsstore.com/ca/riverside/8207-arlington-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/8207-arlington-ave/notary",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "10:00 AM–1:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/riverside/8207-arlington-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/riverside/8207-arlington-ave"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "The UPS Store (9825 Magnolia Ave, Arlington / La Sierra)",
+   "area": "Arlington / La Sierra · 9825 Magnolia Ave (walk-in)",
+   "address": "9825 Magnolia Ave, Riverside, CA 92503",
+   "phone": "(951) 354-9877",
+   "website": "https://locations.theupsstore.com/ca/riverside/9825-magnolia-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/9825-magnolia-ave/notary",
+   "hours": {
+    "monday": "8:00 AM–5:00 PM",
+    "tuesday": "8:00 AM–5:00 PM",
+    "wednesday": "8:00 AM–5:00 PM",
+    "thursday": "8:00 AM–5:00 PM",
+    "friday": "8:00 AM–5:00 PM",
+    "saturday": "10:30 AM–3:30 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They differ from the store’s general hours, so go by the notary hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/riverside/9825-magnolia-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/riverside/9825-magnolia-ave"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "The UPS Store (231 E Alessandro Blvd, Mission Grove / Orangecrest)",
+   "area": "Mission Grove / Orangecrest · 231 E Alessandro Blvd (walk-in)",
+   "address": "231 E Alessandro Blvd, Riverside, CA 92508",
+   "phone": "(951) 789-8228",
+   "website": "https://locations.theupsstore.com/ca/riverside/231-e-alessandro-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/231-e-alessandro-blvd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/riverside/231-e-alessandro-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/riverside/231-e-alessandro-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "The UPS Store (19069 Van Buren Blvd, Woodcrest)",
+   "area": "Woodcrest · 19069 Van Buren Blvd (walk-in)",
+   "address": "19069 Van Buren Blvd, Riverside, CA 92508",
+   "phone": "(951) 780-9394",
+   "website": "https://locations.theupsstore.com/ca/riverside/19069-van-buren-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/19069-van-buren-blvd/notary",
+   "hours": {
+    "monday": "8:00 AM–5:00 PM",
+    "tuesday": "8:00 AM–5:00 PM",
+    "wednesday": "8:00 AM–5:00 PM",
+    "thursday": "8:00 AM–5:00 PM",
+    "friday": "8:00 AM–5:00 PM",
+    "saturday": "10:30 AM–3:30 PM",
+    "sunday": "10:00 AM–2:30 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They differ from the store’s general hours, so go by the notary hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/riverside/19069-van-buren-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/riverside/19069-van-buren-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "The UPS Store (7830 Limonite Ave, Jurupa Valley)",
+   "area": "Jurupa Valley (Riverside mailing address) · 7830 Limonite Ave (walk-in)",
+   "address": "7830 Limonite Ave, Riverside, CA 92509",
+   "phone": "(951) 332-2235",
+   "website": "https://locations.theupsstore.com/ca/riverside/7830-limonite-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/7830-limonite-ave/notary",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "10:00 AM–1:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/riverside/7830-limonite-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/riverside/7830-limonite-ave"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  }
+ ]
+}
