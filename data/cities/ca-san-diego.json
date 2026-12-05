@@ -1,0 +1,581 @@
+{
+ "slug": "ca-san-diego",
+ "city": "San Diego",
+ "citySlug": "san-diego",
+ "state": "CA",
+ "stateName": "California",
+ "focus": "San Diego — Downtown, Little Italy, North Park, Mission Valley, the College Area, San Carlos, University City, Mira Mesa, Kearny Mesa and Otay Mesa — plus mobile notaries who travel across San Diego County",
+ "lastUpdated": "2026-12-04",
+ "intro": "After work in San Diego, the realistic notary options are mobile notaries who come to you and UPS Stores that post evening notary hours. This first San Diego page lists 5 mobile notary services whose own websites publish 24/7, evening, weekend or by-appointment service — all 5 list hospital and jail visits, and one also runs a weekday walk-in office in Kearny Mesa — plus 10 UPS Store locations with published notary hours past 6:00 PM: Downtown, Little Italy, North Park, Mission Valley, the College Area, San Carlos, University City, Mira Mesa and Otay Mesa. 8 of those stores post weekday notary hours until at least 7:00 PM (Otay Mesa until 8:00 PM), all 10 post Saturday hours, and 6 post Sunday hours. None of the pages we checked offer remote online notarization, so no listing is flagged for it. It is not a complete inventory: banks, independent shops, the other UPS Stores in the city that close by 6:00 PM, and Chula Vista, El Cajon and North County storefronts are not covered. Several services cite California’s $15-per-signature notary fee cap; travel and after-hours charges are separate. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+ "listings": [
+  {
+   "name": "Mobile Notary Always",
+   "area": "San Diego County, including La Jolla, Del Mar, Sorrento Valley, Clairemont, Mira Mesa, UTC, Encinitas, Solana Beach and Carlsbad (mobile)",
+   "address": null,
+   "phone": "619-622-8388",
+   "website": "https://mobilenotaryalways.com/",
+   "bookingUrl": "https://mobilenotaryalways.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The homepage says it is available 24 hours a day, 7 days a week — early mornings, late nights, weekends and holidays — with same-day appointments. Signings after 7:00 PM carry an extra fee (see fees)."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary with separate hospital, jail and senior-living services; the homepage says it is security cleared for jail and detention visits and lists loan signings, trust signings, apostilles, powers of attorney and vehicle releases. Book online or by phone. Remote online notarization is not mentioned.",
+   "feeNotes": "Prices as listed on 2026-12-04 on the homepage: $50 convenience fee plus $15 per signature for standard notary services, with travel within San Diego County included; an additional $50 for signings after 7:00 PM; hospital and senior-living visits from $150; jail and detention visits from $150; loan signings $250.",
+   "sources": [
+    {
+     "label": "Mobile Notary Always homepage",
+     "url": "https://mobilenotaryalways.com/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Danial’s Notary Public",
+   "area": "All of San Diego County from El Cajon, including San Diego, La Mesa, Santee, Chula Vista and Oceanside (mobile)",
+   "address": null,
+   "phone": "(619) 919-3693",
+   "website": "https://www.danialsnotarypublic.com/",
+   "bookingUrl": "https://www.danialsnotarypublic.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The homepage lists “Hours: 24/7” and says it is available 7 days a week, including evenings and weekends, with same-day, after-hours and emergency appointments."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "California commissioned mobile notary based in El Cajon who travels to homes, offices, hospitals, nursing homes, airports and correctional facilities (the site says jail). Call or text; email danialsnotarypublic@gmail.com. Remote online notarization is not mentioned.",
+   "feeNotes": "As listed on 2026-12-04: $15 per notarized signature plus a travel fee from $25 up to $100 depending on distance and time of day; the homepage says prices start at $50.",
+   "sources": [
+    {
+     "label": "Danial’s Notary Public homepage",
+     "url": "https://www.danialsnotarypublic.com/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "ASAP Mobile Notary Pro and Translations",
+   "area": "San Diego (mobile; English and Spanish)",
+   "address": null,
+   "phone": "(619) 341-3088",
+   "website": "https://asapmobilenotaryproandtranslations.com/",
+   "bookingUrl": "https://asapmobilenotaryproandtranslations.com/",
+   "hours": {
+    "monday": "By appointment",
+    "tuesday": "By appointment",
+    "wednesday": "By appointment",
+    "thursday": "By appointment",
+    "friday": "By appointment",
+    "saturday": "By appointment",
+    "sunday": "By appointment",
+    "notes": "No weekly hours are published. The homepage lists availability as “24/7, including same-day” and says evening and weekend visits are available; rush and after-hours appointments are quoted before travel."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Bilingual (English and Spanish) mobile notary and NNA certified signing agent who comes to homes, offices, hospital rooms, care facilities and jails or detention facilities; also offers apostille help and certified Spanish–English translations. Call, text or book online. Remote online notarization is not mentioned.",
+   "feeNotes": "No notary or travel fee is published; the homepage says the time and fee are confirmed before booking. Certified translations as listed on 2026-12-04: $40 per page standard, $60 per page expedited.",
+   "sources": [
+    {
+     "label": "ASAP Mobile Notary Pro and Translations homepage",
+     "url": "https://asapmobilenotaryproandtranslations.com/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The SD Mobile Notary",
+   "area": "San Diego (mobile)",
+   "address": null,
+   "phone": "(619) 840-0594",
+   "website": "https://thesdmobilenotary.com/",
+   "bookingUrl": "https://thesdmobilenotary.com/contact/",
+   "hours": {
+    "monday": "By appointment",
+    "tuesday": "By appointment",
+    "wednesday": "By appointment",
+    "thursday": "By appointment",
+    "friday": "By appointment",
+    "saturday": "By appointment",
+    "sunday": "By appointment",
+    "notes": "No weekly hours are published. The homepage says it offers same-day, evening, weekend and holiday signings by appointment."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "San Diego–based mobile notary that travels to homes, business offices, hospitals, jails, law offices, airports, courthouses and coffee shops. Remote online notarization is not mentioned.",
+   "feeNotes": "As listed on 2026-12-04 on the pricing page: $15 per notarized signature; travel fees of $25–$50 depending on location, due even if the notarization is not completed; a $25 fee for cancellations with less than 24 hours’ notice.",
+   "sources": [
+    {
+     "label": "The SD Mobile Notary homepage",
+     "url": "https://thesdmobilenotary.com/"
+    },
+    {
+     "label": "The SD Mobile Notary pricing page",
+     "url": "https://thesdmobilenotary.com/pricing/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "San Diego City Notary and Apostille",
+   "area": "Kearny Mesa office (3625 Ruffin Rd) plus mobile service across San Diego County",
+   "address": "3625 Ruffin Rd #108, San Diego, CA 92123",
+   "phone": "(619) 675-2220",
+   "website": "https://sandiegocitynotary.com/",
+   "bookingUrl": "https://sandiegocitynotary.com/",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "Not published",
+    "sunday": "By appointment (mobile)",
+    "notes": "The homepage lists the Kearny Mesa office as Mon–Fri 9AM–6PM and says it is open weekends, with Saturday office hours (times not published) and Sunday mobile service. Its mobile notaries work evenings, weekends and 24 hours a day by appointment anywhere in San Diego County."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Walk-in office in Kearny Mesa (a second office is in Chula Vista) plus mobile notaries; the homepage says hospital, jail, senior-facility and airport visits are routine. English and Spanish. Also offers apostilles and certified translations. Remote online notarization is not mentioned.",
+   "feeNotes": "As listed on 2026-12-04: notarization $15 per signature (the California maximum); mobile travel fee $69 flat.",
+   "sources": [
+    {
+     "label": "San Diego City Notary homepage (office hours, mobile service and pricing)",
+     "url": "https://sandiegocitynotary.com/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store (2364 Paseo De Las Americas, Otay Mesa)",
+   "area": "Otay Mesa · 2364 Paseo De Las Americas (walk-in)",
+   "address": "2364 Paseo De Las Americas, San Diego, CA 92154",
+   "phone": "(619) 616-2360",
+   "website": "https://locations.theupsstore.com/ca/san-diego/2364-paseo-de-las-americas/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/2364-paseo-de-las-americas/notary",
+   "hours": {
+    "monday": "8:00 AM–8:00 PM",
+    "tuesday": "8:00 AM–8:00 PM",
+    "wednesday": "8:00 AM–8:00 PM",
+    "thursday": "8:00 AM–8:00 PM",
+    "friday": "8:00 AM–8:00 PM",
+    "saturday": "10:00 AM–2:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day and New Year’s Day as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-diego/2364-paseo-de-las-americas/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-diego/2364-paseo-de-las-americas"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store (501 W Broadway, Downtown)",
+   "area": "Downtown · 501 W Broadway (walk-in)",
+   "address": "501 W Broadway, San Diego, CA 92101",
+   "phone": "(619) 232-0332",
+   "website": "https://locations.theupsstore.com/ca/san-diego/501-w-broadway/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/501-w-broadway/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day and New Year’s Day as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-diego/501-w-broadway/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-diego/501-w-broadway"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store (2020 Columbia St, Little Italy)",
+   "area": "Little Italy · 2020 Columbia St (walk-in)",
+   "address": "2020 Columbia St, San Diego, CA 92101",
+   "phone": "(619) 255-4348",
+   "website": "https://locations.theupsstore.com/ca/san-diego/2020-columbia-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/2020-columbia-st/notary",
+   "hours": {
+    "monday": "10:00 AM–6:30 PM",
+    "tuesday": "10:00 AM–6:30 PM",
+    "wednesday": "10:00 AM–6:30 PM",
+    "thursday": "10:00 AM–6:30 PM",
+    "friday": "10:00 AM–6:30 PM",
+    "saturday": "10:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They differ from the store’s general hours, so go by the notary hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day and New Year’s Day as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-diego/2020-columbia-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-diego/2020-columbia-st"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store (3245 University Ave, North Park)",
+   "area": "North Park · 3245 University Ave (walk-in)",
+   "address": "3245 University Ave, San Diego, CA 92104",
+   "phone": "(619) 283-0004",
+   "website": "https://locations.theupsstore.com/ca/san-diego/3245-university-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/3245-university-ave/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day and New Year’s Day as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-diego/3245-university-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-diego/3245-university-ave"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store (5694 Mission Center Rd, Mission Valley)",
+   "area": "Mission Valley · 5694 Mission Center Rd (walk-in)",
+   "address": "5694 Mission Center Rd, San Diego, CA 92108",
+   "phone": "(619) 298-8213",
+   "website": "https://locations.theupsstore.com/ca/san-diego/5694-mission-center-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/5694-mission-center-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day and New Year’s Day as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-diego/5694-mission-center-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-diego/5694-mission-center-rd"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store (6353 El Cajon Blvd, College Area)",
+   "area": "College Area · 6353 El Cajon Blvd (walk-in)",
+   "address": "6353 El Cajon Blvd, San Diego, CA 92115",
+   "phone": "(619) 487-9511",
+   "website": "https://locations.theupsstore.com/ca/san-diego/6353-el-cajon-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/6353-el-cajon-blvd/notary",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They differ from the store’s general hours, so go by the notary hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day and New Year’s Day as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-diego/6353-el-cajon-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-diego/6353-el-cajon-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store (7770 Regents Rd, University City)",
+   "area": "University City · 7770 Regents Rd (walk-in)",
+   "address": "7770 Regents Rd, San Diego, CA 92122",
+   "phone": "(858) 453-7331",
+   "website": "https://locations.theupsstore.com/ca/san-diego/7770-regents-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/7770-regents-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day and New Year’s Day as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-diego/7770-regents-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-diego/7770-regents-rd"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store (8898 Navajo Rd, San Carlos)",
+   "area": "San Carlos · 8898 Navajo Rd (walk-in)",
+   "address": "8898 Navajo Rd, San Diego, CA 92119",
+   "phone": "(619) 741-0912",
+   "website": "https://locations.theupsstore.com/ca/san-diego/8898-navajo-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/8898-navajo-rd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day and New Year’s Day as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-diego/8898-navajo-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-diego/8898-navajo-rd"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store (6755 Mira Mesa Blvd, Mira Mesa)",
+   "area": "Mira Mesa · 6755 Mira Mesa Blvd (walk-in)",
+   "address": "6755 Mira Mesa Blvd, San Diego, CA 92121",
+   "phone": "(858) 558-7147",
+   "website": "https://locations.theupsstore.com/ca/san-diego/6755-mira-mesa-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/6755-mira-mesa-blvd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day and New Year’s Day as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead. This store’s notary page also advertises mobile notary and loan signing services.",
+   "feeNotes": "As listed on 2026-12-04 on the notary page for its mobile service: “$15 per Signature and Reasonable Travel Fee (all negotiable).”",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-diego/6755-mira-mesa-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-diego/6755-mira-mesa-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store (9450 Mira Mesa Blvd, Mira Mesa)",
+   "area": "Mira Mesa · 9450 Mira Mesa Blvd (walk-in)",
+   "address": "9450 Mira Mesa Blvd, San Diego, CA 92126",
+   "phone": "(858) 689-9151",
+   "website": "https://locations.theupsstore.com/ca/san-diego/9450-mira-mesa-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/9450-mira-mesa-blvd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day and New Year’s Day as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-diego/9450-mira-mesa-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-diego/9450-mira-mesa-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  }
+ ]
+}
