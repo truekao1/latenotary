@@ -1,0 +1,542 @@
+{
+ "slug": "co-denver",
+ "city": "Denver",
+ "citySlug": "denver",
+ "state": "CO",
+ "stateName": "Colorado",
+ "focus": "Denver — Highland/Sunnyside, Northeast Park Hill, Baker, Uptown, Cherry Creek, South Colorado Blvd, East Colfax and Green Valley Ranch — plus mobile notaries who travel across the Denver metro",
+ "lastUpdated": "2026-12-05",
+ "intro": "After work in Denver, the realistic notary options are mobile notaries who come to you and UPS Stores that post notary hours past 6:00 PM. This first Denver page lists 6 mobile notary services whose own websites publish 24/7, late-evening, weekend or after-hours appointments — 2 book 7:00 AM to 10:00 PM every day, 2 advertise 24/7 service, and 4 offer remote online notarization — plus 8 UPS Store locations with published notary hours past 6:00 PM: Highland/Sunnyside, Northeast Park Hill, Baker, Uptown, Cherry Creek, South Colorado Boulevard, East Colfax and Green Valley Ranch. 2 of those stores post weekday notary hours until 7:00 PM or later (Highland until 7:30 PM), the rest until 6:30 PM, and all 8 post Saturday and Sunday hours. It is not a complete inventory: banks, independent shops, the Denver UPS Stores whose notary hours end by 6:00 PM, and Aurora, Lakewood and Littleton storefronts are not covered. Colorado caps the notary fee at $15 per notarization; travel and after-hours charges are separate. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+ "listings": [
+  {
+   "name": "Kristina Mobile Notary",
+   "area": "Denver metro, priced by zone from Downtown Denver (mobile)",
+   "address": null,
+   "phone": "(720) 336-0536",
+   "website": "https://kristinamobilenotary.com/mobile-notary-denver",
+   "bookingUrl": "https://kristinamobilenotary.com/mobile-notary-denver",
+   "hours": {
+    "monday": "7:00 AM–10:00 PM",
+    "tuesday": "7:00 AM–10:00 PM",
+    "wednesday": "7:00 AM–10:00 PM",
+    "thursday": "7:00 AM–10:00 PM",
+    "friday": "7:00 AM–10:00 PM",
+    "saturday": "7:00 AM–10:00 PM",
+    "sunday": "7:00 AM–10:00 PM",
+    "notes": "The official pages list appointment hours of 7 a.m. to 10 p.m. every day, including Sundays and federal holidays; an appointment that has to start outside that window is possible for an extra fee (see fees). The 24-hour notary page describes the overnight window as by request, not a staffed office."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Mobile notary who travels to homes, offices, hospital rooms, hospice, assisted living and jails across the Denver metro (the page notes facility intake for hospital and jail visits). The site also offers remote online notarization by live video, loan signings, estate-planning packets and apostille help. Book by phone.",
+   "feeNotes": "Prices as listed on 2026-12-05: $15 per notarization (the Colorado maximum) plus travel by zone from Downtown Denver — $25 up to 2 miles, $40 for 2–5 miles, $60 for 5–15 miles, $85 for 15–35 miles; a $75 after-hours fee for appointments that start outside 7 a.m.–10 p.m.; witnesses $50 each.",
+   "sources": [
+    {
+     "label": "Kristina Mobile Notary Denver page (hours, services, fees)",
+     "url": "https://kristinamobilenotary.com/mobile-notary-denver"
+    },
+    {
+     "label": "Kristina Mobile Notary 24-hour notary page",
+     "url": "https://kristinamobilenotary.com/24-hour-notary"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Traveling Notary Denver",
+   "area": "Denver, Lakewood and Littleton (mobile)",
+   "address": null,
+   "phone": "(720) 807-3720",
+   "website": "https://travelingnotarydenver.com/",
+   "bookingUrl": "https://travelingnotarydenver.com/",
+   "hours": {
+    "monday": "7:00 AM–10:00 PM",
+    "tuesday": "7:00 AM–10:00 PM",
+    "wednesday": "7:00 AM–10:00 PM",
+    "thursday": "7:00 AM–10:00 PM",
+    "friday": "7:00 AM–10:00 PM",
+    "saturday": "7:00 AM–10:00 PM",
+    "sunday": "7:00 AM–10:00 PM",
+    "notes": "The homepage footer lists “Mon–Sun · 7am – 10pm · Same-day & 24-hour available,” and the page says evening, weekend and after-hours appointments are available on request."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary that travels to homes, offices, hospitals, senior living communities, coffee shops and Denver International Airport; the page lists hospital and jail visits, including Denver Health, Saint Joseph, Swedish Medical Center and correctional facilities, plus loan signings and apostille help. Call or text. Remote online notarization is not mentioned.",
+   "feeNotes": "No fees are published on the homepage.",
+   "sources": [
+    {
+     "label": "Traveling Notary Denver homepage",
+     "url": "https://travelingnotarydenver.com/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Notary On Wheels",
+   "area": "Adams, Arapahoe, Denver, Douglas and Jefferson counties (mobile; English, Russian and Kazakh)",
+   "address": null,
+   "phone": "(303) 885-7658",
+   "website": "https://www.notary-onwheels.com/",
+   "bookingUrl": "https://www.notary-onwheels.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The homepage says “We travel to you 24/7.” No weekly hours are published."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Mobile notary that meets clients at homes, coffee shops, libraries, hospitals, workplaces, police stations and other locations; the services list includes jail and hospital visits, medical and hospice forms, loan documents, apostilles and document translation. The page title and headline also advertise online notary services across the USA. Book online or call.",
+   "feeNotes": "No fees are published on the homepage.",
+   "sources": [
+    {
+     "label": "Notary On Wheels homepage",
+     "url": "https://www.notary-onwheels.com/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Premium Notary & Legal Services",
+   "area": "Denver, Aurora, Englewood and the Denver metro (mobile; no walk-in location)",
+   "address": null,
+   "phone": "303-997-0654",
+   "website": "https://www.premiumnotary.org/",
+   "bookingUrl": "https://www.premiumnotary.org/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The homepage says its notary services are available 24/7, including weekends, after hours and holidays, by appointment only. Standard appointments are 8 a.m.–8 p.m.; after-hours fees are extra."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Appointment-only mobile notary that travels to homes, offices, hospitals, care facilities, businesses and the airport; also offers remote online notarization nationwide, apostilles, loan signings and legal courier service. Jail visits are not mentioned on the pages we checked. Call or text for urgent or after-hours appointments.",
+   "feeNotes": "Prices as listed on 2026-12-05: mobile notary appointments from $75, including Denver-metro travel and one stamp between 8 a.m. and 8 p.m.; additional stamps $15 each; witnesses $30 each; trusts, wills, powers of attorney and real estate documents from $125; remote online notarization from $35. After-hours fees are extra and not itemized on the homepage.",
+   "sources": [
+    {
+     "label": "Premium Notary homepage",
+     "url": "https://www.premiumnotary.org/"
+    },
+    {
+     "label": "Premium Notary service fees page",
+     "url": "https://www.premiumnotary.org/service-fees"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "MJ Notary Denver",
+   "area": "Denver, Aurora, Centennial, Lakewood, Littleton, Englewood, Commerce City, Thornton, Westminster and Broomfield (mobile)",
+   "address": null,
+   "phone": "(720) 333-0580",
+   "website": "https://mjnotarydenver.com/services/mobile-notary/",
+   "bookingUrl": "https://mjnotarydenver.com/services/mobile-notary/",
+   "hours": {
+    "monday": "11:00 AM–6:00 PM",
+    "tuesday": "11:00 AM–6:00 PM",
+    "wednesday": "11:00 AM–6:00 PM",
+    "thursday": "11:00 AM–6:00 PM",
+    "friday": "11:00 AM–6:00 PM",
+    "saturday": "10:30 AM–1:00 PM",
+    "sunday": "Not published",
+    "notes": "The page lists Monday–Friday 11:00 am to 6:00 pm and Saturday 10:30 am to 1 pm (pre-set appointments only), and offers services before or after business hours for an extra $25. Sunday is not mentioned."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Mobile notary and NNA member who travels to homes, offices, hospitals, assisted living, rehab centers and nursing homes; jail visits are not mentioned. Also offers remote online notarization for eligible documents. Call, text or use the contact form.",
+   "feeNotes": "As listed on 2026-12-05: travel fee from $45 plus $15 per notarized signature (about $60 for a single-stamp visit); $25 extra for services before or after business hours.",
+   "sources": [
+    {
+     "label": "MJ Notary Denver mobile notary page",
+     "url": "https://mjnotarydenver.com/services/mobile-notary/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Wildflower Notary Services",
+   "area": "Denver and Colorado Springs and the towns between, including Aurora, Lakewood, Centennial, Littleton and Castle Rock (mobile)",
+   "address": null,
+   "phone": "(720) 682-4793",
+   "website": "https://wildflowernotary.co/",
+   "bookingUrl": "https://wildflowernotary.co/",
+   "hours": {
+    "monday": "By appointment",
+    "tuesday": "By appointment",
+    "wednesday": "By appointment",
+    "thursday": "By appointment",
+    "friday": "By appointment",
+    "saturday": "By appointment",
+    "sunday": "By appointment",
+    "notes": "No weekly hours are published. The homepage says same-day, after-hours and weekend appointments are offered when the schedule allows."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary who travels to homes, offices, hospitals and care facilities; jail visits are not mentioned. The homepage mentions notarization online but does not describe a remote online notarization service, so the RON flag is off. Book online or call or text.",
+   "feeNotes": "As listed on 2026-12-05: notary fee $5–$15 per signature plus a travel fee starting at $25; exact price confirmed before the appointment.",
+   "sources": [
+    {
+     "label": "Wildflower Notary Services homepage",
+     "url": "https://wildflowernotary.co/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store (2921 W 38th Ave, Highland / Sunnyside)",
+   "area": "Highland / Sunnyside · 2921 W 38th Ave (walk-in)",
+   "address": "2921 W 38th Ave, Denver, CO 80211",
+   "phone": "(303) 993-5071",
+   "website": "https://locations.theupsstore.com/co/denver/2921-w-38th-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/2921-w-38th-ave/notary",
+   "hours": {
+    "monday": "8:00 AM–7:30 PM",
+    "tuesday": "8:00 AM–7:30 PM",
+    "wednesday": "8:00 AM–7:30 PM",
+    "thursday": "8:00 AM–7:30 PM",
+    "friday": "8:00 AM–7:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. The store page lists longer holiday-season store hours on some December dates; the notary page does not say notary hours change. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 4:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/co/denver/2921-w-38th-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/co/denver/2921-w-38th-ave"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store (3700 Quebec St, Northeast Park Hill)",
+   "area": "Northeast Park Hill · 3700 Quebec St (walk-in)",
+   "address": "3700 Quebec St, Denver, CO 80207",
+   "phone": "(303) 996-5660",
+   "website": "https://locations.theupsstore.com/co/denver/3700-quebec-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/3700-quebec-st/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–6:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/co/denver/3700-quebec-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/co/denver/3700-quebec-st"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store (303 S Broadway, Baker)",
+   "area": "Baker · 303 S Broadway (walk-in)",
+   "address": "303 S Broadway, Denver, CO 80209",
+   "phone": "(303) 722-4404",
+   "website": "https://locations.theupsstore.com/co/denver/303-s-broadway/notary",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/303-s-broadway/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:30 PM",
+    "sunday": "12:00 PM–4:30 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. The store page lists longer holiday-season store hours on some December dates; the notary page does not say notary hours change. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 4:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/co/denver/303-s-broadway/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/co/denver/303-s-broadway"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store (757 E 20th Ave, Uptown)",
+   "area": "Uptown · 757 E 20th Ave (walk-in)",
+   "address": "757 E 20th Ave, Denver, CO 80205",
+   "phone": "(303) 832-2334",
+   "website": "https://locations.theupsstore.com/co/denver/757-e-20th-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/757-e-20th-ave/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/co/denver/757-e-20th-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/co/denver/757-e-20th-ave"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store (191 University Blvd, Cherry Creek)",
+   "area": "Cherry Creek · 191 University Blvd (walk-in)",
+   "address": "191 University Blvd, Denver, CO 80206",
+   "phone": "(303) 399-9355",
+   "website": "https://locations.theupsstore.com/co/denver/191-university-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/191-university-blvd/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. The store page lists longer holiday-season store hours on some December dates; the notary page does not say notary hours change. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 4:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/co/denver/191-university-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/co/denver/191-university-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store (1685 S Colorado Blvd, South Colorado Blvd)",
+   "area": "South Colorado Blvd · 1685 S Colorado Blvd (walk-in)",
+   "address": "1685 S Colorado Blvd, Denver, CO 80222",
+   "phone": "(303) 753-0888",
+   "website": "https://locations.theupsstore.com/co/denver/1685-s-colorado-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/1685-s-colorado-blvd/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. The store page lists longer holiday-season store hours on some December dates; the notary page does not say notary hours change. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 4:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/co/denver/1685-s-colorado-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/co/denver/1685-s-colorado-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store (6110 E Colfax Ave, East Colfax)",
+   "area": "East Colfax · 6110 E Colfax Ave (walk-in)",
+   "address": "6110 E Colfax Ave, Denver, CO 80220",
+   "phone": "(720) 287-0898",
+   "website": "https://locations.theupsstore.com/co/denver/6110-e-colfax-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/6110-e-colfax-ave/notary",
+   "hours": {
+    "monday": "10:00 AM–6:30 PM",
+    "tuesday": "10:00 AM–6:30 PM",
+    "wednesday": "10:00 AM–6:30 PM",
+    "thursday": "10:00 AM–6:30 PM",
+    "friday": "10:00 AM–6:30 PM",
+    "saturday": "11:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/co/denver/6110-e-colfax-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/co/denver/6110-e-colfax-ave"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store (18601 Green Valley Ranch Blvd, Green Valley Ranch)",
+   "area": "Green Valley Ranch · 18601 Green Valley Ranch Blvd (walk-in)",
+   "address": "18601 Green Valley Ranch Blvd, Denver, CO 80249",
+   "phone": "(720) 723-2150",
+   "website": "https://locations.theupsstore.com/co/denver/18601-green-valley-ranch-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/18601-green-valley-ranch-blvd/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/co/denver/18601-green-valley-ranch-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/co/denver/18601-green-valley-ranch-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  }
+ ]
+}
