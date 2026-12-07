@@ -1,0 +1,663 @@
+{
+ "slug": "md-baltimore",
+ "city": "Baltimore",
+ "citySlug": "baltimore",
+ "state": "MD",
+ "stateName": "Maryland",
+ "focus": "Baltimore — Downtown/Inner Harbor, Canton, South Baltimore and Govans, plus UPS Stores on Baltimore National Pike and in Towson, Pikesville, Owings Mills, Perry Hall, Middle River and Glen Burnie — and mobile notaries who travel across the Baltimore metro",
+ "lastUpdated": "2026-12-06",
+ "intro": "After work in Baltimore, the realistic notary options are mobile notaries who come to you and UPS Stores that post notary hours past 6:00 PM. This first Baltimore page lists 5 mobile notary services whose own websites publish 24-hour, evening, weekend or after-hours appointments — 2 advertise 24/7 service and 2 offer remote online notarization — plus 12 UPS Store locations with published notary hours past 6:00 PM: Downtown near the Inner Harbor, Canton, South Baltimore on East Fort Avenue and Govans in the city, and Baltimore National Pike, Towson, Pikesville, Owings Mills (2), Perry Hall, Middle River and Glen Burnie just outside it. 7 of those stores post weekday notary hours until 7:00 PM or later (Govans until 7:30 PM), the rest until 6:30 PM, and 6 post Sunday notary hours. It is not a complete inventory: banks, independent shops, Baltimore UPS Stores whose notary hours end by 6:00 PM (including Hampden, Harbor East, Lutherville and Halethorpe), and Columbia, Ellicott City and Dundalk storefronts are not covered. Maryland caps the in-person notary fee at $8 per notarial act; mobile travel and after-hours charges are separate. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+ "listings": [
+  {
+   "name": "24/7 Notary Pros",
+   "area": "Baltimore City, including the Inner Harbor, Federal Hill, Fells Point and Canton, and surrounding areas (mobile)",
+   "address": null,
+   "phone": "(667) 495-8601",
+   "website": "https://247notarypros.com/maryland-notary/baltimore",
+   "bookingUrl": "https://247notarypros.com/maryland-notary/baltimore",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The Baltimore City page says “We dispatch 24/7” and advertises a notary in 60–120 minutes. No weekly hours are published."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Mobile notary service covering Maryland, DC and Virginia. The Baltimore City page lists 24/7 mobile notary, online notarization (RON), real estate closings, estate and trust documents, hospital and bedside notary, courthouse and legal documents, and apostille processing; it names Johns Hopkins Hospital among nearby landmarks served. Jail visits are not mentioned. Book online or call.",
+   "feeNotes": "No fees are published on the Baltimore City page; the site says fees vary by service type, distance and scheduling.",
+   "sources": [
+    {
+     "label": "24/7 Notary Pros Baltimore City page",
+     "url": "https://247notarypros.com/maryland-notary/baltimore"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Y.M.S. Notary LLC",
+   "area": "Baltimore City and County, Howard, Anne Arundel and Harford counties and surrounding areas (mobile)",
+   "address": null,
+   "phone": "(410) 218-3400",
+   "website": "https://www.ymsnotary.com/",
+   "bookingUrl": "https://www.ymsnotary.com/",
+   "hours": {
+    "monday": "8:00 AM–8:00 PM",
+    "tuesday": "8:00 AM–8:00 PM",
+    "wednesday": "8:00 AM–8:00 PM",
+    "thursday": "8:00 AM–8:00 PM",
+    "friday": "8:00 AM–8:00 PM",
+    "saturday": "8:00 AM–8:00 PM",
+    "sunday": "Emergency and by appointment",
+    "notes": "The homepage lists Mon–Sat 8:00 AM to 8:00 PM and Sunday emergency and by-appointment service, and mentions evening closings and flexible evening and weekend appointments."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary and certified loan signing agent who travels to homes, workplaces, hospitals, hospices, rehabilitation centers and senior care facilities; jail visits are not mentioned. Remote online notarization is not offered on the homepage. Call or text, or use the online scheduling form.",
+   "feeNotes": "As listed on 2026-12-06: $8.00 per original notarial certificate and $4.00 per certified copy (Maryland statutory fees), plus a mobile travel fee based on mileage and time from Baltimore, agreed in advance.",
+   "sources": [
+    {
+     "label": "Y.M.S. Notary LLC homepage (hours, services, fees)",
+     "url": "https://www.ymsnotary.com/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Ward Traveling Notary Public",
+   "area": "Baltimore City and Anne Arundel, Baltimore, Howard, Montgomery and Prince George’s counties (mobile)",
+   "address": null,
+   "phone": "(301) 965-1980",
+   "website": "https://wardtravelingnotarypublic.com/",
+   "bookingUrl": "https://wardtravelingnotarypublic.com/",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "9:30 AM–4:00 PM",
+    "sunday": "1:00 PM–4:00 PM",
+    "notes": "Business hours from the homepage: Monday–Friday 10:00 am–7:00 pm, Saturday 9:30 am–4:00 pm, Sunday 1:00 pm–4:00 pm. The page also says “After Hours Available — call us for details” and offers evening and weekend appointments."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile and in-office notary serving Maryland since 2016; travels to homes, offices, hospitals and other facilities and handles real estate signings. The homepage lists a mailing address at 6340 Security Blvd, Suite 100, Baltimore, MD 21207. Jail visits and remote online notarization are not mentioned. Text, call or email.",
+   "feeNotes": "No fees are published on the homepage.",
+   "sources": [
+    {
+     "label": "Ward Traveling Notary Public homepage",
+     "url": "https://wardtravelingnotarypublic.com/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Clutch Mobile Notary",
+   "area": "Baltimore City and Baltimore, Cecil, Harford, Carroll, Howard and Anne Arundel counties; based in Baltimore 21214 (mobile)",
+   "address": null,
+   "phone": "(410) 929-0569",
+   "website": "https://mobilenotarybaltimore.com/",
+   "bookingUrl": "https://mobilenotarybaltimore.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The homepage and coverage page say on-site notarization is available 24 hours a day, and to call, text or email 24 hours a day. No weekly hours are published."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": true
+   },
+   "visitNotes": "Mobile notary offering same-day, on-site notarizations across Baltimore and surrounding counties, plus remote online notarization from anywhere, 24 hours a day. Hospital and jail visits are not mentioned. Call, text or email.",
+   "feeNotes": "As listed on 2026-12-06: on-site notarization starting at $30; the coverage page says the $5 travel fee is waived in ZIP code 21214.",
+   "sources": [
+    {
+     "label": "Clutch Mobile Notary homepage",
+     "url": "https://mobilenotarybaltimore.com/"
+    },
+    {
+     "label": "Clutch Mobile Notary coverage area page",
+     "url": "https://mobilenotarybaltimore.com/coverage-area"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Heels and Hustle",
+   "area": "Baltimore City, Baltimore County and surrounding communities, priced by zone from Towson/Timonium (mobile)",
+   "address": null,
+   "phone": "(410) 979-2003",
+   "website": "https://www.heelsandhustle.net/",
+   "bookingUrl": "https://www.heelsandhustle.net/",
+   "hours": {
+    "monday": "By appointment",
+    "tuesday": "By appointment",
+    "wednesday": "By appointment",
+    "thursday": "By appointment",
+    "friday": "By appointment",
+    "saturday": "By appointment",
+    "sunday": "By appointment",
+    "notes": "No weekly hours are published. The pricing page lists surcharges for after-hours (evening), weekend, holiday and rush or same-day appointments, so those can be booked."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary who offers visits to hospitals, assisted living and nursing facilities, plus real estate and loan signings; jail visits and remote online notarization are not mentioned. Book online or call or text.",
+   "feeNotes": "Mobile convenience fees as listed on 2026-12-06 (Maryland notary fees per act are extra): general mobile appointment $65–$95 in Zone 1 (Towson/Timonium and nearby, 0–10 miles), $95–$145 in Zone 2 (10–20 miles), $145–$225 in Zone 3 (20–35 miles); after-hours (evenings) +$25–$75; weekend +$25–$75; holiday +$75–$150; rush/same-day +$50–$125.",
+   "sources": [
+    {
+     "label": "Heels and Hustle homepage",
+     "url": "https://www.heelsandhustle.net/"
+    },
+    {
+     "label": "Heels and Hustle pricing page",
+     "url": "https://www.heelsandhustle.net/pricing"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store (211 East Lombard St, Downtown / Inner Harbor)",
+   "area": "Downtown / Inner Harbor · 211 East Lombard St (walk-in)",
+   "address": "211 East Lombard St, Baltimore, MD 21202",
+   "phone": "(410) 659-9360",
+   "website": "https://locations.theupsstore.com/md/baltimore/211-east-lombard-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/md/baltimore/211-east-lombard-st/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/md/baltimore/211-east-lombard-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/md/baltimore/211-east-lombard-st"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store (3717 Boston St, Canton)",
+   "area": "Canton · 3717 Boston St (walk-in)",
+   "address": "3717 Boston St, Baltimore, MD 21224",
+   "phone": "(443) 873-6780",
+   "website": "https://locations.theupsstore.com/md/baltimore/3717-boston-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/md/baltimore/3717-boston-st/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/md/baltimore/3717-boston-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/md/baltimore/3717-boston-st"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store (841 E Fort Ave, South Baltimore / Riverside)",
+   "area": "South Baltimore / Riverside · 841 E Fort Ave (walk-in)",
+   "address": "841 E Fort Ave, Baltimore, MD 21230",
+   "phone": "(410) 625-0060",
+   "website": "https://locations.theupsstore.com/md/baltimore/841-e-fort-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/md/baltimore/841-e-fort-ave/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/md/baltimore/841-e-fort-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/md/baltimore/841-e-fort-ave"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store (6356 York Rd, Govans)",
+   "area": "Govans · 6356 York Rd (walk-in)",
+   "address": "6356 York Rd, Govans, MD 21212",
+   "phone": "(410) 832-3908",
+   "website": "https://locations.theupsstore.com/md/govans/6356-york-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/md/govans/6356-york-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:30 PM",
+    "tuesday": "8:30 AM–7:30 PM",
+    "wednesday": "8:30 AM–7:30 PM",
+    "thursday": "8:30 AM–7:30 PM",
+    "friday": "8:30 AM–7:30 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/md/govans/6356-york-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/md/govans/6356-york-rd"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store (6400 Baltimore National Pike, Catonsville area)",
+   "area": "Catonsville area, west of the city line · 6400 Baltimore National Pike (walk-in)",
+   "address": "6400 Baltimore National Pike, Baltimore, MD 21228",
+   "phone": "(410) 744-9406",
+   "website": "https://locations.theupsstore.com/md/baltimore/6400-baltimore-national-pike/notary",
+   "bookingUrl": "https://locations.theupsstore.com/md/baltimore/6400-baltimore-national-pike/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/md/baltimore/6400-baltimore-national-pike/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/md/baltimore/6400-baltimore-national-pike"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store (722 Dulaney Valley Road, Towson)",
+   "area": "Towson · 722 Dulaney Valley Road (walk-in)",
+   "address": "722 Dulaney Valley Road, Towson, MD 21204",
+   "phone": "(410) 821-0804",
+   "website": "https://locations.theupsstore.com/md/towson/722-dulaney-valley-road/notary",
+   "bookingUrl": "https://locations.theupsstore.com/md/towson/722-dulaney-valley-road/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/md/towson/722-dulaney-valley-road/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/md/towson/722-dulaney-valley-road"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store (1777 Reisterstown Rd W-22, Pikesville)",
+   "area": "Pikesville · 1777 Reisterstown Rd W-22 (walk-in)",
+   "address": "1777 Reisterstown Rd W-22, Pikesville, MD 21208",
+   "phone": "(410) 486-0030",
+   "website": "https://locations.theupsstore.com/md/pikesville/1777-reisterstown-rd-w-22/notary",
+   "bookingUrl": "https://locations.theupsstore.com/md/pikesville/1777-reisterstown-rd-w-22/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/md/pikesville/1777-reisterstown-rd-w-22/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/md/pikesville/1777-reisterstown-rd-w-22"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store (10999 Red Run Blvd, Owings Mills)",
+   "area": "Owings Mills (Red Run Blvd) · 10999 Red Run Blvd (walk-in)",
+   "address": "10999 Red Run Blvd, Owings Mills, MD 21117",
+   "phone": "(410) 581-8800",
+   "website": "https://locations.theupsstore.com/md/owings-mills/10999-red-run-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/md/owings-mills/10999-red-run-blvd/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/md/owings-mills/10999-red-run-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/md/owings-mills/10999-red-run-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store (9914 Reisterstown Rd, Owings Mills)",
+   "area": "Owings Mills (Reisterstown Rd) · 9914 Reisterstown Rd (walk-in)",
+   "address": "9914 Reisterstown Rd, Owings Mills, MD 21117",
+   "phone": "(443) 898-8446",
+   "website": "https://locations.theupsstore.com/md/owings-mills/9914-reisterstown-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/md/owings-mills/9914-reisterstown-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/md/owings-mills/9914-reisterstown-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/md/owings-mills/9914-reisterstown-rd"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store (5004 Honeygo Center Dr, Perry Hall)",
+   "area": "Perry Hall · 5004 Honeygo Center Dr (walk-in)",
+   "address": "5004 Honeygo Center Dr, Perry Hall, MD 21128",
+   "phone": "(410) 256-6320",
+   "website": "https://locations.theupsstore.com/md/perry-hall/5004-honeygo-center-dr/notary",
+   "bookingUrl": "https://locations.theupsstore.com/md/perry-hall/5004-honeygo-center-dr/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "9:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/md/perry-hall/5004-honeygo-center-dr/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/md/perry-hall/5004-honeygo-center-dr"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store (750 Concourse Circle, Middle River)",
+   "area": "Middle River · 750 Concourse Circle (walk-in)",
+   "address": "750 Concourse Circle, Middle River, MD 21220",
+   "phone": "(410) 344-6593",
+   "website": "https://locations.theupsstore.com/md/middle-river/750-concourse-circle/notary",
+   "bookingUrl": "https://locations.theupsstore.com/md/middle-river/750-concourse-circle/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/md/middle-river/750-concourse-circle/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/md/middle-river/750-concourse-circle"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store (6720 Ritchie Hwy, Glen Burnie)",
+   "area": "Glen Burnie · 6720 Ritchie Hwy (walk-in)",
+   "address": "6720 Ritchie Hwy, Glen Burnie, MD 21061",
+   "phone": "(410) 761-8933",
+   "website": "https://locations.theupsstore.com/md/glen-burnie/6720-ritchie-hwy/notary",
+   "bookingUrl": "https://locations.theupsstore.com/md/glen-burnie/6720-ritchie-hwy/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/md/glen-burnie/6720-ritchie-hwy/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/md/glen-burnie/6720-ritchie-hwy"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  }
+ ]
+}
