@@ -1,0 +1,737 @@
+{
+ "slug": "fl-orlando",
+ "city": "Orlando",
+ "citySlug": "orlando",
+ "state": "FL",
+ "stateName": "Florida",
+ "focus": "Orlando — Downtown, SoDo, Conway, MetroWest, Dr. Phillips, International Drive, Oak Ridge, Hunter’s Creek, Azalea Park, East Orlando, UCF and Lake Nona — and mobile notaries who travel across the Orlando metro",
+ "lastUpdated": "2026-12-07",
+ "intro": "After work in Orlando, the realistic notary options are mobile notaries who come to you and UPS Stores that post notary hours past 6:00 PM. This first Orlando page lists 5 mobile notary services whose own websites publish 24-hour, evening, weekend or after-hours appointments — 3 advertise 24/7 service and 2 offer remote online notarization — plus 14 UPS Store locations with published notary hours until 7:00 PM on weekdays: Downtown, SoDo, Hoffner Avenue near Conway, Kirkman Road, Conroy-Windermere Road, Dr. Phillips, International Drive, South John Young Parkway, South Orange Blossom Trail near Oak Ridge, Hunter’s Creek, South Semoran Boulevard, Chickasaw Trail, University Boulevard near UCF and Narcoossee Road near Lake Nona. 13 of those stores post Sunday notary hours. It is not a complete inventory: banks, independent shops, Orlando UPS Stores whose notary hours end by 6:30 PM or earlier (including College Park, East Colonial Drive, West Colonial Drive and Lake Nona’s Earhart Drive), and Winter Park, Kissimmee and Sanford storefronts are not covered. Florida caps the notary fee at $10 per notarial act; mobile travel and after-hours charges are separate. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+ "listings": [
+  {
+   "name": "Amanda Szymanski LLC",
+   "area": "Orange, Seminole and Volusia counties; home base Sanford (mobile)",
+   "address": null,
+   "phone": "(407) 719-1226",
+   "website": "https://amandaszymanski.com/",
+   "bookingUrl": "https://amandaszymanski.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The homepage and after-hours page say she is available 24 hours a day, 7 days a week, including evenings, weekends, overnight and holidays, with rush starts within 4 hours of booking. Standard time is Monday–Friday 8:00 AM–7:00 PM; evenings (7:00–10:00 PM weekdays), weekends, overnight (10:00 PM–8:00 AM) and holidays carry surcharges."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary who comes to homes, offices, hospitals and care facilities (nursing homes, assisted living, rehab and hospice) and offers jail and detention center visits and loan signings. Remote online notarization is not mentioned. Book online or call.",
+   "feeNotes": "As listed on 2026-12-07: a General Mobile Notary visit is from $75 plus a travel fee based on ZIP code and includes 1 to 3 stamps; each extra stamp is $10. Surcharges: evening and weekend +$50; overnight and holiday +$100; rush (start within 4 hours) +$40; surcharges add together.",
+   "sources": [
+    {
+     "label": "Amanda Szymanski LLC homepage (service area, pricing)",
+     "url": "https://amandaszymanski.com/"
+    },
+    {
+     "label": "Amanda Szymanski after-hours and rush page",
+     "url": "https://amandaszymanski.com/after-hours-notary/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Jeff Kaplan Mobile Notary Services",
+   "area": "Orlando and surrounding areas; based near Conway, 32812 (mobile)",
+   "address": "2246 Coach House Blvd #3, Orlando, FL 32812",
+   "phone": "(407) 448-3353",
+   "website": "https://jeffkaplanmobilenotaryservicesorlandofl.com/",
+   "bookingUrl": "https://jeffkaplanmobilenotaryservicesorlandofl.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The homepage lists business hours as Open 24 Hours Monday through Sunday and says he is available outside normal business hours and on weekends."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary who comes to your office, home, hospital, assisted living center or another convenient location. Jail visits and remote online notarization are not mentioned. Call to book.",
+   "feeNotes": "No fees are published on the homepage.",
+   "sources": [
+    {
+     "label": "Jeff Kaplan Mobile Notary Services homepage",
+     "url": "https://jeffkaplanmobilenotaryservicesorlandofl.com/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Quick Sign Notary (Orlando 24Hr Notary)",
+   "area": "Orlando, Winter Garden, Ocoee, Windermere, Clermont, Winter Park, Apopka, Kissimmee and surrounding Central Florida (mobile)",
+   "address": null,
+   "phone": "(689) 250-0887",
+   "website": "https://www.orlando24hrnotary.com/",
+   "bookingUrl": "https://www.orlando24hrnotary.com/",
+   "hours": {
+    "monday": "24/7 dispatch line",
+    "tuesday": "24/7 dispatch line",
+    "wednesday": "24/7 dispatch line",
+    "thursday": "24/7 dispatch line",
+    "friday": "24/7 dispatch line",
+    "saturday": "24/7 dispatch line",
+    "sunday": "24/7 dispatch line",
+    "notes": "The homepage describes a 24/7 mobile notary dispatch line and lists evening and weekend service. No weekly hours are published."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Mobile notary that travels to homes, businesses, hospitals, assisted living facilities and nursing homes; the site has hospital and jail directories (including Orange County Jail) and offers Remote Online Notary (RON) appointments for eligible documents. Book online or call.",
+   "feeNotes": "As listed on 2026-12-07: mobile notary services in Orlando starting at $79; the site says the exact price is confirmed before travel.",
+   "sources": [
+    {
+     "label": "Quick Sign Notary homepage",
+     "url": "https://www.orlando24hrnotary.com/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "PCS Mobile Notary Services",
+   "area": "Orange and Seminole counties, including Orlando, Winter Park, Lake Nona, Sanford, Maitland, Oviedo and Altamonte Springs (mobile)",
+   "address": null,
+   "phone": "(407) 702-0340",
+   "website": "https://www.pcsnotary.com/home-orlando-notary",
+   "bookingUrl": "https://www.pcsnotary.com/home-orlando-notary",
+   "hours": {
+    "monday": "Day, night, weekends and holidays by appointment",
+    "tuesday": "Day, night, weekends and holidays by appointment",
+    "wednesday": "Day, night, weekends and holidays by appointment",
+    "thursday": "Day, night, weekends and holidays by appointment",
+    "friday": "Day, night, weekends and holidays by appointment",
+    "saturday": "Day, night, weekends and holidays by appointment",
+    "sunday": "Day, night, weekends and holidays by appointment",
+    "notes": "The page says appointments are available day, night, weekends and holidays, and that the service is available evenings, weekends and holidays. No weekly hours are published."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Mobile notary for loan signings, powers of attorney, apostille courier service and general notarizations; visits homes, offices, hospitals or a public meeting spot. The page says remote online notary is available. Jail visits are not mentioned. Call or text.",
+   "feeNotes": "As listed on 2026-12-07: general notary work $10 per signature plus travel.",
+   "sources": [
+    {
+     "label": "PCS Mobile Notary Services Orlando page",
+     "url": "https://www.pcsnotary.com/home-orlando-notary"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Trinity McKown, Mobile Notary",
+   "area": "All of Orlando; based in Altamonte Springs (mobile)",
+   "address": null,
+   "phone": "(407) 378-8717",
+   "website": "https://hernotary.com/areas/orlando",
+   "bookingUrl": "https://hernotary.com/areas/orlando",
+   "hours": {
+    "monday": "6:00 PM–11:00 PM",
+    "tuesday": "6:00 PM–11:00 PM",
+    "wednesday": "6:00 PM–11:00 PM",
+    "thursday": "6:00 PM–11:00 PM",
+    "friday": "6:00 PM–11:00 PM",
+    "saturday": "6:00 PM–11:00 PM",
+    "sunday": "Open 24 hours",
+    "notes": "Hours of service from the Orlando page: Mon–Sat 6 PM–11 PM and Sunday 24 hours. The page also says to call or text anytime for emergencies."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Evening-and-Sunday mobile notary who meets you at your home, office, hospital or another location in Orlando; the page lists hospital visits. Jail visits and remote online notarization are not mentioned. Call or text.",
+   "feeNotes": "No fees are published on the Orlando page.",
+   "sources": [
+    {
+     "label": "Trinity McKown Orlando service-area page",
+     "url": "https://hernotary.com/areas/orlando"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store (424 E Central Blvd, Downtown Orlando)",
+   "area": "Downtown Orlando · 424 E Central Blvd (walk-in)",
+   "address": "424 E Central Blvd, Orlando, FL 32801",
+   "phone": "(407) 872-1057",
+   "website": "https://locations.theupsstore.com/fl/orlando/424-e-central-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/424-e-central-blvd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 10:00 AM – 4:00 PM; it lists Christmas Day, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/orlando/424-e-central-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/orlando/424-e-central-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store (2423 S Orange Ave, SoDo)",
+   "area": "SoDo · 2423 S Orange Ave (walk-in)",
+   "address": "2423 S Orange Ave, Orlando, FL 32806",
+   "phone": "(407) 849-1106",
+   "website": "https://locations.theupsstore.com/fl/orlando/2423-s-orange-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/2423-s-orange-ave/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/orlando/2423-s-orange-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/orlando/2423-s-orange-ave"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store (4409 Hoffner Ave, Conway)",
+   "area": "Conway / Belle Isle area · 4409 Hoffner Ave (walk-in)",
+   "address": "4409 Hoffner Ave, Orlando, FL 32812",
+   "phone": "(407) 851-5772",
+   "website": "https://locations.theupsstore.com/fl/orlando/4409-hoffner-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/4409-hoffner-ave/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/orlando/4409-hoffner-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/orlando/4409-hoffner-ave"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store (4630 S Kirkman Rd, MetroWest)",
+   "area": "MetroWest / Kirkman · 4630 S Kirkman Rd (walk-in)",
+   "address": "4630 S Kirkman Rd, Orlando, FL 32811",
+   "phone": "(407) 578-6322",
+   "website": "https://locations.theupsstore.com/fl/orlando/4630-s-kirkman-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/4630-s-kirkman-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "8:30 AM–4:00 PM",
+    "sunday": "11:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/orlando/4630-s-kirkman-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/orlando/4630-s-kirkman-rd"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store (8815 Conroy Windermere Rd, Conroy-Windermere Rd area)",
+   "area": "Conroy-Windermere Rd area · 8815 Conroy Windermere Rd (walk-in)",
+   "address": "8815 Conroy Windermere Rd, Orlando, FL 32835",
+   "phone": "(407) 909-9160",
+   "website": "https://locations.theupsstore.com/fl/orlando/8815-conroy-windermere-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/8815-conroy-windermere-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 10:00 AM – 4:00 PM; it lists Christmas Day, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/orlando/8815-conroy-windermere-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/orlando/8815-conroy-windermere-rd"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store (7512 Doctor Phillips Blvd, Dr. Phillips)",
+   "area": "Dr. Phillips · 7512 Doctor Phillips Blvd (walk-in)",
+   "address": "7512 Doctor Phillips Blvd, Orlando, FL 32819",
+   "phone": "(407) 352-3767",
+   "website": "https://locations.theupsstore.com/fl/orlando/7512-doctor-phillips-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/7512-doctor-phillips-blvd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/orlando/7512-doctor-phillips-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/orlando/7512-doctor-phillips-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store (8015 International Dr, International Drive)",
+   "area": "International Drive · 8015 International Dr (walk-in)",
+   "address": "8015 International Dr, Orlando, FL 32819",
+   "phone": "(407) 413-5858",
+   "website": "https://locations.theupsstore.com/fl/orlando/8015-international-dr/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/8015-international-dr/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/orlando/8015-international-dr/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/orlando/8015-international-dr"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store (5143 S John Young Pkwy, South John Young Pkwy)",
+   "area": "South John Young Pkwy · 5143 S John Young Pkwy (walk-in)",
+   "address": "5143 S John Young Pkwy, Orlando, FL 32839",
+   "phone": "(407) 776-2334",
+   "website": "https://locations.theupsstore.com/fl/orlando/5143-s-john-young-pkwy/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/5143-s-john-young-pkwy/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–5:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/orlando/5143-s-john-young-pkwy/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/orlando/5143-s-john-young-pkwy"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store (7041 S Orange Blossom Trail, Oak Ridge area)",
+   "area": "Oak Ridge area · 7041 S Orange Blossom Trail (walk-in)",
+   "address": "7041 S Orange Blossom Trail, Orlando, FL 32809",
+   "phone": "(407) 698-1411",
+   "website": "https://locations.theupsstore.com/fl/orlando/7041-s-orange-blossom-trail/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/7041-s-orange-blossom-trail/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/orlando/7041-s-orange-blossom-trail/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/orlando/7041-s-orange-blossom-trail"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store (3956 Town Center Blvd, Hunter’s Creek)",
+   "area": "Hunter’s Creek · 3956 Town Center Blvd (walk-in)",
+   "address": "3956 Town Center Blvd, Orlando, FL 32837",
+   "phone": "(407) 855-8766",
+   "website": "https://locations.theupsstore.com/fl/orlando/3956-town-center-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/3956-town-center-blvd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:30 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/orlando/3956-town-center-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/orlando/3956-town-center-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store (3936 S Semoran Blvd, Azalea Park)",
+   "area": "Azalea Park / Semoran · 3936 S Semoran Blvd (walk-in)",
+   "address": "3936 S Semoran Blvd, Orlando, FL 32822",
+   "phone": "(407) 381-1640",
+   "website": "https://locations.theupsstore.com/fl/orlando/3936-s-semoran-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/3936-s-semoran-blvd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/orlando/3936-s-semoran-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/orlando/3936-s-semoran-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store (509 S Chickasaw Trail, East Orlando)",
+   "area": "East Orlando (Chickasaw Trail) · 509 S Chickasaw Trail (walk-in)",
+   "address": "509 S Chickasaw Trail, Orlando, FL 32825",
+   "phone": "(407) 382-3787",
+   "website": "https://locations.theupsstore.com/fl/orlando/509-s-chickasaw-trail/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/509-s-chickasaw-trail/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/orlando/509-s-chickasaw-trail/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/orlando/509-s-chickasaw-trail"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store (10151 University Blvd, UCF)",
+   "area": "UCF / University Blvd · 10151 University Blvd (walk-in)",
+   "address": "10151 University Blvd, Orlando, FL 32817",
+   "phone": "(407) 657-7070",
+   "website": "https://locations.theupsstore.com/fl/orlando/10151-university-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/10151-university-blvd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/orlando/10151-university-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/orlando/10151-university-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store (11954 Narcoosee Road, Lake Nona)",
+   "area": "Lake Nona / Narcoossee Rd · 11954 Narcoosee Road (walk-in)",
+   "address": "11954 Narcoosee Road, Orlando, FL 32832",
+   "phone": "(407) 313-1992",
+   "website": "https://locations.theupsstore.com/fl/orlando/11954-narcoosee-road/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/11954-narcoosee-road/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/orlando/11954-narcoosee-road/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/orlando/11954-narcoosee-road"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  }
+ ]
+}
