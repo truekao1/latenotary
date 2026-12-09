@@ -1,0 +1,780 @@
+{
+ "slug": "nc-charlotte",
+ "city": "Charlotte",
+ "citySlug": "charlotte",
+ "state": "NC",
+ "stateName": "North Carolina",
+ "focus": "Charlotte — Uptown, South End, Midtown, Elizabeth, East Charlotte, West and Northwest Charlotte, SouthPark, Carmel Road, South Blvd, Steele Creek, Berewick, Ballantyne area, University City and Prosperity Church — and mobile notaries who travel across the Charlotte metro",
+ "lastUpdated": "2026-12-08",
+ "intro": "After work in Charlotte, the realistic notary options are mobile notaries who come to you and UPS Stores that post notary hours until 7:00 PM or later. This first Charlotte page lists 4 mobile notary services whose own websites publish 24-hour, emergency, evening or weekend appointments — 3 advertise 24-hour or 24/7 service, 3 mention hospital or care-facility visits, and 1 lists remote online notarization — plus 16 UPS Store locations with published notary hours until at least 7:00 PM on weekdays: South End, Midtown, Elizabeth, Eastway Drive, Wilkinson Boulevard, Corning Place in northwest Charlotte, SouthPark, Carmel Road, South Boulevard, two on South Tryon Street in the Steele Creek area, Berewick, Rea Road near Ballantyne (until 7:30 PM), University City, East W.T. Harris Boulevard and Prosperity Church Road (until 8:00 PM). 13 of those stores post Sunday notary hours. It is not a complete inventory: banks, independent shops, Charlotte UPS Stores whose notary hours end by 6:30 PM or earlier (including Uptown on East 5th Street, Selwyn Avenue, Tyvola Road and North Tryon Street), and Matthews, Pineville, Huntersville and Mint Hill storefronts are not covered. North Carolina sets the notary fee at $10 per notarized principal signature; mobile travel charges are separate. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+ "listings": [
+  {
+   "name": "Mobile Notary & Fingerprinting (Charlotte)",
+   "area": "Charlotte and surrounding towns; office near Camp Road, 28206 (mobile; office by appointment only)",
+   "address": "330 Camp Road B69, Charlotte, NC 28206",
+   "phone": "(704) 800-6582",
+   "website": "https://charlotte.mnandf.com/",
+   "bookingUrl": "https://charlotte.mnandf.com/",
+   "hours": {
+    "monday": "Appointments available 24 hours",
+    "tuesday": "Appointments available 24 hours",
+    "wednesday": "Appointments available 24 hours",
+    "thursday": "Appointments available 24 hours",
+    "friday": "Appointments available 24 hours",
+    "saturday": "Appointments available 24 hours",
+    "sunday": "Appointments available 24 hours",
+    "notes": "The site’s business-hours section says “Appointments available 24 hours,” lists Monday–Friday 9:00 AM–6:00 PM for online and telephone service, and says after-hours and weekend appointments are available by voicemail. Services at the office are by appointment only."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary and fingerprinting company that comes to homes, offices, hotels, hospitals, retirement communities, assisted living and nursing homes, and correctional facilities (all listed as location types on its request form). It advertises after-hours, weekend and emergency appointments. Remote online notarization is not mentioned (it offers remote I-9 verification, which is different). Request online or call.",
+   "feeNotes": "No fees are published on the page; it quotes each job after a request.",
+   "sources": [
+    {
+     "label": "Mobile Notary & Fingerprinting Charlotte homepage (hours, address, services)",
+     "url": "https://charlotte.mnandf.com/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Integrity Closings CLT",
+   "area": "Charlotte, Matthews, Mint Hill, Concord, Pineville, Monroe and nearby areas (mobile)",
+   "address": null,
+   "phone": "(980) 372-4103",
+   "website": "https://www.integrityclosingsclt.com/",
+   "bookingUrl": "https://www.integrityclosingsclt.com/",
+   "hours": {
+    "monday": "24-hour emergency service",
+    "tuesday": "24-hour emergency service",
+    "wednesday": "24-hour emergency service",
+    "thursday": "24-hour emergency service",
+    "friday": "24-hour emergency service",
+    "saturday": "24-hour emergency service",
+    "sunday": "Not published",
+    "notes": "The homepage says it offers same-day and 24-hour emergency notarizations Monday–Saturday, with hospital bedside visits available around the clock Monday through Saturday. The FAQ says same-day service includes evenings and weekends by appointment. No Sunday hours are published separately."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary and NNA-certified signing agent who meets you at home, the office, a hospital, hospice, nursing home or assisted living facility. Jail visits and remote online notarization are not mentioned. Book online or call.",
+   "feeNotes": "As listed on 2026-12-08 in the FAQ: $10 per notarized principal signature (North Carolina’s fee), plus travel reimbursement at the IRS mileage rate ($0.76 per mile), agreed before the appointment.",
+   "sources": [
+    {
+     "label": "Integrity Closings CLT homepage",
+     "url": "https://www.integrityclosingsclt.com/"
+    },
+    {
+     "label": "Integrity Closings CLT FAQ (fees, evenings and weekends)",
+     "url": "https://www.integrityclosingsclt.com/faq"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "24/7 Excellence Notary Services",
+   "area": "North Charlotte office (28269) and mobile signings across Charlotte and surrounding areas",
+   "address": null,
+   "phone": "(980) 245-1337",
+   "website": "https://www.247excellencenotary.org/",
+   "bookingUrl": "https://www.247excellencenotary.org/",
+   "hours": {
+    "monday": "By appointment; evenings and weekends by request",
+    "tuesday": "By appointment; evenings and weekends by request",
+    "wednesday": "By appointment; evenings and weekends by request",
+    "thursday": "By appointment; evenings and weekends by request",
+    "friday": "By appointment; evenings and weekends by request",
+    "saturday": "By appointment; evenings and weekends by request",
+    "sunday": "By appointment; evenings and weekends by request",
+    "notes": "The homepage says office appointments are “By Appointment: Evenings & weekends by request” and lists after-hours appointments. No weekly hours are published. The office address is shown only as Charlotte, NC 28269."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile and in-office notary and loan signing agent; the homepage lists hospital and senior-living signings and asks for an appointment request form for hospital visits and after-hours requests. Jail visits and remote online notarization are not mentioned.",
+   "feeNotes": "No fees are published on the homepage.",
+   "sources": [
+    {
+     "label": "24/7 Excellence Notary Services homepage",
+     "url": "https://www.247excellencenotary.org/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "First Class Signature Notary",
+   "area": "Charlotte and surrounding areas (mobile)",
+   "address": null,
+   "phone": "(914) 262-8333",
+   "website": "https://www.firstclasssignaturenotary.com/",
+   "bookingUrl": "https://www.firstclasssignaturenotary.com/",
+   "hours": {
+    "monday": "24/7 (as advertised)",
+    "tuesday": "24/7 (as advertised)",
+    "wednesday": "24/7 (as advertised)",
+    "thursday": "24/7 (as advertised)",
+    "friday": "24/7 (as advertised)",
+    "saturday": "24/7 (as advertised)",
+    "sunday": "24/7 (as advertised)",
+    "notes": "The homepage advertises “24/7 - Mobile Notary Services in Charlotte and Surrounding Areas.” No weekly hours are published."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": true
+   },
+   "visitNotes": "Mobile notary for general notarizations, loan signings, apostilles and estate packages; the homepage lists remote online notarization (RON) pricing. Hospital and jail visits are not mentioned. Book online or call.",
+   "feeNotes": "As listed on 2026-12-08: general notarization $10 per seal; travel fee $30–$125; loan signings $75–$200; apostille $150–$250 per document; RON $25–$40 per seal; estate packages $125–$200.",
+   "sources": [
+    {
+     "label": "First Class Signature Notary homepage (services and prices)",
+     "url": "https://www.firstclasssignaturenotary.com/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store (1800 Camden Rd, South End)",
+   "area": "South End · 1800 Camden Rd (walk-in)",
+   "address": "1800 Camden Rd, Charlotte, NC 28203",
+   "phone": "(704) 342-1950",
+   "website": "https://locations.theupsstore.com/nc/charlotte/1800-camden-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/1800-camden-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. North Carolina sets the notary fee at $10 per notarized principal signature.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/1800-camden-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/1800-camden-rd"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store (601 S Kings Drive, Midtown)",
+   "area": "Midtown · 601 S Kings Drive (walk-in)",
+   "address": "601 S Kings Drive, Charlotte, NC 28204",
+   "phone": "(704) 900-5031",
+   "website": "https://locations.theupsstore.com/nc/charlotte/601-s-kings-drive/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/601-s-kings-drive/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 12 as 8:00 AM – 6:00 PM, December 13 as 10:00 AM – 5:00 PM, December 19 as 8:00 AM – 6:00 PM, December 20 as 10:00 AM – 5:00 PM and December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. North Carolina sets the notary fee at $10 per notarized principal signature.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/601-s-kings-drive/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/601-s-kings-drive"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store (401 Hawthorne Lane, Elizabeth)",
+   "area": "Elizabeth · 401 Hawthorne Lane (walk-in)",
+   "address": "401 Hawthorne Lane, Charlotte, NC 28204",
+   "phone": "(704) 370-6030",
+   "website": "https://locations.theupsstore.com/nc/charlotte/401-hawthorne-lane/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/401-hawthorne-lane/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. North Carolina sets the notary fee at $10 per notarized principal signature.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/401-hawthorne-lane/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/401-hawthorne-lane"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store (3124 Eastway Dr)",
+   "area": "Eastway Dr · 3124 Eastway Dr (walk-in)",
+   "address": "3124 Eastway Dr, Charlotte, NC 28205",
+   "phone": "(980) 224-7275",
+   "website": "https://locations.theupsstore.com/nc/charlotte/3124-eastway-dr/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/3124-eastway-dr/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. North Carolina sets the notary fee at $10 per notarized principal signature.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/3124-eastway-dr/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/3124-eastway-dr"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store (3250 Wilkinson Blvd)",
+   "area": "Wilkinson Blvd · 3250 Wilkinson Blvd (walk-in)",
+   "address": "3250 Wilkinson Blvd, Charlotte, NC 28208",
+   "phone": "(704) 885-0619",
+   "website": "https://locations.theupsstore.com/nc/charlotte/3250-wilkinson-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/3250-wilkinson-blvd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. North Carolina sets the notary fee at $10 per notarized principal signature.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/3250-wilkinson-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/3250-wilkinson-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store (4009 Corning Place Dr, Northwest Charlotte)",
+   "area": "Northwest Charlotte · 4009 Corning Place Dr (walk-in)",
+   "address": "4009 Corning Place Dr, Charlotte, NC 28216",
+   "phone": "(704) 971-0130",
+   "website": "https://locations.theupsstore.com/nc/charlotte/4009-corning-place-dr/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/4009-corning-place-dr/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "9:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. North Carolina sets the notary fee at $10 per notarized principal signature.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/4009-corning-place-dr/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/4009-corning-place-dr"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store (7804-C Fairview Rd, SouthPark)",
+   "area": "SouthPark · 7804-C Fairview Rd (walk-in)",
+   "address": "7804-C Fairview Rd, Charlotte, NC 28226",
+   "phone": "(704) 442-8190",
+   "website": "https://locations.theupsstore.com/nc/charlotte/7804-c-fairview-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/7804-c-fairview-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM, December 31 as 8:30 AM – 3:00 PM and January 18, 2027 as 8:30 AM – 7:00 PM; it lists Christmas Day and New Year’s Day as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. North Carolina sets the notary fee at $10 per notarized principal signature.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/7804-c-fairview-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/7804-c-fairview-rd"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store (4100 Carmel Rd)",
+   "area": "Carmel Rd · 4100 Carmel Rd (walk-in)",
+   "address": "4100 Carmel Rd, Charlotte, NC 28226",
+   "phone": "(704) 541-1161",
+   "website": "https://locations.theupsstore.com/nc/charlotte/4100-carmel-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/4100-carmel-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 9:00 AM – 3:00 PM; it lists Christmas Day, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. North Carolina sets the notary fee at $10 per notarized principal signature.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/4100-carmel-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/4100-carmel-rd"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store (6823 South Blvd)",
+   "area": "South Blvd · 6823 South Blvd (walk-in)",
+   "address": "6823 South Blvd, Charlotte, NC 28217",
+   "phone": "(704) 910-6065",
+   "website": "https://locations.theupsstore.com/nc/charlotte/6823-south-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/6823-south-blvd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. North Carolina sets the notary fee at $10 per notarized principal signature.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/6823-south-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/6823-south-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store (8116 South Tryon St, Steele Creek area)",
+   "area": "Steele Creek area (S Tryon St) · 8116 South Tryon St (walk-in)",
+   "address": "8116 South Tryon St, Charlotte, NC 28273",
+   "phone": "(704) 583-2100",
+   "website": "https://locations.theupsstore.com/nc/charlotte/8116-south-tryon-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/8116-south-tryon-st/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "10:00 AM–3:30 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. North Carolina sets the notary fee at $10 per notarized principal signature.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/8116-south-tryon-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/8116-south-tryon-st"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store (13000 S Tryon St, Steele Creek)",
+   "area": "Steele Creek (S Tryon St) · 13000 S Tryon St (walk-in)",
+   "address": "13000 S Tryon St, Charlotte, NC 28278",
+   "phone": "(704) 588-8595",
+   "website": "https://locations.theupsstore.com/nc/charlotte/13000-s-tryon-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/13000-s-tryon-st/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. North Carolina sets the notary fee at $10 per notarized principal signature.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/13000-s-tryon-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/13000-s-tryon-st"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store (4833 Berewick Town Center Dr)",
+   "area": "Berewick · 4833 Berewick Town Center Dr (walk-in)",
+   "address": "4833 Berewick Town Center Dr, Charlotte, NC 28278",
+   "phone": "(704) 900-8830",
+   "website": "https://locations.theupsstore.com/nc/charlotte/4833-berewick-town-center-dr/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/4833-berewick-town-center-dr/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. North Carolina sets the notary fee at $10 per notarized principal signature.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/4833-berewick-town-center-dr/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/4833-berewick-town-center-dr"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store (9935 Rea Rd)",
+   "area": "Rea Rd near Ballantyne · 9935 Rea Rd (walk-in)",
+   "address": "9935 Rea Rd, Charlotte, NC 28277",
+   "phone": "(704) 943-1350",
+   "website": "https://locations.theupsstore.com/nc/charlotte/9935-rea-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/9935-rea-rd/notary",
+   "hours": {
+    "monday": "7:30 AM–7:30 PM",
+    "tuesday": "7:30 AM–7:30 PM",
+    "wednesday": "7:30 AM–7:30 PM",
+    "thursday": "7:30 AM–7:30 PM",
+    "friday": "7:30 AM–7:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 12 as 8:30 AM – 5:00 PM, December 13 as 10:00 AM – 5:00 PM, December 14 as 7:30 AM – 8:00 PM, December 15 as 7:30 AM – 8:00 PM, December 16 as 7:30 AM – 8:00 PM, December 17 as 7:30 AM – 8:00 PM, December 18 as 7:30 AM – 8:00 PM, December 19 as 8:30 AM – 5:00 PM, December 24 as 7:30 AM – 5:00 PM, December 31 as 7:30 AM – 5:00 PM and New Year’s Day as 10:00 AM – 3:00 PM; it lists Christmas Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. North Carolina sets the notary fee at $10 per notarized principal signature.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/9935-rea-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/9935-rea-rd"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store (8640 University City Blvd)",
+   "area": "University City · 8640 University City Blvd (walk-in)",
+   "address": "8640 University City Blvd, Charlotte, NC 28213",
+   "phone": "(704) 549-8935",
+   "website": "https://locations.theupsstore.com/nc/charlotte/8640-university-city-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/8640-university-city-blvd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. North Carolina sets the notary fee at $10 per notarized principal signature.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/8640-university-city-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/8640-university-city-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store (7209 E W.T. Harris Blvd, East Charlotte)",
+   "area": "East Charlotte · 7209 E W.T. Harris Blvd (walk-in)",
+   "address": "7209 E W.T. Harris Blvd, Charlotte, NC 28227",
+   "phone": "(704) 567-1545",
+   "website": "https://locations.theupsstore.com/nc/charlotte/7209-e-wt-harris-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/7209-e-wt-harris-blvd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. North Carolina sets the notary fee at $10 per notarized principal signature.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/7209-e-wt-harris-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/7209-e-wt-harris-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store (3020-I Prosperity Church Rd)",
+   "area": "Prosperity Church Rd · 3020-I Prosperity Church Rd (walk-in)",
+   "address": "3020-I Prosperity Church Rd, Charlotte, NC 28269",
+   "phone": "(704) 594-9606",
+   "website": "https://locations.theupsstore.com/nc/charlotte/3020-i-prosperity-church-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/3020-i-prosperity-church-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–8:00 PM",
+    "tuesday": "8:30 AM–8:00 PM",
+    "wednesday": "8:30 AM–8:00 PM",
+    "thursday": "8:30 AM–8:00 PM",
+    "friday": "8:30 AM–8:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. North Carolina sets the notary fee at $10 per notarized principal signature.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/3020-i-prosperity-church-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/3020-i-prosperity-church-rd"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  }
+ ]
+}
