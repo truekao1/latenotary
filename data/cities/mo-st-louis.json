@@ -1,0 +1,637 @@
+{
+ "slug": "mo-st-louis",
+ "city": "St. Louis",
+ "citySlug": "st-louis",
+ "state": "MO",
+ "stateName": "Missouri",
+ "focus": "St. Louis — North County and St. Louis Hills — plus inner St. Louis County (Affton, Brentwood, Creve Coeur, Florissant, Kirkwood, Warson Woods, Manchester and Ballwin), and mobile notaries who travel across the St. Louis metro",
+ "lastUpdated": "2026-12-09",
+ "intro": "After work in St. Louis, the realistic notary options are mobile notaries who come to you and UPS Stores that post evening or weekend notary hours. This first St. Louis page lists 5 mobile notary services whose own websites publish evening and weekend hours — Capital Notary advertises 24/7 service and remote online notarization, Now Notary lists hours until 10:00 PM Monday through Saturday, and 4 mention hospital or care-facility visits — plus 10 UPS Store locations whose official notary pages list hours past 6:00 PM on weekdays or Sunday notary hours: North County on New Halls Ferry Road, St. Louis Hills at Hampton Village, Affton, Brentwood, Creve Coeur, Florissant, Kirkwood, Warson Woods, Manchester and Ballwin. Three of those stores (New Halls Ferry, Creve Coeur and Ballwin) post weekday notary hours until 7:00 PM, and 7 post Sunday notary hours. It is not a complete inventory: banks, independent shops, St. Charles County storefronts and St. Louis-area UPS Stores whose notary hours end by 4:00 PM or are not published (including the Central West End, Tesson Ferry, Olivette, Des Peres, Maryland Heights and Richmond Heights stores) are not covered. Missouri caps the notary fee at $5 per signature; mobile travel charges are separate and must be agreed in advance. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+ "listings": [
+  {
+   "name": "Now Notary",
+   "area": "St. Louis City and St. Louis County (mobile)",
+   "address": null,
+   "phone": "(314) 669-6353",
+   "website": "https://nownotarystl.com/",
+   "bookingUrl": "https://nownotarystl.com/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM",
+    "tuesday": "8:00 AM–10:00 PM",
+    "wednesday": "8:00 AM–10:00 PM",
+    "thursday": "8:00 AM–10:00 PM",
+    "friday": "8:00 AM–10:00 PM",
+    "saturday": "8:00 AM–10:00 PM",
+    "sunday": "Not published",
+    "notes": "The website lists hours as “Mon–Sat · 8a–10p” and says evenings and weekends are welcome and same-day appointments are available. No Sunday hours are published."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary and NNA signing agent that travels to offices, hospitals and homes in St. Louis City and County; it says most appointments are booked and completed within 24 hours. It mentions e-notary for select documents but does not advertise remote online notarization, so the RON flag is off. Jail visits are not mentioned. Call, text or email.",
+   "feeNotes": "No fees are published; the site says it quotes a flat rate and offers flat travel rates within St. Louis City and County. Missouri caps the notary fee at $5 per signature for an acknowledgment or jurat; a travel fee is separate and must be agreed in advance.",
+   "sources": [
+    {
+     "label": "Now Notary homepage (hours, area, services)",
+     "url": "https://nownotarystl.com/"
+    },
+    {
+     "label": "Missouri Revised Statutes § 486.685 (notary fees)",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=486.685"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Guhl Mobile Notary Services",
+   "area": "St. Louis area, traveling from Arnold, MO (mobile; by appointment only)",
+   "address": null,
+   "phone": "(314) 341-1162",
+   "website": "http://www.guhlmobilenotary.com/",
+   "bookingUrl": "http://www.guhlmobilenotary.com/",
+   "hours": {
+    "monday": "8:00 AM–8:00 PM",
+    "tuesday": "8:00 AM–8:00 PM",
+    "wednesday": "8:00 AM–8:00 PM",
+    "thursday": "8:00 AM–8:00 PM",
+    "friday": "8:00 AM–8:00 PM",
+    "saturday": "8:00 AM–8:00 PM",
+    "sunday": "1:00 PM–8:00 PM",
+    "notes": "The website lists 8:00 a.m.–8:00 p.m. Monday–Saturday and 1:00 p.m.–8:00 p.m. on Sundays as the hours it takes calls, and says appointments include mornings, evenings and weekends. Urgent same-day appointments are offered when possible."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Traveling notary and certified notary signing agent who comes to your home, business, hospital or another location, by appointment only. Jail visits and remote online notarization are not mentioned.",
+   "feeNotes": "No fees are published on the homepage. Missouri caps the notary fee at $5 per signature for an acknowledgment or jurat; a travel fee is separate and must be agreed in advance.",
+   "sources": [
+    {
+     "label": "Guhl Mobile Notary Services homepage",
+     "url": "http://www.guhlmobilenotary.com/"
+    },
+    {
+     "label": "Missouri Revised Statutes § 486.685 (notary fees)",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=486.685"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Capital Notary",
+   "area": "St. Louis City, St. Louis County, Jefferson County and St. Charles County (mobile and remote)",
+   "address": null,
+   "phone": "(314) 949-3176",
+   "website": "https://capitalnotary.net/",
+   "bookingUrl": "https://capitalnotary.net/",
+   "hours": {
+    "monday": "24 hours (as advertised)",
+    "tuesday": "24 hours (as advertised)",
+    "wednesday": "24 hours (as advertised)",
+    "thursday": "24 hours (as advertised)",
+    "friday": "24 hours (as advertised)",
+    "saturday": "24 hours (as advertised)",
+    "sunday": "24 hours (as advertised)",
+    "notes": "The homepage advertises “24 Hours a Day 365 Days a Year. We Come to You.” and lists 24/7 availability. No weekly schedule is published."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": true
+   },
+   "visitNotes": "Mobile notary that describes itself as a Missouri certified RON (remote online notarization) and mobile notary. Hospital and jail visits are not mentioned on the homepage. It accepts cards, Venmo, PayPal, CashApp, cash and check. Book online or call.",
+   "feeNotes": "As listed on Dec 9, 2026 on the homepage: $5.00 per signature. Travel fees are not published.",
+   "sources": [
+    {
+     "label": "Capital Notary homepage (hours, fee, RON)",
+     "url": "https://capitalnotary.net/"
+    },
+    {
+     "label": "Missouri Revised Statutes § 486.685 (notary fees)",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=486.685"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Drop It On The Dot",
+   "area": "Based in St. Charles (63301); serves St. Charles, St. Louis, Jefferson, Franklin and Lincoln counties (mobile)",
+   "address": null,
+   "phone": "(314) 252-0310",
+   "website": "https://www.dropitonthedot.net/",
+   "bookingUrl": "https://www.dropitonthedot.net/",
+   "hours": {
+    "monday": "8:00 AM–8:00 PM",
+    "tuesday": "8:00 AM–8:00 PM",
+    "wednesday": "8:00 AM–8:00 PM",
+    "thursday": "8:00 AM–8:00 PM",
+    "friday": "8:00 AM–8:00 PM",
+    "saturday": "9:00 AM–6:00 PM",
+    "sunday": "9:00 AM–6:00 PM",
+    "notes": "The website footer lists Mon–Fri 8am–8pm and Sat–Sun 9am–6pm, and the FAQ says same-day, evening and weekend appointments are offered across St. Louis and St. Charles County."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Bonded, insured mobile notary and certified loan signing agent based in St. Charles. The FAQ says it regularly travels to hospitals, rehab centers and nursing homes in St. Louis. Jail visits and remote online notarization are not mentioned. Book online or call.",
+   "feeNotes": "No fees are published; the FAQ says it confirms the total, including a travel fee, before arriving. Missouri caps the notary fee at $5 per signature for an acknowledgment or jurat; a travel fee is separate and must be agreed in advance.",
+   "sources": [
+    {
+     "label": "Drop It On The Dot homepage (hours, area, FAQ)",
+     "url": "https://www.dropitonthedot.net/"
+    },
+    {
+     "label": "Missouri Revised Statutes § 486.685 (notary fees)",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=486.685"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Close MO Deals (CMD)",
+   "area": "St. Louis City, St. Louis County, St. Charles County and Jefferson County; office near the Central West End by appointment only (mobile)",
+   "address": "20 S Sarah Street, St. Louis, MO 63108",
+   "phone": "(314) 819-2022",
+   "website": "https://closemodeals.com/",
+   "bookingUrl": "https://closemodeals.com/cmd-hours",
+   "hours": {
+    "monday": "7:00 AM–8:00 PM",
+    "tuesday": "7:00 AM–8:00 PM",
+    "wednesday": "7:00 AM–8:00 PM",
+    "thursday": "7:00 AM–8:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "9:00 AM–3:00 PM",
+    "notes": "The CMD Hours page lists regular hours of Monday–Friday 7:00 a.m. to 8:00 p.m. and Saturday–Sunday 9:00 a.m. to 3:00 p.m., and says same-day, after-hours, weekend, holiday and emergency visits are available when an agent can be assigned, with the timing added to the quote. The office is by appointment only; no walk-ins."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary team that visits homes, offices, title or attorney offices, hospitals and care facilities; the site has a separate Hospital Notary page. Jail visits and remote online notarization are not mentioned on the hours page. Call or text first for same-day or tonight visits, and send the online request too.",
+   "feeNotes": "No prices on the hours page; it says every visit is quoted up front and links to a Starting Prices page. Missouri caps the notary fee at $5 per signature for an acknowledgment or jurat; a travel fee is separate and must be agreed in advance.",
+   "sources": [
+    {
+     "label": "Close MO Deals hours and availability page",
+     "url": "https://closemodeals.com/cmd-hours"
+    },
+    {
+     "label": "Missouri Revised Statutes § 486.685 (notary fees)",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=486.685"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store (10990 New Halls Ferry Rd)",
+   "area": "North County · 10990 New Halls Ferry Rd (walk-in)",
+   "address": "10990 New Halls Ferry Rd, St. Louis, MO 63136",
+   "phone": "(314) 867-9400",
+   "website": "https://locations.theupsstore.com/mo/saint-louis/10990-new-halls-ferry-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/saint-louis/10990-new-halls-ferry-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "10:00 AM–3:30 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. Missouri caps the notary fee at $5 per signature for an acknowledgment or jurat.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/saint-louis/10990-new-halls-ferry-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/saint-louis/10990-new-halls-ferry-rd"
+    },
+    {
+     "label": "Missouri Revised Statutes § 486.685 (notary fees)",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=486.685"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store (60 Hampton Village Plaza)",
+   "area": "St. Louis Hills · 60 Hampton Village Plaza (walk-in)",
+   "address": "60 Hampton Village Plaza, St. Louis, MO 63109",
+   "phone": "(314) 226-9555",
+   "website": "https://locations.theupsstore.com/mo/saint-louis/60-hampton-village-plaza/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/saint-louis/60-hampton-village-plaza/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "10:00 AM–3:30 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. Missouri caps the notary fee at $5 per signature for an acknowledgment or jurat.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/saint-louis/60-hampton-village-plaza/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/saint-louis/60-hampton-village-plaza"
+    },
+    {
+     "label": "Missouri Revised Statutes § 486.685 (notary fees)",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=486.685"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store (87 Grasso Plaza Shopping Center, Affton)",
+   "area": "Affton · 87 Grasso Plaza Shopping Center (walk-in)",
+   "address": "87 Grasso Plaza Shopping Center, Affton, MO 63123",
+   "phone": "(314) 631-0100",
+   "website": "https://locations.theupsstore.com/mo/affton/87-grasso-plaza-shopping-center/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/affton/87-grasso-plaza-shopping-center/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "8:30 AM–2:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. Missouri caps the notary fee at $5 per signature for an acknowledgment or jurat.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/affton/87-grasso-plaza-shopping-center/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/affton/87-grasso-plaza-shopping-center"
+    },
+    {
+     "label": "Missouri Revised Statutes § 486.685 (notary fees)",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=486.685"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store (8816 Manchester Rd, Brentwood)",
+   "area": "Brentwood · 8816 Manchester Rd (walk-in)",
+   "address": "8816 Manchester Rd, Brentwood, MO 63144",
+   "phone": "(314) 962-1622",
+   "website": "https://locations.theupsstore.com/mo/brentwood/8816-manchester-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/brentwood/8816-manchester-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. Missouri caps the notary fee at $5 per signature for an acknowledgment or jurat.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/brentwood/8816-manchester-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/brentwood/8816-manchester-rd"
+    },
+    {
+     "label": "Missouri Revised Statutes § 486.685 (notary fees)",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=486.685"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store (11469 Olive Blvd, Creve Coeur)",
+   "area": "Creve Coeur · 11469 Olive Blvd (walk-in)",
+   "address": "11469 Olive Blvd, Creve Coeur, MO 63141",
+   "phone": "(314) 991-1010",
+   "website": "https://locations.theupsstore.com/mo/creve-coeur/11469-olive-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/creve-coeur/11469-olive-blvd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. Missouri caps the notary fee at $5 per signature for an acknowledgment or jurat.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/creve-coeur/11469-olive-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/creve-coeur/11469-olive-blvd"
+    },
+    {
+     "label": "Missouri Revised Statutes § 486.685 (notary fees)",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=486.685"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store (224 N Hwy 67, Florissant)",
+   "area": "Florissant · 224 N Hwy 67 (walk-in)",
+   "address": "224 N Hwy 67, Florissant, MO 63031",
+   "phone": "(314) 831-3347",
+   "website": "https://locations.theupsstore.com/mo/florissant/224-n-hwy-67/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/florissant/224-n-hwy-67/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. Missouri caps the notary fee at $5 per signature for an acknowledgment or jurat.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/florissant/224-n-hwy-67/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/florissant/224-n-hwy-67"
+    },
+    {
+     "label": "Missouri Revised Statutes § 486.685 (notary fees)",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=486.685"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store (101 W Argonne Dr, Kirkwood)",
+   "area": "Kirkwood · 101 W Argonne Dr (walk-in)",
+   "address": "101 W Argonne Dr, Kirkwood, MO 63122",
+   "phone": "(314) 966-5410",
+   "website": "https://locations.theupsstore.com/mo/kirkwood/101-w-argonne-dr/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/kirkwood/101-w-argonne-dr/notary",
+   "hours": {
+    "monday": "7:30 AM–6:30 PM",
+    "tuesday": "7:30 AM–6:30 PM",
+    "wednesday": "7:30 AM–6:30 PM",
+    "thursday": "7:30 AM–6:30 PM",
+    "friday": "7:30 AM–6:30 PM",
+    "saturday": "10:00 AM–2:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 7:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. Missouri caps the notary fee at $5 per signature for an acknowledgment or jurat.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/kirkwood/101-w-argonne-dr/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/kirkwood/101-w-argonne-dr"
+    },
+    {
+     "label": "Missouri Revised Statutes § 486.685 (notary fees)",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=486.685"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store (9909 Manchester Road, Warson Woods)",
+   "area": "Warson Woods · 9909 Manchester Road (walk-in)",
+   "address": "9909 Manchester Road, Warson Woods, MO 63122",
+   "phone": "(314) 962-7167",
+   "website": "https://locations.theupsstore.com/mo/warson-woods/9909-manchester-road/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/warson-woods/9909-manchester-road/notary",
+   "hours": {
+    "monday": "8:00 AM–5:00 PM",
+    "tuesday": "8:00 AM–5:00 PM",
+    "wednesday": "8:00 AM–5:00 PM",
+    "thursday": "8:00 AM–5:00 PM",
+    "friday": "8:00 AM–5:00 PM",
+    "saturday": "10:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. Missouri caps the notary fee at $5 per signature for an acknowledgment or jurat.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/warson-woods/9909-manchester-road/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/warson-woods/9909-manchester-road"
+    },
+    {
+     "label": "Missouri Revised Statutes § 486.685 (notary fees)",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=486.685"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store (15009 Manchester, Ballwin)",
+   "area": "Ballwin · 15009 Manchester (walk-in)",
+   "address": "15009 Manchester, Ballwin, MO 63011",
+   "phone": "(636) 394-9441",
+   "website": "https://locations.theupsstore.com/mo/ballwin/15009-manchester/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/ballwin/15009-manchester/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. Missouri caps the notary fee at $5 per signature for an acknowledgment or jurat.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/ballwin/15009-manchester/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/ballwin/15009-manchester"
+    },
+    {
+     "label": "Missouri Revised Statutes § 486.685 (notary fees)",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=486.685"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store (14248 F Manchester Rd, Manchester)",
+   "area": "Manchester · 14248 F Manchester Rd (walk-in)",
+   "address": "14248 F Manchester Rd, Manchester, MO 63011",
+   "phone": "(636) 207-8771",
+   "website": "https://locations.theupsstore.com/mo/manchester/14248-f-manchester-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/manchester/14248-f-manchester-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. Missouri caps the notary fee at $5 per signature for an acknowledgment or jurat.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/manchester/14248-f-manchester-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/manchester/14248-f-manchester-rd"
+    },
+    {
+     "label": "Missouri Revised Statutes § 486.685 (notary fees)",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=486.685"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  }
+ ]
+}
