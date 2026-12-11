@@ -1,0 +1,753 @@
+{
+ "slug": "tx-san-antonio",
+ "city": "San Antonio",
+ "citySlug": "san-antonio",
+ "state": "TX",
+ "stateName": "Texas",
+ "focus": "San Antonio — the Northwest Side and Medical Center, Stone Oak and the Far North Side, North Central, Alamo Heights, the Northeast Side, the West and Far West Side (including Alamo Ranch) and the South Side — plus mobile notaries who travel across San Antonio and Bexar County",
+ "lastUpdated": "2026-12-10",
+ "intro": "After work in San Antonio, the realistic notary options are mobile notaries who come to you and UPS Stores that post evening or Sunday notary hours. This first San Antonio page lists 4 mobile notary services whose own websites advertise after-hours, weekend and hospital visits — 247Notary.pro advertises 24/7 appointments subject to availability, Mr Smith Xpress Mobile Notary has a late-night (8 PM–6 AM) page, both offer remote online notarization and Bexar County jail visits, and Seal Pro and Fine Signing publish their fee schedules — plus 15 UPS Store locations whose official notary pages list weekday notary hours until 6:30 PM or later: the Northwest Side (Wurzbach, Huebner and Bandera Road), the Medical Center, Stone Oak and the Far North Side (US 281 North, Evans Road and Overlook Parkway), North Central on Blanco Road, Alamo Heights on Broadway, the Northeast Side (Walzem Road and Austin Highway), the West and Far West Side (Culebra Road, Potranco Road and Alamo Ranch) and the South Side on South New Braunfels Avenue. 10 of those stores post weekday notary hours until 7:00 PM, and 12 post Sunday notary hours. Most list the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. It is not a complete inventory: banks, independent shops, Downtown San Antonio, suburbs such as New Braunfels, Schertz and Boerne, and UPS Stores whose notary hours end by 6:00 PM are not covered. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+ "listings": [
+  {
+   "name": "247Notary.pro",
+   "area": "San Antonio and Bexar County (mobile and remote)",
+   "address": null,
+   "phone": "(210) 972-8667",
+   "website": "https://www.247notary.pro/",
+   "bookingUrl": "https://www.247notary.pro/",
+   "hours": {
+    "monday": "24 hours (as advertised)",
+    "tuesday": "24 hours (as advertised)",
+    "wednesday": "24 hours (as advertised)",
+    "thursday": "24 hours (as advertised)",
+    "friday": "24 hours (as advertised)",
+    "saturday": "24 hours (as advertised)",
+    "sunday": "24 hours (as advertised)",
+    "notes": "The website advertises 24/7 mobile notary appointments across San Antonio and Bexar County, including nights, weekends, holidays and overnight hours after midnight, always “subject to notary availability.” No weekly schedule is published."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "A team of commissioned mobile notaries that comes to homes, offices, hospitals and nursing homes, and has a jail and detention-center page covering the Bexar County Adult Detention Center and immigration processing centers in Pearsall and Karnes City. It also offers Texas remote online notarization (RON) by video for eligible documents. Appointments are required; call, text or book online. Spanish-language service is advertised.",
+   "feeNotes": "No fees are published on the homepage; it says any after-hours rate is quoted upfront before you book, and the jail page says detention visits are billed as the notarial fee plus a travel and coordination charge.",
+   "sources": [
+    {
+     "label": "247Notary.pro homepage (24/7 availability, RON, coverage)",
+     "url": "https://www.247notary.pro/"
+    },
+    {
+     "label": "247Notary.pro jail and detention notary page",
+     "url": "https://www.247notary.pro/jail-notary-san-antonio-tx"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Seal Pro Mobile Notary San Antonio",
+   "area": "San Antonio, Bexar County and surrounding counties (mobile)",
+   "address": null,
+   "phone": "(210) 265-9597",
+   "website": "https://www.sealpronotarysa.com/",
+   "bookingUrl": "https://www.sealpronotarysa.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The website says “Evenings, After-Hours and Weekend appointments offered” and same-day availability, but does not publish a weekly schedule. Call or use the online scheduler."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Bonded, insured, bilingual (English and Spanish) mobile notary that meets you at home, work, hospitals, nursing homes or assisted living facilities. Jail visits and remote online notarization are not mentioned, so the RON flag is off and the hospital/jail flag reflects hospital visits only.",
+   "feeNotes": "As listed on 2026-12-10 on the homepage: $10.00 for an acknowledgment with one signer ($1.00 each additional signer), $10.00 for an oath or affirmation, plus a $40.00 mobile travel fee in Bexar County, a $50.00 surcharge for surrounding counties and a $30.00 holiday and after-hours mobile surcharge.",
+   "sources": [
+    {
+     "label": "Seal Pro Mobile Notary homepage (appointments and fee list)",
+     "url": "https://www.sealpronotarysa.com/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Fine Signing Notary",
+   "area": "San Antonio metro, up to 25 miles from a northeast-metro base (mobile)",
+   "address": null,
+   "phone": "(210) 742-3727",
+   "website": "https://www.finesigningnotary.com/",
+   "bookingUrl": "https://www.finesigningnotary.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "No weekly schedule is published. The website says it meets clients after work and on weekends, that evenings and weekends are its standard availability, and that appointments are arranged by text; the pricing page lists appointments after 9 PM and on Sundays or holidays (with a surcharge)."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Single mobile notary who travels to homes, offices, coffee shops, hospital rooms, rehab centers, nursing homes and hospice; the pricing page also mentions jail visits. Texting is the fastest way to reach this notary; calls may go to voicemail. Remote online notarization is not mentioned.",
+   "feeNotes": "As listed on 2026-12-10 on the pricing page: acknowledgment $10 for the first signature and $1 for each additional; oath, affirmation or jurat $10; trip fee $30 for the first 10 miles plus $1.50 per mile beyond; a $20 situational surcharge for same-day requests within a few hours, appointments after 9 PM, Sundays or holidays, and hospital, care-facility or jail visits. The pricing page says evenings and weekends carry no surcharge.",
+   "sources": [
+    {
+     "label": "Fine Signing Notary homepage (service area and availability)",
+     "url": "https://www.finesigningnotary.com/"
+    },
+    {
+     "label": "Fine Signing Notary pricing page",
+     "url": "https://www.finesigningnotary.com/pricing.html"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Mr Smith Xpress Mobile Notary",
+   "area": "San Antonio area (mobile and remote)",
+   "address": null,
+   "phone": "(210) 910-9759",
+   "website": "https://www.smithxnotary.com/",
+   "bookingUrl": "https://www.smithxnotary.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "No weekly schedule is published. The website advertises a 24-hour emergency mobile notary service for early mornings, late nights, weekends and holidays, has a page for late-night appointments between 8 PM and 6 AM, and says emergency and after-hours appointments may be available seven days a week, depending on schedule availability."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "NNA-member mobile notary that visits homes, offices, hospitals, the Medical Center area and nursing homes, and coordinates jail and inmate notarizations at the Bexar County Adult Detention Center. It says remote online notarization may be available for qualifying signers and electronic documents. Call to check availability.",
+   "feeNotes": "No prices published; the site says the total depends on applicable Texas notarial fees plus a travel or mobile-service fee and possible charges for after-hours or urgent scheduling.",
+   "sources": [
+    {
+     "label": "Mr Smith Xpress Mobile Notary homepage",
+     "url": "https://www.smithxnotary.com/"
+    },
+    {
+     "label": "San Antonio mobile notary services page",
+     "url": "https://www.smithxnotary.com/mobile-notary-services-san-antonio"
+    },
+    {
+     "label": "Late-night notary (8 PM–6 AM) page",
+     "url": "https://www.smithxnotary.com/services/late-night-notary-8-pm-6-am-san-antonio"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store (10004 Wurzbach Rd)",
+   "area": "Northwest Side · 10004 Wurzbach Rd (walk-in)",
+   "address": "10004 Wurzbach Rd, San Antonio, TX 78230",
+   "phone": "(210) 697-8481",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/10004-wurzbach-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/10004-wurzbach-rd/notary",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/10004-wurzbach-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/10004-wurzbach-rd"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store (10650 Culebra Rd)",
+   "area": "West Side · Culebra Rd · 10650 Culebra Rd (walk-in)",
+   "address": "10650 Culebra Rd, San Antonio, TX 78251",
+   "phone": "(210) 521-6100",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/10650-culebra-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/10650-culebra-rd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. The store page also lists extended December store hours on many dates (for example December 10 as 8:00 AM – 7:00 PM, December 11 as 8:00 AM – 7:00 PM and December 12 as 9:00 AM – 5:00 PM); check the page for a specific date. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/10650-culebra-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/10650-culebra-rd"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store (11703 Huebner Rd)",
+   "area": "Northwest Side · Huebner Rd · 11703 Huebner Rd (walk-in)",
+   "address": "11703 Huebner Rd, San Antonio, TX 78230",
+   "phone": "(210) 699-9200",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/11703-huebner-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/11703-huebner-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "11:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/11703-huebner-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/11703-huebner-rd"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store (12016 Alamo Ranch Pkwy)",
+   "area": "Alamo Ranch · 12016 Alamo Ranch Pkwy (walk-in)",
+   "address": "12016 Alamo Ranch Pkwy, San Antonio, TX 78253",
+   "phone": "(210) 257-8347",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/12016-alamo-ranch-pkwy/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/12016-alamo-ranch-pkwy/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/12016-alamo-ranch-pkwy/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/12016-alamo-ranch-pkwy"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store (14317 Potranco Rd)",
+   "area": "Far West Side · Potranco Rd · 14317 Potranco Rd (walk-in)",
+   "address": "14317 Potranco Rd, San Antonio, TX 78245",
+   "phone": "(210) 455-4801",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/14317-potranco-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/14317-potranco-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. The store page also lists extended December store hours on many dates (for example December 12 as 9:00 AM – 6:00 PM, December 13 as 11:00 AM – 6:00 PM and December 19 as 9:00 AM – 6:00 PM); check the page for a specific date. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 5:00 PM, December 31 as 8:00 AM – 5:00 PM and New Year’s Day as 11:00 AM – 4:00 PM; it lists Christmas Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/14317-potranco-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/14317-potranco-rd"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store (20770 US Hwy 281 N)",
+   "area": "Stone Oak area · 20770 US Hwy 281 N (walk-in)",
+   "address": "20770 US Hwy 281 N, San Antonio, TX 78258",
+   "phone": "(210) 402-3400",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/20770-us-hwy-281-n/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/20770-us-hwy-281-n/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/20770-us-hwy-281-n/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/20770-us-hwy-281-n"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store (26108 Overlook Pkwy)",
+   "area": "Far North Side · Overlook Pkwy · 26108 Overlook Pkwy (walk-in)",
+   "address": "26108 Overlook Pkwy, San Antonio, TX 78260",
+   "phone": "(210) 819-4515",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/26108-overlook-pkwy/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/26108-overlook-pkwy/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–2:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/26108-overlook-pkwy/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/26108-overlook-pkwy"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store (5003 Walzem Rd)",
+   "area": "Northeast Side · Walzem Rd · 5003 Walzem Rd (walk-in)",
+   "address": "5003 Walzem Rd, San Antonio, TX 78218",
+   "phone": "(210) 310-3008",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/5003-walzem-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/5003-walzem-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/5003-walzem-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/5003-walzem-rd"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store (5507 E Evans Rd)",
+   "area": "Far North Side · E Evans Rd · 5507 E Evans Rd (walk-in)",
+   "address": "5507 E Evans Rd, San Antonio, TX 78261",
+   "phone": "(210) 562-3012",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/5507-e-evans-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/5507-e-evans-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/5507-e-evans-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/5507-e-evans-rd"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store (8521 Blanco Rd)",
+   "area": "North Central · Blanco Rd · 8521 Blanco Rd (walk-in)",
+   "address": "8521 Blanco Rd, San Antonio, TX 78216",
+   "phone": "(210) 377-3738",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/8521-blanco-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/8521-blanco-rd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/8521-blanco-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/8521-blanco-rd"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store (4102 S New Braunfels Ave)",
+   "area": "South Side · 4102 S New Braunfels Ave (walk-in)",
+   "address": "4102 S New Braunfels Ave, San Antonio, TX 78223",
+   "phone": "(210) 531-9669",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/4102-s-new-braunfels-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/4102-s-new-braunfels-ave/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/4102-s-new-braunfels-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/4102-s-new-braunfels-ave"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store (5150 Broadway St)",
+   "area": "Alamo Heights area · 5150 Broadway St (walk-in)",
+   "address": "5150 Broadway St, San Antonio, TX 78209",
+   "phone": "(210) 826-9883",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/5150-broadway-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/5150-broadway-st/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/5150-broadway-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/5150-broadway-st"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store (7970 Fredericksburg Rd)",
+   "area": "Medical Center · 7970 Fredericksburg Rd (walk-in)",
+   "address": "7970 Fredericksburg Rd, San Antonio, TX 78229",
+   "phone": "(210) 615-0385",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/7970-fredericksburg-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/7970-fredericksburg-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "10:30 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/7970-fredericksburg-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/7970-fredericksburg-rd"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store (1533 Austin Hwy)",
+   "area": "Northeast Side · Austin Hwy · 1533 Austin Hwy (walk-in)",
+   "address": "1533 Austin Hwy, San Antonio, TX 78218",
+   "phone": "(210) 829-4248",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/1533-austin-hwy/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/1533-austin-hwy/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/1533-austin-hwy/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/1533-austin-hwy"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store (8407 Bandera Rd)",
+   "area": "Northwest Side · Bandera Rd · 8407 Bandera Rd (walk-in)",
+   "address": "8407 Bandera Rd, San Antonio, TX 78250",
+   "phone": "(210) 520-0227",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/8407-bandera-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/8407-bandera-rd/notary",
+   "hours": {
+    "monday": "7:00 AM–6:30 PM",
+    "tuesday": "7:00 AM–6:30 PM",
+    "wednesday": "7:00 AM–6:30 PM",
+    "thursday": "7:00 AM–6:30 PM",
+    "friday": "7:00 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 7:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/8407-bandera-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/8407-bandera-rd"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  }
+ ]
+}
