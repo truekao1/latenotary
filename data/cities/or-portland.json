@@ -1,0 +1,710 @@
+{
+ "slug": "or-portland",
+ "city": "Portland",
+ "citySlug": "portland",
+ "state": "OR",
+ "stateName": "Oregon",
+ "focus": "Portland — North Portland, Northeast (Irvington, Hollywood and Gateway), Southeast (Hawthorne, Sellwood and Woodstock), Southwest (Hillsdale and Barbur Boulevard) and the west side (Barnes Road and Bethany) — plus mobile notaries who travel across the Portland metro",
+ "lastUpdated": "2026-12-11",
+ "intro": "After work in Portland, the realistic notary options are mobile notaries who come to you and UPS Stores that post evening or Sunday notary hours. This first Portland page lists 7 mobile notary services whose own websites advertise after-hours, weekend and hospital visits — Notary of Portland, Pac Signing Notary and PDX Signing advertise 24/7 mobile service, Pac Signing and The Notaryous LLC have pages for visits to the Multnomah County Detention Center and Inverness Jail, four offer remote online notarization, and most publish their travel fees, including separate evening, after-hours or holiday rates — plus 11 UPS Store locations whose official notary pages list weekday notary hours until 6:30 PM or later, Sunday notary hours, or both: North Portland on N Lombard Street, Northeast (NE 15th Avenue, NE Sandy Boulevard in the Hollywood area and Gateway on NE 102nd Avenue), Southeast (Hawthorne, Sellwood on SE Tacoma Street and Woodstock), Southwest (Hillsdale on Capitol Highway and SW Barbur Boulevard) and the west side on SW Barnes Road and NW Bethany Boulevard. 7 of those stores post weekday notary hours until 6:30 PM or later (SW Barnes Road until 7:00 PM), and 10 post Sunday notary hours. Most list the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. It is not a complete inventory: banks, independent shops, UPS Stores whose notary hours end by 6:00 PM with no Sunday hours, and suburbs such as Beaverton, Tigard, Lake Oswego, Gresham and Vancouver, WA are not covered as walk-in locations. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+ "listings": [
+  {
+   "name": "Notary of Portland",
+   "area": "Portland metro and Vancouver, WA (mobile and remote)",
+   "address": null,
+   "phone": "(971) 599-3080",
+   "website": "https://www.notaryofportland.com/",
+   "bookingUrl": "https://www.notaryofportland.com/",
+   "hours": {
+    "monday": "Mobile 24/7",
+    "tuesday": "Mobile 24/7",
+    "wednesday": "Mobile 24/7",
+    "thursday": "Mobile 24/7",
+    "friday": "Mobile 24/7",
+    "saturday": "Mobile 24/7",
+    "sunday": "Mobile 24/7",
+    "notes": "The website advertises a 24-hour mobile notary available 7 days a week, with same-day service available. No weekly schedule is published; the fees page lists a separate after-hours travel fee for 8:00 PM–8:00 AM, holidays and severe weather."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Traveling notaries commissioned in Oregon and Washington who cover Multnomah, Washington, Clackamas, Marion, Yamhill and Columbia counties in Oregon and Clark, Cowlitz and Skamania counties in Washington. They come to homes, workplaces, hospitals, nursing homes and long-term care facilities; the fees page also prices visits to assisted living, jails and prisons. Remote online notarization (RON) is offered. Schedule online, or call or text.",
+   "feeNotes": "As listed on 2026-12-11 on the fees page: standard travel fee $75 (8:00 AM–8:00 PM; over 10 miles one-way adds $2.00/mile) or after-hours travel fee $150 (8:00 PM–8:00 AM, holidays, severe weather; over 10 miles adds $4.00/mile), plus $10 per notarial act and a one-segment minimum of on-site time at $30 per 15 minutes. Travel includes 20 minutes from PDX; extra time is $20 per 10 minutes, and visits to the downtown Portland zone, hospitals, assisted living, jails, prisons or other secured facilities add at least $40.00. RON: $25 per act plus a $50.00 session fee and a $25.00 document preparation fee.",
+   "sources": [
+    {
+     "label": "Notary of Portland homepage (24-hour mobile service, coverage)",
+     "url": "https://www.notaryofportland.com/"
+    },
+    {
+     "label": "Notary of Portland fees page",
+     "url": "https://www.notaryofportland.com/fees"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "Portland Mobile Notary (PDX Mobile Notary)",
+   "area": "Portland metro: Multnomah, Washington, Clackamas and Yamhill counties (mobile and remote)",
+   "address": null,
+   "phone": "(971) 456-8851",
+   "website": "https://www.pdxmobilenotary.com/",
+   "bookingUrl": "https://www.pdxmobilenotary.com/",
+   "hours": {
+    "monday": "Mobile by appointment, 7 days",
+    "tuesday": "Mobile by appointment, 7 days",
+    "wednesday": "Mobile by appointment, 7 days",
+    "thursday": "Mobile by appointment, 7 days",
+    "friday": "Mobile by appointment, 7 days",
+    "saturday": "Mobile by appointment, 7 days",
+    "sunday": "Mobile by appointment, 7 days",
+    "notes": "No weekly schedule is published. The website says “Call or Text Day or Night,” offers mobile service 7 days a week with same-day and after-hours service, and its rates page prices evenings after 5:00 PM, weekends and holidays separately."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Locally owned mobile notary that comes to homes, workplaces, hospitals, assisted living or any other location in the Portland metro, and offers remote online notarization throughout the U.S. The page header also shows (503) 456-8851; most call and text links use (971) 456-8851. Jail visits are not mentioned, so the hospital/jail flag reflects hospital visits only.",
+   "feeNotes": "As listed on 2026-12-11 on the rates page: $10 per notarization plus a travel fee for 0–10 miles of $80 (Monday–Friday, 8:00 AM–5:00 PM), $100 (evenings after 5:00 PM and weekends) or $150 (listed holidays), with $2, $3 or $4 per mile beyond 10 miles from ZIP 97035. The travel fee includes 30 minutes on site; extra time is $20 per 10 minutes. Same-day service has no extra charge. RON: $25 per notarization plus a $50 session fee (weekdays 8–5), $75 (evenings and weekends) or $100 (holidays).",
+   "sources": [
+    {
+     "label": "Portland Mobile Notary homepage",
+     "url": "https://www.pdxmobilenotary.com/"
+    },
+    {
+     "label": "Portland Mobile Notary rates page",
+     "url": "https://www.pdxmobilenotary.com/rates"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "Pac Signing Notary",
+   "area": "Portland metro, Salem area and Vancouver, WA (mobile; offices in Hillsboro, Lake Oswego, Beaverton and Vancouver)",
+   "address": null,
+   "phone": "(971) 394-4152",
+   "website": "https://www.pacsigning.com/",
+   "bookingUrl": "https://www.pacsigning.com/",
+   "hours": {
+    "monday": "Mobile 24/7",
+    "tuesday": "Mobile 24/7",
+    "wednesday": "Mobile 24/7",
+    "thursday": "Mobile 24/7",
+    "friday": "Mobile 24/7",
+    "saturday": "Mobile 24/7",
+    "sunday": "Mobile 24/7",
+    "notes": "The website says its mobile notaries are available 24 hours a day, 7 days a week, often the same day, and that short-notice, last-minute and emergency notarizations are welcome. Jail visits follow each facility’s own professional-visit schedule."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notaries commissioned in Oregon and Washington who do bedside signings at hospitals and care facilities and visit county jails and state correctional facilities, including the Multnomah County Detention Center and Inverness Jail. The site says it does not offer remote online notarization.",
+   "feeNotes": "As listed on 2026-12-11 on the jail notary page: for Oregon facilities, a travel fee from $70 for the first 10 miles plus $2 per mile after that, agreed before the notary travels, plus $10 per notarized signature (its example: $80 for one signature near one of its offices). The site notes Oregon caps notarial acts at $10 and that travel fees are separate.",
+   "sources": [
+    {
+     "label": "Pac Signing Notary homepage (24/7 availability)",
+     "url": "https://www.pacsigning.com/"
+    },
+    {
+     "label": "Pac Signing hospital notary page",
+     "url": "https://www.pacsigning.com/hospital-notary-services/"
+    },
+    {
+     "label": "Pac Signing jail notary page (facilities and fees)",
+     "url": "https://www.pacsigning.com/jail-notary-services/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The Notaryous LLC",
+   "area": "Portland metro and Clark County, WA (mobile, remote, and in-office in Beaverton)",
+   "address": "20001 SW Tualatin Valley Highway, Beaverton, OR 97003",
+   "phone": "(503) 489-8519",
+   "website": "https://www.thenotaryousllc.com/",
+   "bookingUrl": "https://www.thenotaryousllc.com/",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "By appointment",
+    "sunday": "By appointment",
+    "notes": "Hours from the homepage: “Mon–Fri 8AM–6:30PM · Weekends by appt” (the page’s business data lists Monday–Friday 8:00–18:30 at the Beaverton office). The homepage also advertises mobile visits on evenings and weekends."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "A team of commissioned, insured mobile notaries who travel to homes, offices, hospitals and care facilities, with walk-ins and appointments at a Beaverton office and remote online notarization via Blue Notary. Its Portland jail page covers the Multnomah County Detention Center and Inverness Jail, scheduled on each facility’s professional-visit days — often within 24 hours, per the page. Bilingual-friendly service is advertised.",
+   "feeNotes": "As listed on 2026-12-11 on the homepage: mobile visits from $100, remote online notary from $50, apostilles from $250 and estate-plan signings from $275. The jail page says Portland jail and prison signings start at $200, due upfront to book, and that after-hours windows and other extras may add fees that are confirmed before booking.",
+   "sources": [
+    {
+     "label": "The Notaryous LLC homepage (hours, services, prices)",
+     "url": "https://www.thenotaryousllc.com/"
+    },
+    {
+     "label": "The Notaryous LLC Portland jail and prison notary page",
+     "url": "https://www.thenotaryousllc.com/jail-prison-notary-portland"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "PDX Signing",
+   "area": "Portland metro and Vancouver, WA (mobile)",
+   "address": null,
+   "phone": "(971) 708-3000",
+   "website": "https://pdxsigning.com/",
+   "bookingUrl": "https://pdxsigning.com/",
+   "hours": {
+    "monday": "Mobile 24/7",
+    "tuesday": "Mobile 24/7",
+    "wednesday": "Mobile 24/7",
+    "thursday": "Mobile 24/7",
+    "friday": "Mobile 24/7",
+    "saturday": "Mobile 24/7",
+    "sunday": "Mobile 24/7",
+    "notes": "The website says its mobile notary service operates around the clock and is available 24/7, with 24/7 dispatch for emergencies such as hospital bedside signings or last-minute closings. No weekly schedule is published; the page says most appointments are confirmed within 1–2 hours and same-day appointments are standard."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary for homes, offices, hospital rooms, nursing homes, hospice and assisted living facilities; the page says it brings witnesses if needed. Jail visits and remote online notarization are not clearly described on the page, so the RON flag is off and the hospital/jail flag reflects hospital visits only.",
+   "feeNotes": "As listed on 2026-12-11 on the homepage: $25 for a single-document mobile appointment in the Portland metro, with most full appointments $35–$125 depending on travel distance and document complexity; loan signings flat-rate from $125. The page says the total is quoted before the notary leaves.",
+   "sources": [
+    {
+     "label": "PDX Signing homepage (24/7 availability, pricing)",
+     "url": "https://pdxsigning.com/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The Portland Notary",
+   "area": "Portland, Beaverton, Tigard, Lake Oswego, Milwaukie, Gresham and Hillsboro (mobile)",
+   "address": null,
+   "phone": "(971) 291-1973",
+   "website": "https://theportlandnotary.com/",
+   "bookingUrl": "https://theportlandnotary.com/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "By appointment",
+    "sunday": "By appointment",
+    "notes": "The website lists standard hours of Monday–Friday 9am–5pm and says evenings after 5pm and weekends are available by appointment, with same-day availability."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Commissioned, bonded mobile notary who comes to homes, offices, hospitals and care facilities. Book online or call. Jail visits and remote online notarization are not mentioned, so the RON flag is off and the hospital/jail flag reflects hospital visits only.",
+   "feeNotes": "As listed on 2026-12-11 on the homepage: $65 travel fee on weekdays 9am–5pm, $95 travel on evenings and weekends, plus $10 per in-person notarial act; optional extras are $45 for office space, $45 per additional witness, and printing from $15 ($25 for loan packages).",
+   "sources": [
+    {
+     "label": "The Portland Notary homepage (hours and fees)",
+     "url": "https://theportlandnotary.com/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "Fortis Mobile Notary",
+   "area": "Portland and Oregon (mobile and remote)",
+   "address": null,
+   "phone": "(503) 501-5955",
+   "website": "https://fortismobilenotary.com/",
+   "bookingUrl": "https://fortismobilenotary.com/",
+   "hours": {
+    "monday": "By appointment; evenings and weekends by request",
+    "tuesday": "By appointment; evenings and weekends by request",
+    "wednesday": "By appointment; evenings and weekends by request",
+    "thursday": "By appointment; evenings and weekends by request",
+    "friday": "By appointment; evenings and weekends by request",
+    "saturday": "By appointment; evenings and weekends by request",
+    "sunday": "By appointment; evenings and weekends by request",
+    "notes": "No weekly schedule is published. The website works by appointment with “After-hours by request,” and its pricing page lists evening (after 6:00 PM), late-night (after 9:00 PM), weekend and holiday appointments, subject to notary availability."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Mobile notary for homes, offices, hospitals, hospice, rehabilitation centers, care facilities and assisted living communities, with hospital and rush signings when availability, ID, documents and facility access can be confirmed. It also offers remote online notarization for eligible documents. Jail visits are not mentioned, so the hospital/jail flag reflects hospital visits only. The phone number comes from the site’s call link.",
+   "feeNotes": "As listed on 2026-12-11 on the pricing page (marked effective July 2026): standard mobile appointment from $95, extended appointment from $145, hospital and care-facility appointment from $175, plus $10 per notarial act. Surcharges: same-day priority +$75, emergency dispatch +$150, evening (after 6 PM) +$50, late night (after 9 PM) +$125, weekend +$50, major federal holiday +$150. Standard remote online session $95.",
+   "sources": [
+    {
+     "label": "Fortis Mobile Notary homepage",
+     "url": "https://fortismobilenotary.com/"
+    },
+    {
+     "label": "Fortis Mobile Notary pricing page",
+     "url": "https://fortismobilenotary.com/pricing"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store (10940 SW Barnes Rd)",
+   "area": "West Portland · SW Barnes Rd · 10940 SW Barnes Rd (walk-in)",
+   "address": "10940 SW Barnes Rd, Portland, OR 97225",
+   "phone": "(503) 646-9999",
+   "website": "https://locations.theupsstore.com/or/portland/10940-sw-barnes-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/10940-sw-barnes-rd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/or/portland/10940-sw-barnes-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/or/portland/10940-sw-barnes-rd"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store (1307 NE 102nd Ave)",
+   "area": "Gateway · NE 102nd Ave · 1307 NE 102nd Ave (walk-in)",
+   "address": "1307 NE 102nd Ave, Portland, OR 97220",
+   "phone": "(503) 477-6318",
+   "website": "https://locations.theupsstore.com/or/portland/1307-ne-102nd-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/1307-ne-102nd-ave/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/or/portland/1307-ne-102nd-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/or/portland/1307-ne-102nd-ave"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store (1327 SE Tacoma St)",
+   "area": "Sellwood · SE Tacoma St · 1327 SE Tacoma St (walk-in)",
+   "address": "1327 SE Tacoma St, Portland, OR 97202",
+   "phone": "(503) 235-7122",
+   "website": "https://locations.theupsstore.com/or/portland/1327-se-tacoma-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/1327-se-tacoma-st/notary",
+   "hours": {
+    "monday": "8:00 AM–5:30 PM",
+    "tuesday": "8:00 AM–5:30 PM",
+    "wednesday": "8:00 AM–5:30 PM",
+    "thursday": "8:00 AM–5:30 PM",
+    "friday": "8:00 AM–5:30 PM",
+    "saturday": "10:30 AM–3:30 PM",
+    "sunday": "10:30 AM–2:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/or/portland/1327-se-tacoma-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/or/portland/1327-se-tacoma-st"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store (2800 N Lombard St)",
+   "area": "North Portland · N Lombard St · 2800 N Lombard St (walk-in)",
+   "address": "2800 N Lombard St, Portland, OR 97217",
+   "phone": "(503) 477-4672",
+   "website": "https://locations.theupsstore.com/or/portland/2800-n-lombard-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/2800-n-lombard-st/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/or/portland/2800-n-lombard-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/or/portland/2800-n-lombard-st"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store (3439 NE Sandy Blvd)",
+   "area": "Hollywood area · NE Sandy Blvd · 3439 NE Sandy Blvd (walk-in)",
+   "address": "3439 NE Sandy Blvd, Portland, OR 97232",
+   "phone": "(503) 230-1808",
+   "website": "https://locations.theupsstore.com/or/portland/3439-ne-sandy-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/3439-ne-sandy-blvd/notary",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/or/portland/3439-ne-sandy-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/or/portland/3439-ne-sandy-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store (3519 NE 15th Ave)",
+   "area": "Irvington / Alberta area · NE 15th Ave · 3519 NE 15th Ave (walk-in)",
+   "address": "3519 NE 15th Ave, Portland, OR 97212",
+   "phone": "(503) 281-3501",
+   "website": "https://locations.theupsstore.com/or/portland/3519-ne-15th-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/3519-ne-15th-ave/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/or/portland/3519-ne-15th-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/or/portland/3519-ne-15th-ave"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store (4110 SE Hawthorne)",
+   "area": "Hawthorne · SE Hawthorne Blvd · 4110 SE Hawthorne (walk-in)",
+   "address": "4110 SE Hawthorne, Portland, OR 97214",
+   "phone": "(503) 236-5587",
+   "website": "https://locations.theupsstore.com/or/portland/4110-se-hawthorne/notary",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/4110-se-hawthorne/notary",
+   "hours": {
+    "monday": "8:00 AM–5:00 PM",
+    "tuesday": "8:00 AM–5:00 PM",
+    "wednesday": "8:00 AM–5:00 PM",
+    "thursday": "8:00 AM–5:00 PM",
+    "friday": "8:00 AM–5:00 PM",
+    "saturday": "11:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/or/portland/4110-se-hawthorne/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/or/portland/4110-se-hawthorne"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store (4207 SE Woodstock Blvd)",
+   "area": "Woodstock · SE Woodstock Blvd · 4207 SE Woodstock Blvd (walk-in)",
+   "address": "4207 SE Woodstock Blvd, Portland, OR 97206",
+   "phone": "(503) 788-1400",
+   "website": "https://locations.theupsstore.com/or/portland/4207-se-woodstock-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/4207-se-woodstock-blvd/notary",
+   "hours": {
+    "monday": "10:00 AM–6:30 PM",
+    "tuesday": "10:00 AM–6:30 PM",
+    "wednesday": "10:00 AM–6:30 PM",
+    "thursday": "10:00 AM–6:30 PM",
+    "friday": "10:00 AM–6:30 PM",
+    "saturday": "10:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/or/portland/4207-se-woodstock-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/or/portland/4207-se-woodstock-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store (4804 NW Bethany Blvd)",
+   "area": "Bethany · NW Bethany Blvd · 4804 NW Bethany Blvd (walk-in)",
+   "address": "4804 NW Bethany Blvd, Portland, OR 97229",
+   "phone": "(503) 533-5522",
+   "website": "https://locations.theupsstore.com/or/portland/4804-nw-bethany-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/4804-nw-bethany-blvd/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:30 AM–3:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/or/portland/4804-nw-bethany-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/or/portland/4804-nw-bethany-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store (6312 SW Capitol Hwy)",
+   "area": "Hillsdale · SW Capitol Hwy · 6312 SW Capitol Hwy (walk-in)",
+   "address": "6312 SW Capitol Hwy, Portland, OR 97239",
+   "phone": "(503) 293-6559",
+   "website": "https://locations.theupsstore.com/or/portland/6312-sw-capitol-hwy/notary",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/6312-sw-capitol-hwy/notary",
+   "hours": {
+    "monday": "10:00 AM–6:00 PM",
+    "tuesday": "10:00 AM–6:00 PM",
+    "wednesday": "10:00 AM–6:00 PM",
+    "thursday": "10:00 AM–6:00 PM",
+    "friday": "10:00 AM–6:00 PM",
+    "saturday": "11:00 AM–4:00 PM",
+    "sunday": "10:30 AM–2:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/or/portland/6312-sw-capitol-hwy/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/or/portland/6312-sw-capitol-hwy"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store (9220 SW Barbur Blvd)",
+   "area": "Southwest · SW Barbur Blvd · 9220 SW Barbur Blvd (walk-in)",
+   "address": "9220 SW Barbur Blvd, Portland, OR 97219",
+   "phone": "(503) 452-7340",
+   "website": "https://locations.theupsstore.com/or/portland/9220-sw-barbur-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/9220-sw-barbur-blvd/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 8:30 AM – 3:00 PM; it lists Christmas Day, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/or/portland/9220-sw-barbur-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/or/portland/9220-sw-barbur-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  }
+ ]
+}
