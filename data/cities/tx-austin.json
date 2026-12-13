@@ -152,7 +152,7 @@
    "name": "The UPS Store (1108 Lavaca St)",
    "area": "Downtown · Lavaca St · 1108 Lavaca St (walk-in)",
    "address": "1108 Lavaca St, Ste 110, Austin, TX 78701",
-   "phone": "(512) 297-2500",
+   "phone": "(512) 478-2917",
    "website": "https://locations.theupsstore.com/tx/austin/1108-lavaca-st/notary",
    "bookingUrl": "https://locations.theupsstore.com/tx/austin/1108-lavaca-st/notary",
    "hours": {
@@ -163,7 +163,7 @@
     "friday": "8:00 AM–6:30 PM",
     "saturday": "10:00 AM–3:30 PM",
     "sunday": "10:00 AM–3:00 PM",
-    "notes": "Notary hours from the official UPS Store location notary page. They differ from the general store hours, so check the notary hours specifically. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM and December 31 as 9:00 AM – 7:00 PM; it lists Christmas Day, New Year’s Day and January 18, 2027 as closed."
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
    },
    "flags": {
     "evenings": true,
@@ -230,7 +230,7 @@
    "name": "The UPS Store (1211 W 6th St)",
    "area": "Clarksville · W 6th St · 1211 W 6th St (walk-in)",
    "address": "1211 W 6th St, Ste 600, Austin, TX 78703",
-   "phone": "(512) 478-2917",
+   "phone": "(512) 297-2500",
    "website": "https://locations.theupsstore.com/tx/austin/1211-w-6th-st/notary",
    "bookingUrl": "https://locations.theupsstore.com/tx/austin/1211-w-6th-st/notary",
    "hours": {
@@ -241,7 +241,7 @@
     "friday": "9:00 AM–7:00 PM",
     "saturday": "9:00 AM–5:00 PM",
     "sunday": "10:00 AM–3:00 PM",
-    "notes": "Notary hours from the official UPS Store location notary page. They differ from the general store hours, so check the notary hours specifically. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM and December 31 as 9:00 AM – 7:00 PM; it lists Christmas Day, New Year’s Day and January 18, 2027 as closed."
    },
    "flags": {
     "evenings": true,
@@ -464,7 +464,7 @@
    "name": "The UPS Store (3005 S Lamar Blvd)",
    "area": "South Lamar · S Lamar Blvd · 3005 S Lamar Blvd (walk-in)",
    "address": "3005 S Lamar Blvd, Ste D109, Austin, TX 78704",
-   "phone": "(512) 642-9380",
+   "phone": "(512) 707-8600",
    "website": "https://locations.theupsstore.com/tx/austin/3005-s-lamar-blvd/notary",
    "bookingUrl": "https://locations.theupsstore.com/tx/austin/3005-s-lamar-blvd/notary",
    "hours": {
@@ -503,7 +503,7 @@
    "name": "The UPS Store (6800 Westgate Blvd)",
    "area": "South Austin · Westgate Blvd · 6800 Westgate Blvd (walk-in)",
    "address": "6800 Westgate Blvd, Ste 132, Austin, TX 78745",
-   "phone": "(512) 478-2917",
+   "phone": "(512) 444-6466",
    "website": "https://locations.theupsstore.com/tx/austin/6800-westgate-blvd/notary",
    "bookingUrl": "https://locations.theupsstore.com/tx/austin/6800-westgate-blvd/notary",
    "hours": {
@@ -514,7 +514,7 @@
     "friday": "8:30 AM–7:00 PM",
     "saturday": "10:00 AM–3:30 PM",
     "sunday": "10:00 AM–3:00 PM",
-    "notes": "Notary hours from the official UPS Store location notary page. They differ from the general store hours, so check the notary hours specifically. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
    },
    "flags": {
     "evenings": true,
@@ -542,7 +542,7 @@
    "name": "The UPS Store (4301 W William Cannon Dr)",
    "area": "Southwest · W William Cannon Dr · 4301 W William Cannon Dr (walk-in)",
    "address": "4301 W William Cannon Dr, Ste B-150, Austin, TX 78749",
-   "phone": "(512) 707-8600",
+   "phone": "(512) 358-7100",
    "website": "https://locations.theupsstore.com/tx/austin/4301-w-william-cannon-dr/notary",
    "bookingUrl": "https://locations.theupsstore.com/tx/austin/4301-w-william-cannon-dr/notary",
    "hours": {
@@ -620,7 +620,7 @@
    "name": "The UPS Store (12407 Mopac Expwy N)",
    "area": "North Austin · MoPac Expy N · 12407 Mopac Expwy N (walk-in)",
    "address": "12407 Mopac Expwy N, #250, Austin, TX 78758",
-   "phone": "(512) 833-6141",
+   "phone": "(512) 834-2633",
    "website": "https://locations.theupsstore.com/tx/austin/12407-mopac-expwy-n/notary",
    "bookingUrl": "https://locations.theupsstore.com/tx/austin/12407-mopac-expwy-n/notary",
    "hours": {
