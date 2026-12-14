@@ -1,0 +1,706 @@
+{
+ "slug": "ca-sacramento",
+ "city": "Sacramento",
+ "citySlug": "sacramento",
+ "state": "CA",
+ "stateName": "California",
+ "focus": "Sacramento — Midtown, East Sacramento, Land Park, Arden-Arcade, Rosemont, Florin, Delta Shores and South Sacramento walk-in stores — plus mobile notaries who travel across the Sacramento area",
+ "lastUpdated": "2026-12-13",
+ "intro": "After work in Sacramento, the realistic notary options are mobile notaries who come to you and UPS Stores that post evening or Sunday notary hours. This first Sacramento page lists 7 mobile notary services whose own websites advertise evening, weekend and hospital visits — NotariScan, Sacramento Mobile Notary Service and Metro Notary Agent advertise 24/7 mobile service, Alliance Live Scan & Mobile Notary Services is available 24/7 by appointment, Sacramento Notary Co and SacTown Mobile Notary work 8 AM–10 PM seven days, and Sacramento Notary Co publishes an all-inclusive price for the Sacramento County Main Jail and RCCC — plus 11 UPS Store locations whose official notary pages list weekday notary hours until 6:30 PM or later, and most also list Sunday notary hours: Midtown (S Street), Land Park (Freeport Boulevard), East Sacramento (Folsom Boulevard), Arden-Arcade (El Camino Avenue and Watt Avenue), Rosemont (Bradshaw Road), Florin Road, Delta Shores, Gerber Road, Calvine Road and Madison Avenue. 4 of those stores post weekday notary hours until 7:00 PM (Freeport Boulevard, Madison Avenue, Gerber Road and Calvine Road), and 10 post Sunday notary hours. Most list the store closed on Christmas Day and New Year’s Day. None of the mobile services we found clearly offers remote online notarization. It is not a complete inventory: banks, independent shops, UPS Stores whose notary hours end by 6:00 PM, and suburbs such as Roseville, Folsom, Elk Grove and West Sacramento are not covered as walk-in locations. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+ "listings": [
+  {
+   "name": "NotariScan",
+   "area": "Sacramento and Elk Grove area (mobile; based in Elk Grove, no storefront)",
+   "address": null,
+   "phone": "(209) 561-8330",
+   "website": "https://www.notariscan.com/service-areas/sacramento/",
+   "bookingUrl": "https://www.notariscan.com/",
+   "hours": {
+    "monday": "Mobile 24/7",
+    "tuesday": "Mobile 24/7",
+    "wednesday": "Mobile 24/7",
+    "thursday": "Mobile 24/7",
+    "friday": "Mobile 24/7",
+    "saturday": "Mobile 24/7",
+    "sunday": "Mobile 24/7",
+    "notes": "The website lists mobile notary hours of 24 hours a day, 7 days a week, including holidays, late nights and early mornings. (Its separate Live Scan fingerprinting hours are Monday–Saturday 5:00–9:00 PM by appointment.)"
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Owner-operated mobile notary and Live Scan service based in Elk Grove that comes to homes, offices, hospital rooms, skilled nursing, hospice, assisted living and county jails; its Sacramento page names the Sacramento County Main Jail and hospitals such as UC Davis Medical Center, Sutter Medical Center, Mercy General, Kaiser South Sacramento and Methodist. Call or text; the price and arrival window are confirmed before the notary heads out. Remote online notarization is not mentioned, so the RON flag is off.",
+   "feeNotes": "No mobile notary travel fee is published on the pages we checked; the total is quoted before the visit. (California caps the notary fee itself at $15 per signature.)",
+   "sources": [
+    {
+     "label": "NotariScan Sacramento service-area page (24/7 hours, hospitals, jail)",
+     "url": "https://www.notariscan.com/service-areas/sacramento/"
+    },
+    {
+     "label": "NotariScan homepage",
+     "url": "https://www.notariscan.com/"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Sacramento Notary Co",
+   "area": "Sacramento, Elk Grove and Rancho Cordova; Citrus Heights, Folsom, Roseville, Davis and Woodland for an extra fee (mobile)",
+   "address": null,
+   "phone": "(916) 856-7000",
+   "website": "https://sacramentonotaryco.com/",
+   "bookingUrl": "https://sacramentonotaryco.com/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM (mobile)",
+    "tuesday": "8:00 AM–10:00 PM (mobile)",
+    "wednesday": "8:00 AM–10:00 PM (mobile)",
+    "thursday": "8:00 AM–10:00 PM (mobile)",
+    "friday": "8:00 AM–10:00 PM (mobile)",
+    "saturday": "8:00 AM–10:00 PM (mobile)",
+    "sunday": "8:00 AM–10:00 PM (mobile)",
+    "notes": "The website says it is open 8 AM–10 PM, 7 days, holidays too. Standard visits run 8 AM–8 PM, evening visits 8–10 PM, and overnight visits (10 PM–8 AM) are by request."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary that comes to homes, offices, hospitals, hospice, skilled nursing and assisted living, and handles jail and detention visits at the Sacramento County Main Jail and RCCC. The site lists a mailing address only (appointments are mobile). The homepage shows (916) 856-7000 and also (916) 302-7057; the pricing page uses (916) 302-7057. Remote online notarization is not offered on the pages we checked.",
+   "feeNotes": "As listed on 2026-12-13 on the pricing page: visit fee plus California’s $15 per notarized signature — standard 8 AM–8 PM $55 (same-day included; $70 with one signature), priority (leaves within the hour) $80, evening 8–10 PM $95, overnight 10 PM–8 AM by request $150; hospital, hospice, skilled nursing or assisted living $150 with up to 2 signatures ($15 each additional); jail/detention (Main Jail, RCCC) $250 all-inclusive. Travel included in Sacramento, Elk Grove and Rancho Cordova; +$25 for Citrus Heights, Folsom, Roseville, Davis and Woodland.",
+   "sources": [
+    {
+     "label": "Sacramento Notary Co homepage (hours, phones)",
+     "url": "https://sacramentonotaryco.com/"
+    },
+    {
+     "label": "Sacramento Notary Co pricing page",
+     "url": "https://sacramentonotaryco.com/sacramento-notary-pricing/"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "SacTown Mobile Notary",
+   "area": "All Sacramento neighborhoods (ZIPs 95814–95842) and surrounding counties (mobile)",
+   "address": null,
+   "phone": "(916) 222-2251",
+   "website": "https://sactownmobilenotary.com/locations/sacramento/",
+   "bookingUrl": "https://sactownmobilenotary.com/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM (mobile)",
+    "tuesday": "8:00 AM–10:00 PM (mobile)",
+    "wednesday": "8:00 AM–10:00 PM (mobile)",
+    "thursday": "8:00 AM–10:00 PM (mobile)",
+    "friday": "8:00 AM–10:00 PM (mobile)",
+    "saturday": "8:00 AM–10:00 PM (mobile)",
+    "sunday": "8:00 AM–10:00 PM (mobile)",
+    "notes": "The website says it is available 7 days a week, 8am to 10pm, including Sundays, with same-day service often available."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Commissioned notaries who come to homes, offices, hospitals and care facilities; the Sacramento page names UC Davis Medical Center, Sutter Medical Center, Mercy General Hospital, Kaiser Permanente Sacramento (Morse Ave), skilled nursing and assisted living. Call or text. Jail visits and remote online notarization are not mentioned, so the RON flag is off and the hospital/jail flag reflects hospital visits only.",
+   "feeNotes": "As listed on 2026-12-13 on the website: flat travel fee $50 for standard locations or $65 for hospitals and care facilities, plus $15 per notarized signature; no distance surcharges. Pays by cash, credit card, Venmo, PayPal or Cash App.",
+   "sources": [
+    {
+     "label": "SacTown Mobile Notary Sacramento page (hours, fees, hospitals)",
+     "url": "https://sactownmobilenotary.com/locations/sacramento/"
+    },
+    {
+     "label": "SacTown Mobile Notary homepage",
+     "url": "https://sactownmobilenotary.com/"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Elk Grove Mobile Notary",
+   "area": "Elk Grove, Laguna, Galt, Wilton and Sacramento (mobile; dispatch from Elk Grove, CA 95624)",
+   "address": null,
+   "phone": "(916) 224-1559",
+   "website": "https://elkgrovenotary.com/",
+   "bookingUrl": "https://elkgrovenotary.com/contact",
+   "hours": {
+    "monday": "7:00 AM–9:00 PM (mobile)",
+    "tuesday": "7:00 AM–9:00 PM (mobile)",
+    "wednesday": "7:00 AM–9:00 PM (mobile)",
+    "thursday": "7:00 AM–9:00 PM (mobile)",
+    "friday": "7:00 AM–9:00 PM (mobile)",
+    "saturday": "7:00 AM–9:00 PM (mobile)",
+    "sunday": "7:00 AM–9:00 PM (mobile)",
+    "notes": "The contact page lists service hours of Monday–Sunday 7:00 AM–9:00 PM, with after-hours and hospital visits upon request and same-day and emergency visits by request."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Commissioned mobile notary and certified loan signing agent who travels to homes, offices, hospitals, rehab facilities and senior living homes in Elk Grove and South Sacramento County; the site names Methodist Hospital of Sacramento, Kaiser Permanente South Sacramento, Sutter Health, UC Davis Medical Center and Mercy. Jail visits and remote online notarization are not mentioned, so the RON flag is off and the hospital/jail flag reflects hospital visits only.",
+   "feeNotes": "No travel fee is published on the pages we checked; call for a quote. (California caps the notary fee itself at $15 per signature.)",
+   "sources": [
+    {
+     "label": "Elk Grove Mobile Notary contact page (hours)",
+     "url": "https://elkgrovenotary.com/contact"
+    },
+    {
+     "label": "Elk Grove Mobile Notary homepage",
+     "url": "https://elkgrovenotary.com/"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Sacramento Mobile Notary Service",
+   "area": "Greater Sacramento area (mobile)",
+   "address": null,
+   "phone": "(916) 550-4394",
+   "website": "https://sacramentonotaryservice.com/",
+   "bookingUrl": "https://sacramentonotaryservice.com/",
+   "hours": {
+    "monday": "Mobile 24/7",
+    "tuesday": "Mobile 24/7",
+    "wednesday": "Mobile 24/7",
+    "thursday": "Mobile 24/7",
+    "friday": "Mobile 24/7",
+    "saturday": "Mobile 24/7",
+    "sunday": "Mobile 24/7",
+    "notes": "The website advertises 24-hour emergency service and says to call 24/7, 365 days a year. Its fees page sets regular hours of 8:30 AM–8:30 PM, 7 days a week, with a higher travel fee after hours and on holidays."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Team of mobile notaries and signing agents who travel to homes, businesses, airports, hospitals and jails around Sacramento. Remote online notarization is not mentioned.",
+   "feeNotes": "As listed on 2026-12-13 on the fees page: minimum travel fee $70 for Sacramento (8:30 AM–8:30 PM), additional after-hours travel fee $70, additional travel fee for hospitals $10, plus $15 per signature for acknowledgments and jurats. The same page’s text also says travel within Greater Sacramento is $60 and $100 after hours, on holidays, or at jails, airports and prisons, so confirm the quote when you call.",
+   "sources": [
+    {
+     "label": "Sacramento Mobile Notary Service homepage (24/7)",
+     "url": "https://sacramentonotaryservice.com/"
+    },
+    {
+     "label": "Sacramento Mobile Notary Service fees page",
+     "url": "https://sacramentonotaryservice.com/mobile-notary-public-fees-cost-sacramento/"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Metro Notary Agent",
+   "area": "Sacramento County, the Bay Area and Northern California (mobile)",
+   "address": null,
+   "phone": "(916) 742-9558",
+   "website": "https://www.metronotaryagent.com/",
+   "bookingUrl": "https://www.metronotaryagent.com/",
+   "hours": {
+    "monday": "Mobile 24/7",
+    "tuesday": "Mobile 24/7",
+    "wednesday": "Mobile 24/7",
+    "thursday": "Mobile 24/7",
+    "friday": "Mobile 24/7",
+    "saturday": "Mobile 24/7",
+    "sunday": "Mobile 24/7",
+    "notes": "The website says its mobile notary and loan signing service is available 24 hours a day, 7 days a week, and that it is open on holidays. An after-hours fee may apply after 6 PM; after 9 PM and on weekends, call for a quote."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary and loan signing service that comes to your location, including hospitals and jails. A second number, (916) 701-9536, is also listed. Remote online notarization is not mentioned.",
+   "feeNotes": "As listed on 2026-12-13 on the homepage: $15 per signature; travel $60 (1–15 miles), $80 (16–30 miles), $105 (31–50 miles), 50+ miles by quote; hospitals and jails $75–$150; loan signings $135–$275; after-hours fee of $40 may apply after 6 PM; after 9 PM and Saturday/Sunday service by quote; credit card fee $3.50; cancellation within 5 hours is charged 100% of the fee.",
+   "sources": [
+    {
+     "label": "Metro Notary Agent homepage (24/7 service and fees)",
+     "url": "https://www.metronotaryagent.com/"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Alliance Live Scan & Mobile Notary Services",
+   "area": "Sacramento and Northern California (mobile)",
+   "address": "428 J Street, 4th Floor, Sacramento, CA 95814",
+   "phone": "(916) 200-3984",
+   "website": "https://alliancelivescan.com/mobile-notary-services/",
+   "bookingUrl": "https://alliancelivescan.com/mobile-notary-services/",
+   "hours": {
+    "monday": "24/7 by appointment",
+    "tuesday": "24/7 by appointment",
+    "wednesday": "24/7 by appointment",
+    "thursday": "24/7 by appointment",
+    "friday": "24/7 by appointment",
+    "saturday": "24/7 by appointment",
+    "sunday": "24/7 by appointment",
+    "notes": "The website says “Available 24/7 Monday – Sunday by Appointment Only.” An after-hours fee may apply after 6 PM, and after 9 PM it asks you to call for a quote."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary and Live Scan fingerprinting service based in downtown Sacramento that travels to clients, including hospitals and jails, and is open on holidays. Remote online notarization is not mentioned.",
+   "feeNotes": "As listed on 2026-12-13 on the mobile notary page: $15 per signature on jurats and acknowledgments; travel $50 up to 16 miles ($25 off for new clients), over 16 miles by quote; hospitals and jails $70; loan signings $110–$250; after-hours fee of $25 may apply after 6 PM; after 9 PM by quote; holiday rates may apply.",
+   "sources": [
+    {
+     "label": "Alliance Live Scan mobile notary page (hours, address, fees)",
+     "url": "https://alliancelivescan.com/mobile-notary-services/"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store (3053 Freeport Blvd)",
+   "area": "Land Park / Hollywood Park · Freeport Blvd (walk-in)",
+   "address": "3053 Freeport Blvd, Sacramento, CA 95818",
+   "phone": "(916) 441-5026",
+   "website": "https://locations.theupsstore.com/ca/sacramento/3053-freeport-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/3053-freeport-blvd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. (California caps the notary fee at $15 per signature.)",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3053-freeport-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3053-freeport-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store (5044 Madison Ave)",
+   "area": "Madison Ave (ZIP 95841) (walk-in)",
+   "address": "5044 Madison Ave, Sacramento, CA 95841",
+   "phone": "(916) 418-4711",
+   "website": "https://locations.theupsstore.com/ca/sacramento/5044-madison-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/5044-madison-ave/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. (California caps the notary fee at $15 per signature.)",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/5044-madison-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/5044-madison-ave"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store (7902 Gerber Rd)",
+   "area": "Vineyard / South Sacramento · Gerber Rd (walk-in)",
+   "address": "7902 Gerber Rd, Sacramento, CA 95828",
+   "phone": "(916) 689-5800",
+   "website": "https://locations.theupsstore.com/ca/sacramento/7902-gerber-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/7902-gerber-rd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. (California caps the notary fee at $15 per signature.)",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/7902-gerber-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/7902-gerber-rd"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store (8250 Calvine Rd)",
+   "area": "Calvine Rd (ZIP 95828) (walk-in)",
+   "address": "8250 Calvine Rd, Sacramento, CA 95828",
+   "phone": "(916) 525-2369",
+   "website": "https://locations.theupsstore.com/ca/sacramento/8250-calvine-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/8250-calvine-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "9:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. (California caps the notary fee at $15 per signature.)",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/8250-calvine-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/8250-calvine-rd"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store (1809 S St)",
+   "area": "Midtown · S St (walk-in)",
+   "address": "1809 S St, Sacramento, CA 95811",
+   "phone": "(916) 443-2330",
+   "website": "https://locations.theupsstore.com/ca/sacramento/1809-s-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/1809-s-st/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. (California caps the notary fee at $15 per signature.)",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/1809-s-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/1809-s-st"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store (3308 El Camino Ave)",
+   "area": "Arden-Arcade · El Camino Ave (walk-in)",
+   "address": "3308 El Camino Ave, Sacramento, CA 95821",
+   "phone": "(916) 481-7676",
+   "website": "https://locations.theupsstore.com/ca/sacramento/3308-el-camino-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/3308-el-camino-ave/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. (California caps the notary fee at $15 per signature.)",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3308-el-camino-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3308-el-camino-ave"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store (3335 Watt Ave)",
+   "area": "Arden-Arcade · Watt Ave (walk-in)",
+   "address": "3335 Watt Ave, Sacramento, CA 95821",
+   "phone": "(916) 484-0938",
+   "website": "https://locations.theupsstore.com/ca/sacramento/3335-watt-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/3335-watt-ave/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. The store page also lists extended December store hours on many dates (for example December 20 as 10:00 AM – 4:00 PM, December 24 as 8:30 AM – 3:00 PM and December 31 as 8:30 AM – 6:30 PM); check the page for a specific date. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 8:30 AM – 6:30 PM; it lists Christmas Day and New Year’s Day as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. (California caps the notary fee at $15 per signature.)",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3335-watt-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3335-watt-ave"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store (3643 Bradshaw Road)",
+   "area": "Rosemont · Bradshaw Rd (walk-in)",
+   "address": "3643 Bradshaw Road, Sacramento, CA 95827",
+   "phone": "(916) 362-5470",
+   "website": "https://locations.theupsstore.com/ca/sacramento/3643-bradshaw-road/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/3643-bradshaw-road/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 8:30 AM – 6:30 PM; it lists Christmas Day, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. (California caps the notary fee at $15 per signature.)",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3643-bradshaw-road/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3643-bradshaw-road"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store (4540 Florin Rd)",
+   "area": "Florin · Florin Rd (walk-in)",
+   "address": "4540 Florin Rd, Sacramento, CA 95823",
+   "phone": "(916) 399-9922",
+   "website": "https://locations.theupsstore.com/ca/sacramento/4540-florin-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/4540-florin-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 8:30 AM – 6:30 PM; it lists Christmas Day, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. (California caps the notary fee at $15 per signature.)",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/4540-florin-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/4540-florin-rd"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store (5716 Folsom Blvd)",
+   "area": "East Sacramento · Folsom Blvd (walk-in)",
+   "address": "5716 Folsom Blvd, Sacramento, CA 95819",
+   "phone": "(916) 451-8280",
+   "website": "https://locations.theupsstore.com/ca/sacramento/5716-folsom-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/5716-folsom-blvd/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. (California caps the notary fee at $15 per signature.)",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/5716-folsom-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/5716-folsom-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store (8300 Delta Shores South Circle)",
+   "area": "Delta Shores · Delta Shores Cir S (walk-in)",
+   "address": "8300 Delta Shores South Circle, Sacramento, CA 95832",
+   "phone": "(916) 629-9202",
+   "website": "https://locations.theupsstore.com/ca/sacramento/8300-delta-shores-south-circle/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/8300-delta-shores-south-circle/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 8:30 AM – 6:30 PM; it lists Christmas Day, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked. (California caps the notary fee at $15 per signature.)",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/8300-delta-shores-south-circle/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/8300-delta-shores-south-circle"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  }
+ ]
+}
