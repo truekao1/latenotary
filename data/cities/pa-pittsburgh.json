@@ -1,0 +1,706 @@
+{
+ "slug": "pa-pittsburgh",
+ "city": "Pittsburgh",
+ "citySlug": "pittsburgh",
+ "state": "PA",
+ "stateName": "Pennsylvania",
+ "focus": "Pittsburgh — South Side, Oakland, the Fox Chapel area, the North Hills, the South Hills, the Robinson area and Plum walk-in stores, plus Bridgeville, Monroeville, Moon Township and White Oak — and mobile notaries who travel across Allegheny County",
+ "lastUpdated": "2026-12-14",
+ "intro": "After work in Pittsburgh, the realistic notary options are mobile notaries who come to you and UPS Stores that post evening or Sunday notary hours. This first Pittsburgh page lists 6 mobile notary services whose own websites advertise evening and weekend visits — On-Demand Notary publishes after-hours rates until midnight and a flat Allegheny County Jail price, Friendly Notaries lists 7 AM–9 PM seven days, Seer Signing Services works weekdays until 8 PM, Signings by Marion takes same-day and after-hours hospital calls 7 days a week, and 3 Rivers Mobile Notary and DWM Notary Services publish evening and weekend travel fees — plus 12 UPS Store locations whose official notary pages list weekday notary hours until 6:30 PM or later, Sunday notary hours, or both: South Side (E Carson Street), Oakland (Forbes Avenue), the Fox Chapel area (Freeport Road), the North Hills (Covenant Avenue), the South Hills (Old Clairton Road and South Hills Village), the Robinson area (Park Manor Boulevard), Plum (Golden Mile Highway), Bridgeville, Monroeville, Moon Township and White Oak. 6 of those stores post weekday notary hours until 7:00 PM or later, and 9 post Sunday notary hours. All list the store closed on Christmas Day and New Year’s Day. On-Demand Notary, Signings by Marion and Seer Signing Services say they also offer remote online notarization. It is not a complete inventory: banks, auto tag offices, independent shops, UPS Stores whose notary hours end by 6:00 PM, and many suburbs are not covered as walk-in locations. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+ "listings": [
+  {
+   "name": "On-Demand Notary",
+   "area": "Allegheny, Westmoreland, Armstrong, Butler, Beaver and Washington Counties (mobile dispatch)",
+   "address": null,
+   "phone": "(412) 484-3878",
+   "website": "https://ondemand-notary.com/",
+   "bookingUrl": "https://ondemand-notary.com/",
+   "hours": {
+    "monday": "By appointment",
+    "tuesday": "By appointment",
+    "wednesday": "By appointment",
+    "thursday": "By appointment",
+    "friday": "By appointment",
+    "saturday": "By appointment",
+    "sunday": "By appointment",
+    "notes": "No fixed hours are published. The FAQ prices after-hours visits from 6–9 PM and 9 PM–12 AM, weekend visits, weekend after-hours until 8:30 PM and major-holiday visits, and the homepage says flexible appointments cover evenings, weekends and holidays. Same-day bookings need about 4 hours of lead time (the FAQ says 3–4 hours)."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Dispatch service that sends a vetted notary to homes, offices, hospitals, long-term care facilities and correctional facilities, including the Allegheny County Jail. The FAQ says it offers remote online notarization where permitted by law.",
+   "feeNotes": "As listed on 2026-12-14 on the FAQ: standard visit $95 travel and admin plus $5 per Pennsylvania notary stamp; hospital visit $135 including 2 stamps; Allegheny County Jail $175 flat; same-day +$25; after-hours 6–9 PM +$35, 9 PM–12 AM +$75; weekends +$40; weekend after-hours until 8:30 PM +$55; major holidays +$100 (9 AM–5 PM); witness $40; printing $0.25 per page.",
+   "sources": [
+    {
+     "label": "On-Demand Notary FAQ (fees, after-hours, RON)",
+     "url": "https://ondemand-notary.com/faq"
+    },
+    {
+     "label": "On-Demand Notary homepage",
+     "url": "https://ondemand-notary.com/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Signings by Marion",
+   "area": "Pittsburgh and Allegheny County (mobile)",
+   "address": null,
+   "phone": "(412) 301-3231",
+   "website": "https://signingsbymarion.com/",
+   "bookingUrl": "https://signingsbymarion.com/",
+   "hours": {
+    "monday": "By appointment (7 days)",
+    "tuesday": "By appointment (7 days)",
+    "wednesday": "By appointment (7 days)",
+    "thursday": "By appointment (7 days)",
+    "friday": "By appointment (7 days)",
+    "saturday": "By appointment (7 days)",
+    "sunday": "By appointment (7 days)",
+    "notes": "The website says it is available 7 days a week with same-day, evening, weekend, after-hours and emergency appointments; its FAQ adds that after-hours and weekend availability varies, so contact it first. No clock hours are published."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Commissioned Pennsylvania notary who travels to homes, offices, hospitals, nursing homes, hospice, assisted living and rehab centers in Pittsburgh and Allegheny County. The services page also offers remote online notarization. Call or text.",
+   "feeNotes": "No fee schedule is published on the pages we checked; the services page says travel fees are included in pricing and distance-based travel is calculated from the Pittsburgh service area.",
+   "sources": [
+    {
+     "label": "Signings by Marion homepage (7 days, after-hours)",
+     "url": "https://signingsbymarion.com/"
+    },
+    {
+     "label": "Signings by Marion services page (hospital visits, RON)",
+     "url": "https://signingsbymarion.com/services/"
+    },
+    {
+     "label": "Signings by Marion emergency notary page",
+     "url": "https://signingsbymarion.com/service-areas/emergency-notary-pittsburgh-pa/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Friendly Notaries",
+   "area": "Greater Pittsburgh — Allegheny, Beaver and Butler Counties (mobile)",
+   "address": null,
+   "phone": "(724) 251-5172",
+   "website": "https://friendlynotaries.com/",
+   "bookingUrl": "https://friendlynotaries.com/",
+   "hours": {
+    "monday": "7:00 AM–9:00 PM",
+    "tuesday": "7:00 AM–9:00 PM",
+    "wednesday": "7:00 AM–9:00 PM",
+    "thursday": "7:00 AM–9:00 PM",
+    "friday": "7:00 AM–9:00 PM",
+    "saturday": "7:00 AM–9:00 PM",
+    "sunday": "7:00 AM–9:00 PM",
+    "notes": "The website lists Mon–Sun 7 AM–9 PM, and its booking form offers time windows up to 6–10 PM. It says most requests are confirmed in under an hour."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notaries who meet clients at homes, offices, hospitals, care facilities and public places across greater Pittsburgh; evening and weekend slots are held for people who cannot get away during business hours. Remote online notarization is not mentioned.",
+   "feeNotes": "No prices are published; the website says pricing depends on travel, time of day and documents and is quoted up front.",
+   "sources": [
+    {
+     "label": "Friendly Notaries homepage (hours, service area)",
+     "url": "https://friendlynotaries.com/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Seer Signing Services",
+   "area": "Allegheny, Butler and Beaver Counties, focused on the North Hills and Butler County corridor (mobile; based in Wexford)",
+   "address": null,
+   "phone": "(412) 663-7738",
+   "website": "https://seersys.com/",
+   "bookingUrl": "https://seersys.com/",
+   "hours": {
+    "monday": "8:00 AM–8:00 PM",
+    "tuesday": "8:00 AM–8:00 PM",
+    "wednesday": "8:00 AM–8:00 PM",
+    "thursday": "8:00 AM–8:00 PM",
+    "friday": "8:00 AM–8:00 PM",
+    "saturday": "9:00 AM–6:00 PM",
+    "sunday": "By request",
+    "notes": "Hours from the website: Monday–Friday 8 AM–8 PM, Saturday 9 AM–6 PM, Sunday by request. Same-day appointments by call or text."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Independent mobile notary and loan signing agent who travels to homes, offices, hospitals and closing tables. The website says remote online notarization is available.",
+   "feeNotes": "As listed on 2026-12-14: loan signings $100–$200 per signing; a travel fee may apply; standard notarial acts at Pennsylvania’s $5 maximum.",
+   "sources": [
+    {
+     "label": "Seer Signing Services homepage (hours, fees, RON)",
+     "url": "https://seersys.com/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "3 Rivers Mobile Notary",
+   "area": "All of Allegheny County (mobile; mailing address in Homestead)",
+   "address": null,
+   "phone": "(412) 342-8960",
+   "website": "https://www.3riversmobilenotary.com/",
+   "bookingUrl": "https://www.3riversmobilenotary.com/blank",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "By appointment",
+    "sunday": "By appointment",
+    "notes": "Hours from the Fees & Scheduling page: Monday–Friday 9:00 AM–7:00 PM; Saturday and Sunday by appointment; same-day and after-hours appointments by request."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Commissioned, bonded mobile notary and certified loan signing agent who comes to homes, offices, hospitals and care facilities throughout Allegheny County. The listed address is a post office box (601 E. 8th Avenue, POB 305, Homestead, PA 15120), so there is no walk-in office. Remote online notarization is not mentioned.",
+   "feeNotes": "As listed on 2026-12-14 on the Fees & Scheduling page: $5 per notarial act; mobile travel/convenience fee $35–$75 depending on location in Allegheny County; same-day, after-hours or weekend service an additional $25–$50; loan signings $100–$200; wait time beyond 15 minutes $25 per 15 minutes. The exact total is quoted before booking.",
+   "sources": [
+    {
+     "label": "3 Rivers Mobile Notary fees and scheduling page",
+     "url": "https://www.3riversmobilenotary.com/blank"
+    },
+    {
+     "label": "3 Rivers Mobile Notary homepage",
+     "url": "https://www.3riversmobilenotary.com/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "DWM Notary Services",
+   "area": "Pittsburgh and surrounding areas (mobile, by appointment)",
+   "address": null,
+   "phone": "(412) 871-4511",
+   "website": "https://www.dwmnotaryservices.com/",
+   "bookingUrl": "https://www.dwmnotaryservices.com/",
+   "hours": {
+    "monday": "By appointment",
+    "tuesday": "By appointment",
+    "wednesday": "By appointment",
+    "thursday": "By appointment",
+    "friday": "By appointment",
+    "saturday": "By appointment",
+    "sunday": "By appointment",
+    "notes": "No business hours are published; the website says appointments only and lists separate travel rates for 9 AM–5 PM, 5–8 PM and 8 PM–9 AM, Monday–Friday and Saturday–Sunday."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "PA-commissioned, bonded mobile notary who meets clients at a convenient location for powers of attorney, wills, loan signings, custody and divorce papers and more. Hospital or jail visits and remote online notarization are not mentioned. Payment by cash, Zelle or Venmo.",
+   "feeNotes": "As listed on 2026-12-14 on the homepage: mobile travel $75 (9 AM–5 PM), $100 (5–8 PM), $125 (8 PM–9 AM) Monday–Friday; $100, $125 and $150 for the same windows Saturday–Sunday; holiday surcharge $25; plus Pennsylvania notary fees (for example $5 per acknowledgment).",
+   "sources": [
+    {
+     "label": "DWM Notary Services homepage (fees, appointment-only)",
+     "url": "https://www.dwmnotaryservices.com/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store (1597 Washington Pike)",
+   "area": "Bridgeville · Washington Pike (walk-in)",
+   "address": "1597 Washington Pike, Bridgeville, PA 15017",
+   "phone": "(412) 446-2777",
+   "website": "https://locations.theupsstore.com/pa/bridgeville/1597-washington-pike/notary",
+   "bookingUrl": "https://locations.theupsstore.com/pa/bridgeville/1597-washington-pike/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/pa/bridgeville/1597-washington-pike/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/pa/bridgeville/1597-washington-pike"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store (322 Mall Blvd)",
+   "area": "Monroeville · Mall Blvd (walk-in)",
+   "address": "322 Mall Blvd, Monroeville, PA 15146",
+   "phone": "(412) 856-9818",
+   "website": "https://locations.theupsstore.com/pa/monroeville/322-mall-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/pa/monroeville/322-mall-blvd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "11:00 AM–2:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 10:00 AM – 2:00 PM; it lists Christmas Day, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/pa/monroeville/322-mall-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/pa/monroeville/322-mall-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store (5990 University Blvd)",
+   "area": "Moon Township · University Blvd (walk-in)",
+   "address": "5990 University Blvd, Moon Township, PA 15108",
+   "phone": "(412) 264-9333",
+   "website": "https://locations.theupsstore.com/pa/moon-township/5990-university-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/pa/moon-township/5990-university-blvd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/pa/moon-township/5990-university-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/pa/moon-township/5990-university-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store (10 Old Clairton Rd)",
+   "area": "South Hills · Old Clairton Rd (walk-in)",
+   "address": "10 Old Clairton Rd, Pittsburgh, PA 15236",
+   "phone": "(412) 653-8020",
+   "website": "https://locations.theupsstore.com/pa/pittsburgh/10-old-clairton-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/pa/pittsburgh/10-old-clairton-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/10-old-clairton-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/10-old-clairton-rd"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store (1151 Freeport Rd)",
+   "area": "Fox Chapel area · Freeport Rd (walk-in)",
+   "address": "1151 Freeport Rd, Pittsburgh, PA 15238",
+   "phone": "(412) 782-4003",
+   "website": "https://locations.theupsstore.com/pa/pittsburgh/1151-freeport-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/pa/pittsburgh/1151-freeport-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/1151-freeport-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/1151-freeport-rd"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store (1525 Park Manor Blvd)",
+   "area": "Robinson area · Park Manor Blvd (walk-in)",
+   "address": "1525 Park Manor Blvd, Pittsburgh, PA 15205",
+   "phone": "(412) 787-5912",
+   "website": "https://locations.theupsstore.com/pa/pittsburgh/1525-park-manor-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/pa/pittsburgh/1525-park-manor-blvd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "9:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/1525-park-manor-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/1525-park-manor-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store (1735 E Carson St)",
+   "area": "South Side · E Carson St (walk-in)",
+   "address": "1735 E Carson St, Pittsburgh, PA 15203",
+   "phone": "(412) 381-7755",
+   "website": "https://locations.theupsstore.com/pa/pittsburgh/1735-e-carson-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/pa/pittsburgh/1735-e-carson-st/notary",
+   "hours": {
+    "monday": "8:00 AM–5:00 PM",
+    "tuesday": "8:00 AM–5:00 PM",
+    "wednesday": "8:00 AM–5:00 PM",
+    "thursday": "8:00 AM–5:00 PM",
+    "friday": "8:00 AM–5:00 PM",
+    "saturday": "10:00 AM–3:00 PM",
+    "sunday": "11:00 AM–2:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/1735-e-carson-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/1735-e-carson-st"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store (2366 Golden Mile Hwy)",
+   "area": "Plum area · Golden Mile Hwy (walk-in)",
+   "address": "2366 Golden Mile Hwy, Pittsburgh, PA 15239",
+   "phone": "(724) 733-1111",
+   "website": "https://locations.theupsstore.com/pa/pittsburgh/2366-golden-mile-hwy/notary",
+   "bookingUrl": "https://locations.theupsstore.com/pa/pittsburgh/2366-golden-mile-hwy/notary",
+   "hours": {
+    "monday": "9:00 AM–7:30 PM",
+    "tuesday": "9:00 AM–7:30 PM",
+    "wednesday": "9:00 AM–7:30 PM",
+    "thursday": "9:00 AM–7:30 PM",
+    "friday": "9:00 AM–7:30 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/2366-golden-mile-hwy/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/2366-golden-mile-hwy"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store (301 South Hills Village)",
+   "area": "South Hills · South Hills Village (walk-in)",
+   "address": "301 South Hills Village, Pittsburgh, PA 15241",
+   "phone": "(412) 833-5714",
+   "website": "https://locations.theupsstore.com/pa/pittsburgh/301-south-hills-village/notary",
+   "bookingUrl": "https://locations.theupsstore.com/pa/pittsburgh/301-south-hills-village/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/301-south-hills-village/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/301-south-hills-village"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store (3945 Forbes Ave)",
+   "area": "Oakland · Forbes Ave (walk-in)",
+   "address": "3945 Forbes Ave, Pittsburgh, PA 15213",
+   "phone": "(412) 621-6261",
+   "website": "https://locations.theupsstore.com/pa/pittsburgh/3945-forbes-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/pa/pittsburgh/3945-forbes-ave/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/3945-forbes-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/3945-forbes-ave"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store (8878 Covenant Ave)",
+   "area": "North Hills · Covenant Ave (walk-in)",
+   "address": "8878 Covenant Ave, Pittsburgh, PA 15237",
+   "phone": "(412) 364-8850",
+   "website": "https://locations.theupsstore.com/pa/pittsburgh/8878-covenant-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/pa/pittsburgh/8878-covenant-ave/notary",
+   "hours": {
+    "monday": "8:00 AM–5:30 PM",
+    "tuesday": "8:00 AM–5:30 PM",
+    "wednesday": "8:00 AM–5:30 PM",
+    "thursday": "8:00 AM–5:30 PM",
+    "friday": "8:00 AM–5:30 PM",
+    "saturday": "9:00 AM–4:30 PM",
+    "sunday": "10:00 AM–2:30 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM and December 31 as 8:00 AM – 3:00 PM; it lists Christmas Day, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/8878-covenant-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/8878-covenant-ave"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store (1985 Lincoln Way)",
+   "area": "White Oak · Lincoln Way (walk-in)",
+   "address": "1985 Lincoln Way, White Oak, PA 15131",
+   "phone": "(412) 664-1482",
+   "website": "https://locations.theupsstore.com/pa/white-oak/1985-lincoln-way/notary",
+   "bookingUrl": "https://locations.theupsstore.com/pa/white-oak/1985-lincoln-way/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "11:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 19 as 9:00 AM – 3:00 PM, December 20 as 10:00 AM – 3:00 PM, December 24 as 8:00 AM – 3:00 PM, December 31 as 8:00 AM – 2:00 PM and January 18, 2027 as 8:00 AM – 6:30 PM; it lists Christmas Day and New Year’s Day as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/pa/white-oak/1985-lincoln-way/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/pa/white-oak/1985-lincoln-way"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  }
+ ]
+}
