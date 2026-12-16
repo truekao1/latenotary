@@ -1,0 +1,585 @@
+{
+ "slug": "nv-las-vegas",
+ "city": "Las Vegas",
+ "citySlug": "las-vegas",
+ "state": "NV",
+ "stateName": "Nevada",
+ "focus": "Las Vegas — Summerlin South, The Lakes, West Sahara, Spring Valley, Enterprise, the Southwest, the Southeast, East Las Vegas, Centennial Hills and Paradise Road walk-in stores — plus mobile notaries who travel across the Las Vegas Valley",
+ "lastUpdated": "2026-12-15",
+ "intro": "Las Vegas runs around the clock, but most walk-in notaries still close in the early evening. This first Las Vegas page lists 3 mobile notary services whose own websites advertise 24/7 appointments — Signature on Demand and Sierra Peak Business & Document Services both say they take bookings 24 hours a day, 7 days a week, including holidays and hospital bedside signings, and Traveling Notary Las Vegas advertises 24-hour emergency service plus hospital and Clark County Detention Center visits — plus 12 UPS Store locations whose official notary pages list weekday notary hours until 6:30 PM or later, Sunday notary hours, or late weekend hours: Summerlin South (Lavender Hill Drive), The Lakes and West Sahara Avenue, Spring Valley (W Tropicana Avenue), S Rainbow Boulevard near Charleston, Enterprise (Blue Diamond Road), the Southwest (S Rainbow Boulevard), the Southeast (E Windmill Lane), East Las Vegas (E Charleston Boulevard), Centennial Hills (Skypointe Drive and W Farm Road) and Paradise Road near the Convention Center. 3 of those stores post weekday notary hours until 7:00 PM or later (the S Rainbow Boulevard store in the Southwest until 8:00 PM), 10 post Sunday notary hours, and the Paradise Road store lists notary hours until 9:00 PM on Saturday and 8:00 PM on Sunday. All list the store closed on Christmas Day. Signature on Demand and Sierra Peak say they also offer remote online notarization. It is not a complete inventory: banks, casino business centers, independent shops, UPS Stores whose notary hours end by 6:00 PM, and Henderson and North Las Vegas walk-in locations are not covered. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+ "listings": [
+  {
+   "name": "Signature on Demand",
+   "area": "Las Vegas, Henderson, North Las Vegas, Summerlin, Spring Valley, Enterprise, Paradise and the rest of Clark County listed on its page (mobile; office by appointment only)",
+   "address": "5940 S. Rainbow Blvd., Las Vegas, NV 89118 (by appointment only)",
+   "phone": "(725) 243-5188",
+   "website": "https://www.signatureondemand.net/mobile-notary-las-vegas",
+   "bookingUrl": "https://www.signatureondemand.net/mobile-notary-las-vegas",
+   "hours": {
+    "monday": "24 hours (by appointment)",
+    "tuesday": "24 hours (by appointment)",
+    "wednesday": "24 hours (by appointment)",
+    "thursday": "24 hours (by appointment)",
+    "friday": "24 hours (by appointment)",
+    "saturday": "24 hours (by appointment)",
+    "sunday": "24 hours (by appointment)",
+    "notes": "The Las Vegas mobile notary page says appointments are available 24 hours a day, seven days a week, including same-day and after-hours signings, and that after-hours and overnight requests are handled by phone or text. Most signings happen at your location; the Rainbow Blvd. office is by appointment only."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Sends a commissioned Nevada notary to homes, hospital rooms, offices, care facilities and hotels, and says its notaries handle bedside signings at Sunrise, Summerlin, Spring Valley, St. Rose, UMC, MountainView, Centennial Hills and Southern Hills hospitals. The page links to a remote online notarization service by a Nevada electronic notary. Payment by card, Zelle or cash.",
+   "feeNotes": "The page says Nevada sets the per-act notary fee (NRS 240.100) and that the travel fee depends on time of day and distance and is quoted in writing before booking. No travel prices are published on the page.",
+   "sources": [
+    {
+     "label": "Signature on Demand Las Vegas mobile notary page (24/7, hospitals, RON)",
+     "url": "https://www.signatureondemand.net/mobile-notary-las-vegas"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Sierra Peak Business & Document Services",
+   "area": "Las Vegas and Henderson, including Summerlin, North Las Vegas and the Strip (mobile and online; no walk-in office)",
+   "address": null,
+   "phone": "(702) 710-1214",
+   "website": "https://sierrapeakdocs.com/",
+   "bookingUrl": "https://sierrapeakdocs.com/",
+   "hours": {
+    "monday": "24 hours (by appointment)",
+    "tuesday": "24 hours (by appointment)",
+    "wednesday": "24 hours (by appointment)",
+    "thursday": "24 hours (by appointment)",
+    "friday": "24 hours (by appointment)",
+    "saturday": "24 hours (by appointment)",
+    "sunday": "24 hours (by appointment)",
+    "notes": "The website says mobile notary, remote online notary and loan signing appointments are available 24 hours a day, 7 days a week, including holidays (24/7/365). Request an appointment through the homepage form or by phone."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Mobile notary that meets clients at homes, offices, hotels, casino resorts, hospitals and care facilities in Las Vegas and Henderson. It also offers Nevada remote online notarization through BlueNotary, 24/7/365. There is no public walk-in office. Jail visits are not mentioned.",
+   "feeNotes": "As listed on 2026-12-15 on the homepage: $15.00 for the first acknowledgment signature per signer, $7.50 for each additional signature by the same signer, $15.00 per jurat; remote online notarization $25.00 per electronic act; loan signings $125 (refinance, HELOC, seller) or $150 (purchase, reverse mortgage). The travel fee is quoted when you book; the page notes Nevada caps travel at $15 per hour from 6 a.m. to 7 p.m. and $30 per hour from 7 p.m. to 6 a.m., with a 2-hour minimum allowed.",
+   "sources": [
+    {
+     "label": "Sierra Peak homepage (24/7, fees, RON, FAQ)",
+     "url": "https://sierrapeakdocs.com/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Traveling Notary Las Vegas",
+   "area": "Las Vegas, Henderson and North Las Vegas (mobile)",
+   "address": null,
+   "phone": "(702) 948-8283",
+   "website": "https://travelingnotaryvegas.com/",
+   "bookingUrl": "https://travelingnotaryvegas.com/",
+   "hours": {
+    "monday": "24 hours (by appointment)",
+    "tuesday": "24 hours (by appointment)",
+    "wednesday": "24 hours (by appointment)",
+    "thursday": "24 hours (by appointment)",
+    "friday": "24 hours (by appointment)",
+    "saturday": "24 hours (by appointment)",
+    "sunday": "24 hours (by appointment)",
+    "notes": "The website says it is available 24/7 with same-day service and 24-hour emergency notary service by phone, including evenings and weekends. No clock hours are published."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary that comes to homes, offices, hotels and hospital rooms (UMC, Sunrise and other valley hospitals) and does inmate notary visits at the Clark County Detention Center and the Las Vegas, Henderson and North Las Vegas detention centers. Remote online notarization is not mentioned.",
+   "feeNotes": "No prices are published; the homepage says there are no travel fees inside the metro for most appointments.",
+   "sources": [
+    {
+     "label": "Traveling Notary Las Vegas homepage (24/7, hospital and jail visits)",
+     "url": "https://travelingnotaryvegas.com/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store (10170 W Tropicana Ave)",
+   "area": "Spring Valley west · W Tropicana Ave (walk-in)",
+   "address": "10170 W Tropicana Ave, Las Vegas, NV 89147",
+   "phone": "(702) 307-8078",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/10170-w-tropicana-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/10170-w-tropicana-ave/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "9:00 AM–2:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/10170-w-tropicana-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/10170-w-tropicana-ave"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store (1027 S Rainbow Blvd)",
+   "area": "S Rainbow Blvd near Charleston (walk-in)",
+   "address": "1027 S Rainbow Blvd, Las Vegas, NV 89145",
+   "phone": "(702) 870-6065",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/1027-s-rainbow-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/1027-s-rainbow-blvd/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/1027-s-rainbow-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/1027-s-rainbow-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store (11035 Lavender Hill Drive)",
+   "area": "Summerlin South · Lavender Hill Dr (walk-in)",
+   "address": "11035 Lavender Hill Drive, Las Vegas, NV 89135",
+   "phone": "(702) 331-5512",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/11035-lavender-hill-drive/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/11035-lavender-hill-drive/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "11:00 AM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/11035-lavender-hill-drive/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/11035-lavender-hill-drive"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store (4262 Blue Diamond Rd)",
+   "area": "Enterprise · Blue Diamond Rd (walk-in)",
+   "address": "4262 Blue Diamond Rd, Las Vegas, NV 89139",
+   "phone": "(702) 407-2800",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/4262-blue-diamond-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/4262-blue-diamond-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/4262-blue-diamond-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/4262-blue-diamond-rd"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store (4616 W Sahara Ave)",
+   "area": "West Sahara Ave (walk-in)",
+   "address": "4616 W Sahara Ave, Las Vegas, NV 89102",
+   "phone": "(702) 878-8999",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/4616-w-sahara-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/4616-w-sahara-ave/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/4616-w-sahara-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/4616-w-sahara-ave"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store (505 E Windmill Lane)",
+   "area": "Southeast · E Windmill Ln (walk-in)",
+   "address": "505 E Windmill Lane, Las Vegas, NV 89123",
+   "phone": "(702) 701-9993",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/505-e-windmill-lane/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/505-e-windmill-lane/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 19 as 10:00 AM – 4:30 PM, December 24 as 8:00 AM – 3:00 PM and December 31 as 8:00 AM – 4:00 PM; it lists Christmas Day, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/505-e-windmill-lane/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/505-e-windmill-lane"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store (5841 E Charleston Blvd)",
+   "area": "East Las Vegas · E Charleston Blvd (walk-in)",
+   "address": "5841 E Charleston Blvd, Las Vegas, NV 89142",
+   "phone": "(702) 452-6400",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/5841-e-charleston-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/5841-e-charleston-blvd/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/5841-e-charleston-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/5841-e-charleston-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store (6440 Skypointe Dr)",
+   "area": "Centennial Hills · Skypointe Dr (walk-in)",
+   "address": "6440 Skypointe Dr, Las Vegas, NV 89131",
+   "phone": "(702) 396-3120",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/6440-skypointe-dr/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/6440-skypointe-dr/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 4:00 PM and December 31 as 8:00 AM – 4:00 PM; it lists Christmas Day, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/6440-skypointe-dr/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/6440-skypointe-dr"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store (8461 W Farm Rd)",
+   "area": "Centennial Hills · W Farm Rd (walk-in)",
+   "address": "8461 W Farm Rd, Las Vegas, NV 89131",
+   "phone": "(702) 399-2296",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/8461-w-farm-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/8461-w-farm-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "8:30 AM–6:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/8461-w-farm-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/8461-w-farm-rd"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store (9030 W Sahara Ave)",
+   "area": "The Lakes · W Sahara Ave (walk-in)",
+   "address": "9030 W Sahara Ave, Las Vegas, NV 89117",
+   "phone": "(702) 363-0254",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/9030-w-sahara-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/9030-w-sahara-ave/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 19 as 9:00 AM – 5:00 PM, December 20 as 10:00 AM – 4:00 PM and December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/9030-w-sahara-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/9030-w-sahara-ave"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store (9250 S Rainbow Blvd)",
+   "area": "Southwest · S Rainbow Blvd (walk-in)",
+   "address": "9250 S Rainbow Blvd, Las Vegas, NV 89139",
+   "phone": "(725) 214-4573",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/9250-s-rainbow-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/9250-s-rainbow-blvd/notary",
+   "hours": {
+    "monday": "10:00 AM–8:00 PM",
+    "tuesday": "10:00 AM–8:00 PM",
+    "wednesday": "10:00 AM–8:00 PM",
+    "thursday": "10:00 AM–8:00 PM",
+    "friday": "10:00 AM–8:00 PM",
+    "saturday": "9:00 AM–6:00 PM",
+    "sunday": "10:00 AM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 9:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/9250-s-rainbow-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/9250-s-rainbow-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store (3400 Paradise Rd)",
+   "area": "Paradise Rd near the Convention Center (walk-in)",
+   "address": "3400 Paradise Rd, Las Vegas, NV 89169",
+   "phone": "(702) 784-5783",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/3400-paradise-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/3400-paradise-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–4:00 PM",
+    "tuesday": "8:00 AM–4:00 PM",
+    "wednesday": "8:00 AM–4:00 PM",
+    "thursday": "8:00 AM–4:00 PM",
+    "friday": "8:00 AM–4:00 PM",
+    "saturday": "8:00 AM–9:00 PM",
+    "sunday": "10:00 AM–8:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/3400-paradise-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/3400-paradise-rd"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  }
+ ]
+}
