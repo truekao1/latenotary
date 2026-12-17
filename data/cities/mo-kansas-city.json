@@ -1,0 +1,784 @@
+{
+ "slug": "mo-kansas-city",
+ "city": "Kansas City",
+ "citySlug": "kansas-city",
+ "state": "MO",
+ "stateName": "Missouri",
+ "focus": "Kansas City, Missouri — downtown, the Crossroads, the Country Club Plaza, Brookside, south Kansas City and the Northland — plus walk-in stores in Liberty, Lee’s Summit and Blue Springs, Missouri, and Leawood, Lenexa, Overland Park and Shawnee, Kansas, and mobile notaries who travel across the metro",
+ "lastUpdated": "2026-12-16",
+ "intro": "Kansas City spreads across two states, and most walk-in notaries close by early evening. This first Kansas City page lists 4 mobile notary services whose own websites advertise after-hours or 24/7 help — Rai’s Mobile Notary takes 24-hour requests on the Missouri side and lists hospital and Jackson County Detention Center signings, Notary Nicole (commissioned in Missouri and Kansas) and Sybil Mobile Notary in Overland Park both advertise 24/7 mobile service with hospital visits, and The Olathe Notary Gal books 8:00 AM–8:00 PM every day with after-hours visits on request in Johnson County — plus 16 UPS Store locations whose official notary pages list weekday notary hours until 6:30 PM or later: 7 in Kansas City, Missouri (downtown on McGee Street, Wyandotte Street, the Country Club Plaza, Brookside, W 103rd Street, and NW Barry Road and N Chatham Avenue in the Northland), Liberty, Lee’s Summit and Blue Springs, and on the Kansas side Leawood, Lenexa, Overland Park (3) and Shawnee. 12 of those stores post weekday notary hours until 7:00 PM and 10 post Sunday notary hours. All list the store closed on Christmas Day and New Year’s Day. Notary Nicole and The Olathe Notary Gal publish their travel and after-hours fees. It is not a complete inventory: banks, independent shops, UPS Stores whose notary hours end by 6:00 PM, Kansas City, Kansas walk-in locations and the outer suburbs are not covered. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+ "listings": [
+  {
+   "name": "Rai’s Mobile Notary",
+   "area": "Missouri side of the Kansas City metro — Jackson, Clay, Platte and Cass counties, including Downtown, Westport, the Plaza, Brookside, the Northland, Independence, Lee’s Summit, Blue Springs, Raytown, Grandview, Liberty, Gladstone and Parkville (mobile)",
+   "address": null,
+   "phone": "1-800-766-5146",
+   "website": "https://www.raismobilenotary.com/notary-services-mobile-notary/mo-missouri/kansas-city",
+   "bookingUrl": "https://www.raismobilenotary.com/notary-services-mobile-notary/mo-missouri/kansas-city",
+   "hours": {
+    "monday": "24 hours (by request)",
+    "tuesday": "24 hours (by request)",
+    "wednesday": "24 hours (by request)",
+    "thursday": "24 hours (by request)",
+    "friday": "24 hours (by request)",
+    "saturday": "24 hours (by request)",
+    "sunday": "24 hours (by request)",
+    "notes": "The Kansas City page says it accepts same-day, evening and weekend requests and takes 24-hour calls for urgent signings; availability at a given hour depends on which notary is closest, and the arrival window is confirmed by phone before dispatch."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "A national mobile-notary booking service with a Kansas City, Missouri page. It lists bedside visits at Saint Luke’s, Research Medical Center, Truman Medical Center, Children’s Mercy and North Kansas City Hospital, and jail signings at the Jackson County Detention Center (which uses video visitation, so in-person signings need facility approval). Signings on the Kansas side are covered by a separate Kansas page.",
+   "feeNotes": "No prices are published on the page; it says you get a quote before the visit. The booking terms say full payment is required before scheduling, with no refunds for cancellations, and changes need at least 24 hours’ notice.",
+   "sources": [
+    {
+     "label": "Rai’s Mobile Notary Kansas City, MO page (24-hour requests, hospitals, Jackson County Detention Center)",
+     "url": "https://www.raismobilenotary.com/notary-services-mobile-notary/mo-missouri/kansas-city"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Notary Nicole",
+   "area": "Greater Kansas City area on both sides of the state line (commissioned in Missouri and Kansas; mobile)",
+   "address": null,
+   "phone": "(828) 668-2796",
+   "website": "https://www.notarynicole.info/",
+   "bookingUrl": "https://calendly.com/notary-nicole/appointment",
+   "hours": {
+    "monday": "24 hours (by appointment)",
+    "tuesday": "24 hours (by appointment)",
+    "wednesday": "24 hours (by appointment)",
+    "thursday": "24 hours (by appointment)",
+    "friday": "24 hours (by appointment)",
+    "saturday": "24 hours (by appointment)",
+    "sunday": "24 hours (by appointment)",
+    "notes": "The website describes a 24/7 Kansas City mobile notary with same- and next-day appointments; texting is listed as the best way to reach it. The fee page’s standard travel fee covers 8 AM–9 PM, with an overnight fee from 9 PM to 8 AM."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary that meets signers at homes, coffee shops, hospitals and nursing homes in the greater Kansas City area; the FAQ says it will meet at a nursing home, hospital or jail. Remote online notarization is listed as currently unavailable. Also lists USPS Form 1583 and I-9 identity verification.",
+   "feeNotes": "As listed on 2026-12-16 on the fee page: $35 base travel fee (up to 5 miles from Westport, 8 AM–9 PM), $2 per additional mile, a $40 overnight convenience fee from 9 PM to 8 AM, and $5 per notarized signature. A $10 waiting fee per 10 minutes may apply.",
+   "sources": [
+    {
+     "label": "Notary Nicole homepage (24/7, service area, hospital/jail FAQ)",
+     "url": "https://www.notarynicole.info/"
+    },
+    {
+     "label": "Notary Nicole fee page",
+     "url": "https://www.notarynicole.info/fees"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Sybil Mobile Notary",
+   "area": "Overland Park, Leawood, Shawnee, Mission Hills, Olathe, Lenexa, Roeland Park, Bonner Springs, Gardner, De Soto, Kansas City and Jackson County, Missouri (mobile)",
+   "address": "7500 College Blvd, Overland Park, KS 66210 (Corporate Woods)",
+   "phone": "(913) 232-1377",
+   "website": "https://www.smobilenotary.com/Overland-Park-notary",
+   "bookingUrl": "https://www.smobilenotary.com/Overland-Park-notary",
+   "hours": {
+    "monday": "24 hours (by request)",
+    "tuesday": "24 hours (by request)",
+    "wednesday": "24 hours (by request)",
+    "thursday": "24 hours (by request)",
+    "friday": "24 hours (by request)",
+    "saturday": "24 hours (by request)",
+    "sunday": "24 hours (by request)",
+    "notes": "The Overland Park page advertises mobile notary and urgent/rush service 24/7 with same-day rush appointments; call or text. No clock hours are published."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary, apostille and document courier service with a listed Corporate Woods address in Overland Park. Its Missouri hospital page says it travels to patient rooms at hospitals, rehabilitation centers and assisted living facilities, naming the University of Kansas Medical Center, Saint Luke’s, Mercy and Research Medical Center. Jail visits and remote online notarization are not mentioned on these pages.",
+   "feeNotes": "No prices are published on the pages we checked.",
+   "sources": [
+    {
+     "label": "Sybil Mobile Notary Overland Park page (24/7, service area)",
+     "url": "https://www.smobilenotary.com/Overland-Park-notary"
+    },
+    {
+     "label": "Sybil Mobile Notary Missouri hospital notary page",
+     "url": "https://www.smobilenotary.com/MO-hospital-notary-near-me-mobile-notary-KCMO-assisted-living-Within-1-hours"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The Olathe Notary Gal",
+   "area": "Olathe and the greater Johnson County area, Kansas (mobile; outside Johnson County case by case)",
+   "address": null,
+   "phone": "(913) 274-9410",
+   "website": "https://www.olathenotarygal.com/",
+   "bookingUrl": "https://www.olathenotarygal.com/booking",
+   "hours": {
+    "monday": "8:00 AM–8:00 PM (by appointment)",
+    "tuesday": "8:00 AM–8:00 PM (by appointment)",
+    "wednesday": "8:00 AM–8:00 PM (by appointment)",
+    "thursday": "8:00 AM–8:00 PM (by appointment)",
+    "friday": "8:00 AM–8:00 PM (by appointment)",
+    "saturday": "8:00 AM–8:00 PM (by appointment)",
+    "sunday": "8:00 AM–8:00 PM (by appointment)",
+    "notes": "The website says appointments are available on weekdays and weekends from 8:00 AM to 8:00 PM, and that 24/7 service is offered on request, subject to availability, with an after-hours fee between 8:00 PM and 8:00 AM. Call or text for same-day or after-hours scheduling."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Kansas-commissioned mobile notary that travels to homes, libraries, workplaces, hospitals, medical facilities, senior living communities and correctional facilities. Remote online notarization is not mentioned.",
+   "feeNotes": "As listed on 2026-12-16 on the homepage: $5.00 per notarization; travel $30.00 to an Olathe address or $40.00 elsewhere in Johnson County; $25.00 after-hours fee (8:00 PM–8:00 AM); $15.00 same-day fee; witnesses $50 each.",
+   "sources": [
+    {
+     "label": "The Olathe Notary Gal homepage (hours, fees, service area)",
+     "url": "https://www.olathenotarygal.com/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store (905 McGee St)",
+   "area": "Downtown · McGee St (walk-in)",
+   "address": "905 McGee St, Kansas City, MO 64106",
+   "phone": "(816) 249-1020",
+   "website": "https://locations.theupsstore.com/mo/kansas-city/905-mcgee-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/kansas-city/905-mcgee-st/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/905-mcgee-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/905-mcgee-st"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store (1515 Wyandotte St)",
+   "area": "Crossroads / Westside edge · Wyandotte St (walk-in)",
+   "address": "1515 Wyandotte St, Kansas City, MO 64108",
+   "phone": "(913) 218-4731",
+   "website": "https://locations.theupsstore.com/mo/kansas-city/1515-wyandotte-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/kansas-city/1515-wyandotte-st/notary",
+   "hours": {
+    "monday": "7:30 AM–6:30 PM",
+    "tuesday": "7:30 AM–6:30 PM",
+    "wednesday": "7:30 AM–6:30 PM",
+    "thursday": "7:30 AM–6:30 PM",
+    "friday": "7:30 AM–6:30 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 7:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/1515-wyandotte-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/1515-wyandotte-st"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store (4741 Central St)",
+   "area": "Country Club Plaza · Central St (walk-in)",
+   "address": "4741 Central St, Kansas City, MO 64112",
+   "phone": "(816) 561-7411",
+   "website": "https://locations.theupsstore.com/mo/kansas-city/4741-central-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/kansas-city/4741-central-st/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/4741-central-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/4741-central-st"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store (107 W 63rd St)",
+   "area": "Brookside · W 63rd St (walk-in)",
+   "address": "107 W 63rd St, Kansas City, MO 64113",
+   "phone": "(816) 363-3456",
+   "website": "https://locations.theupsstore.com/mo/kansas-city/107-w-63rd-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/kansas-city/107-w-63rd-st/notary",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 8:30 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/107-w-63rd-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/107-w-63rd-st"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store (1221 W 103rd St)",
+   "area": "South KC · W 103rd St (walk-in)",
+   "address": "1221 W 103rd St, Kansas City, MO 64114",
+   "phone": "(816) 942-0388",
+   "website": "https://locations.theupsstore.com/mo/kansas-city/1221-w-103rd-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/kansas-city/1221-w-103rd-st/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/1221-w-103rd-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/1221-w-103rd-st"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store (5563 NW Barry Rd)",
+   "area": "Northland · NW Barry Rd (walk-in)",
+   "address": "5563 NW Barry Rd, Kansas City, MO 64154",
+   "phone": "(816) 587-7100",
+   "website": "https://locations.theupsstore.com/mo/kansas-city/5563-nw-barry-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/kansas-city/5563-nw-barry-rd/notary",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM, December 31 as 8:00 AM – 5:00 PM and January 18, 2027 as 8:00 AM – 5:00 PM; it lists Christmas Day and New Year’s Day as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/5563-nw-barry-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/5563-nw-barry-rd"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store (6324 N Chatham Ave)",
+   "area": "Northland · N Chatham Ave (walk-in)",
+   "address": "6324 N Chatham Ave, Kansas City, MO 64151",
+   "phone": "(816) 587-4700",
+   "website": "https://locations.theupsstore.com/mo/kansas-city/6324-n-chatham-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/kansas-city/6324-n-chatham-ave/notary",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM, December 31 as 8:00 AM – 5:00 PM and January 18, 2027 as 8:00 AM – 5:00 PM; it lists Christmas Day and New Year’s Day as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/6324-n-chatham-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/6324-n-chatham-ave"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store (118 N Conistor Ln)",
+   "area": "Liberty, MO · N Conistor Ln (walk-in)",
+   "address": "118 N Conistor Ln, Liberty, MO 64068",
+   "phone": "(816) 792-9600",
+   "website": "https://locations.theupsstore.com/mo/liberty/118-n-conistor-ln/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/liberty/118-n-conistor-ln/notary",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "10:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/liberty/118-n-conistor-ln/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/liberty/118-n-conistor-ln"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store (833 SW Lemans Ln)",
+   "area": "Lee’s Summit, MO · SW Lemans Ln (walk-in)",
+   "address": "833 SW Lemans Ln, Lees Summit, MO 64082",
+   "phone": "(816) 875-4070",
+   "website": "https://locations.theupsstore.com/mo/lees-summit/833-sw-lemans-ln/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/lees-summit/833-sw-lemans-ln/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/lees-summit/833-sw-lemans-ln/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/lees-summit/833-sw-lemans-ln"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store (605 SW US Hwy 40)",
+   "area": "Blue Springs, MO · US Hwy 40 (walk-in)",
+   "address": "605 SW US Hwy 40, Blue Springs, MO 64014",
+   "phone": "(816) 224-6299",
+   "website": "https://locations.theupsstore.com/mo/blue-springs/605-sw-us-hwy-40/notary",
+   "bookingUrl": "https://locations.theupsstore.com/mo/blue-springs/605-sw-us-hwy-40/notary",
+   "hours": {
+    "monday": "10:00 AM–6:30 PM",
+    "tuesday": "10:00 AM–6:30 PM",
+    "wednesday": "10:00 AM–6:30 PM",
+    "thursday": "10:00 AM–6:30 PM",
+    "friday": "10:00 AM–6:30 PM",
+    "saturday": "10:00 AM–3:00 PM",
+    "sunday": "12:00 PM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/mo/blue-springs/605-sw-us-hwy-40/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/mo/blue-springs/605-sw-us-hwy-40"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store (12120 State Line Rd)",
+   "area": "Leawood, KS · State Line Rd (walk-in)",
+   "address": "12120 State Line Rd, Leawood, KS 66209",
+   "phone": "(913) 663-1477",
+   "website": "https://locations.theupsstore.com/ks/leawood/12120-state-line-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ks/leawood/12120-state-line-rd/notary",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "11:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They are shorter than the store hours on some days. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ks/leawood/12120-state-line-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ks/leawood/12120-state-line-rd"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store (10070 Woodland Rd)",
+   "area": "Lenexa, KS · Woodland Rd (walk-in)",
+   "address": "10070 Woodland Rd, Lenexa, KS 66220",
+   "phone": "(913) 839-4007",
+   "website": "https://locations.theupsstore.com/ks/lenexa/10070-woodland-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ks/lenexa/10070-woodland-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists extended store hours of 8:00 AM – 8:00 PM on December 16–18 and 21–23 and 10:00 AM – 5:00 PM on December 19–20 (notary hours for those dates are not stated), December 24 as 8:00 AM – 3:00 PM, and Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ks/lenexa/10070-woodland-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ks/lenexa/10070-woodland-rd"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store (11937 W 119th St)",
+   "area": "Overland Park, KS · W 119th St (walk-in)",
+   "address": "11937 W 119th St, Overland Park, KS 66213",
+   "phone": "(913) 663-1095",
+   "website": "https://locations.theupsstore.com/ks/overland-park/11937-w-119th-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ks/overland-park/11937-w-119th-st/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ks/overland-park/11937-w-119th-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ks/overland-park/11937-w-119th-st"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store (13725 Metcalf Ave)",
+   "area": "Overland Park, KS · Metcalf Ave (walk-in)",
+   "address": "13725 Metcalf Ave, Overland Park, KS 66223",
+   "phone": "(913) 851-7711",
+   "website": "https://locations.theupsstore.com/ks/overland-park/13725-metcalf-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ks/overland-park/13725-metcalf-ave/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ks/overland-park/13725-metcalf-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ks/overland-park/13725-metcalf-ave"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store (7111 W 151 St)",
+   "area": "Overland Park, KS · W 151st St (walk-in)",
+   "address": "7111 W 151 St, Overland Park, KS 66223",
+   "phone": "(913) 897-6623",
+   "website": "https://locations.theupsstore.com/ks/overland-park/7111-w-151-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ks/overland-park/7111-w-151-st/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 19 as 9:00 AM – 6:00 PM, December 24 as 8:00 AM – 3:00 PM and December 31 as 8:00 AM – 3:00 PM; it lists Christmas Day, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ks/overland-park/7111-w-151-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ks/overland-park/7111-w-151-st"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store (13851 W 63rd St)",
+   "area": "Shawnee, KS · W 63rd St (walk-in)",
+   "address": "13851 W 63rd St, Shawnee, KS 66216",
+   "phone": "(913) 962-7788",
+   "website": "https://locations.theupsstore.com/ks/shawnee/13851-w-63rd-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ks/shawnee/13851-w-63rd-st/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. They match the store hours. Holiday hours can differ; the store page lists December 24 as 8:00 AM – 3:00 PM; it lists Christmas Day, December 31, New Year’s Day and January 18, 2027 as closed."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ks/shawnee/13851-w-63rd-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ks/shawnee/13851-w-63rd-st"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  }
+ ]
+}
