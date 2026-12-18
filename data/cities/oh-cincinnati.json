@@ -1,0 +1,589 @@
+{
+ "slug": "oh-cincinnati",
+ "city": "Cincinnati",
+ "citySlug": "cincinnati",
+ "state": "OH",
+ "stateName": "Ohio",
+ "focus": "Cincinnati, Ohio — Hyde Park/Rookwood, Kenwood, Mariemont, Anderson Township, Eastgate, Springdale and Colerain Township — plus walk-in UPS Stores in Blue Ash, Mason, West Chester and Florence, Kentucky, and mobile notaries covering Southwest Ohio and Northern Kentucky",
+ "lastUpdated": "2026-12-17",
+ "intro": "Most bank and office notaries in Greater Cincinnati close by 5:00 PM. This first Cincinnati page lists 3 mobile notary services whose own websites advertise evening, weekend, or 24/7 appointments — GCNC Services (24/7 by appointment across Southwest Ohio and Northern Kentucky, with published after-hours and weekend fees), DWC Mobile Notary LLC (2:00 PM–8:00 PM weekdays and weekends by appointment), and Rai’s Mobile Notary (24/7 requests, hospital and jail visits, and remote online notarization) — plus 12 UPS Store locations whose official notary pages post weekday notary hours until 6:30 PM or 7:00 PM: 7 with Cincinnati addresses (Madison Road, Montgomery Road in Kenwood, Wooster Pike, Beechmont Avenue, Eastgate North Drive, Princeton Pike and Colerain Avenue), plus Blue Ash, Mason, West Chester (2) and Florence, Kentucky. Eleven of those 12 stores also post Sunday notary hours (Eastgate is closed Sundays). It is not a complete inventory: banks, independent shops, UPS Stores whose notary hours end by 6:00 PM (such as Glenway Avenue, Montgomery Road in Montgomery and Kings Mills Road in Mason), downtown Cincinnati walk-in counters and outer suburbs are not covered. Every hour, fee and service flag comes from the business’s own page and is dated when we last checked it. Call or text to confirm before you go or book.",
+ "listings": [
+  {
+   "name": "GCNC Services",
+   "area": "Southwest Ohio and Northern Kentucky, with Cincinnati offices in Pleasant Ridge and Madisonville (mobile and by appointment)",
+   "address": "6238 Montgomery Rd, Cincinnati, OH 45213",
+   "phone": "(513) 255-2037",
+   "website": "https://www.gcncservice.com",
+   "bookingUrl": "https://www.gcncservice.com",
+   "hours": {
+    "monday": "24 hours (by appointment)",
+    "tuesday": "24 hours (by appointment)",
+    "wednesday": "24 hours (by appointment)",
+    "thursday": "24 hours (by appointment)",
+    "friday": "24 hours (by appointment)",
+    "saturday": "24 hours (by appointment)",
+    "sunday": "24 hours (by appointment)",
+    "notes": "Homepage states: “Available 24 hours 7 days a week by appointment only.” Also lists a notary-only office at 4307 Whetsel Ave, Cincinnati, OH 45227 and a Fairfield office at 33 Donald Drive Suite 7, Fairfield, OH 45014."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary, loan signing, fingerprinting and courier service covering Southwest Ohio and Northern Kentucky. Handles general notary work (jurats, acknowledgements, vehicle titles, bills of sale, court documents, adoption documents, apostilles) and loan signings. Hospital/jail visits and remote online notarization are not listed on the homepage.",
+   "feeNotes": "As listed on 2026-12-17 on the homepage (posted as of 6/13/2025): $10 convenience fee for same-day appointments; appointments after 5:00 PM begin at $15 with an additional $5 for each hour later; $20 fee for weekend appointments; $25 fee for holiday bookings. Base notarization and travel fees are not published on the homepage.",
+   "sources": [
+    {
+     "label": "GCNC Services homepage (24/7 by appointment, Cincinnati locations, after-hours/weekend fees)",
+     "url": "https://www.gcncservice.com"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "DWC Mobile Notary LLC",
+   "area": "Cincinnati and Southwest Ohio, based in Northbrook / Colerain area (mobile)",
+   "address": "5567 Leumas Rd, Cincinnati, OH 45239",
+   "phone": "(513) 309-7065",
+   "website": "https://dwc-mobilenotary.com",
+   "bookingUrl": "https://dwc-mobilenotary.com",
+   "hours": {
+    "monday": "2:00 PM–8:00 PM",
+    "tuesday": "2:00 PM–8:00 PM",
+    "wednesday": "2:00 PM–8:00 PM",
+    "thursday": "2:00 PM–8:00 PM",
+    "friday": "2:00 PM–8:00 PM",
+    "saturday": "By appointment",
+    "sunday": "By appointment",
+    "notes": "Website lists “Mon - Fri: 2pm - 8pm” and “Weekends: Message for appointments. Tuesday and Thursday may have earlier appointments. Message anytime for availability.”"
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary traveling to signers across Cincinnati and Southwest Ohio for general notary work, loan and real estate signings, copy certifications, and estate planning documents (wills, trusts, powers of attorney). Call, text, or email to book. Hospital/jail visits and remote online notarization are not mentioned on the site.",
+   "feeNotes": "No prices are published on the website.",
+   "sources": [
+    {
+     "label": "DWC Mobile Notary LLC homepage (hours, address, phone)",
+     "url": "https://dwc-mobilenotary.com"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Rai’s Mobile Notary",
+   "area": "Cincinnati and all 88 Ohio counties (mobile and remote online)",
+   "address": null,
+   "phone": "1-800-766-5146",
+   "website": "https://www.raismobilenotary.com/notary-services-mobile-notary/oh-ohio/cincinnati",
+   "bookingUrl": "https://www.raismobilenotary.com/notary-services-mobile-notary/oh-ohio/cincinnati",
+   "hours": {
+    "monday": "24 hours (by request)",
+    "tuesday": "24 hours (by request)",
+    "wednesday": "24 hours (by request)",
+    "thursday": "24 hours (by request)",
+    "friday": "24 hours (by request)",
+    "saturday": "24 hours (by request)",
+    "sunday": "24 hours (by request)",
+    "notes": "Ohio page lists 24/7 availability including evenings, weekends and holidays, with same-day and after-hours/rush requests depending on notary availability."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "National mobile notary booking service with a Cincinnati, Ohio page. Lists on-site mobile notarizations at homes, offices, hospitals, nursing homes, county jails and prisons, plus Remote Online Notary Service and apostille handling.",
+   "feeNotes": "The Ohio overview page cites Ohio’s statutory cap of $5 per in-person notarial act and $30 per online notarization (as listed on 2026-12-17); travel and dispatch fees are not published and are quoted when booking.",
+   "sources": [
+    {
+     "label": "Rai’s Mobile Notary Cincinnati, OH page (mobile, hospital/jail, RON)",
+     "url": "https://www.raismobilenotary.com/notary-services-mobile-notary/oh-ohio/cincinnati"
+    },
+    {
+     "label": "Rai’s Mobile Notary Ohio page (24/7 hours, statutory fee cap)",
+     "url": "https://www.raismobilenotary.com/notary-services-mobile-notary/oh-ohio"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store (8459 US 42)",
+   "area": "Florence, KY · US-42 (walk-in)",
+   "address": "8459 US 42, Florence, KY 41042",
+   "phone": "(859) 746-1182",
+   "website": "https://locations.theupsstore.com/ky/florence/8459-us-42/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ky/florence/8459-us-42/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ky/florence/8459-us-42/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ky/florence/8459-us-42"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store (4832 Cooper Rd)",
+   "area": "Blue Ash · Cooper Rd (walk-in)",
+   "address": "4832 Cooper Rd, Blue Ash, OH 45242",
+   "phone": "(513) 791-6724",
+   "website": "https://locations.theupsstore.com/oh/blue-ash/4832-cooper-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/blue-ash/4832-cooper-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:30 AM–3:00 PM; December 31 as 8:30 AM–3:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/blue-ash/4832-cooper-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/blue-ash/4832-cooper-rd"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store (11711 Princeton Pike)",
+   "area": "Springdale / Tri-County · Princeton Pike (walk-in)",
+   "address": "11711 Princeton Pike, Cincinnati, OH 45246",
+   "phone": "(513) 671-5333",
+   "website": "https://locations.theupsstore.com/oh/cincinnati/11711-princeton-pike/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cincinnati/11711-princeton-pike/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/11711-princeton-pike/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/11711-princeton-pike"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store (2692 Madison Rd)",
+   "area": "Rookwood / Hyde Park · Madison Rd (walk-in)",
+   "address": "2692 Madison Rd, Cincinnati, OH 45208",
+   "phone": "(513) 531-0100",
+   "website": "https://locations.theupsstore.com/oh/cincinnati/2692-madison-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cincinnati/2692-madison-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/2692-madison-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/2692-madison-rd"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store (7439 Wooster Pike)",
+   "area": "Mariemont / Fairfax · Wooster Pike (walk-in)",
+   "address": "7439 Wooster Pike, Cincinnati, OH 45227",
+   "phone": "(513) 978-1112",
+   "website": "https://locations.theupsstore.com/oh/cincinnati/7439-wooster-pike/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cincinnati/7439-wooster-pike/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:30 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/7439-wooster-pike/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/7439-wooster-pike"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store (7672 Montgomery Rd)",
+   "area": "Kenwood · Montgomery Rd (walk-in)",
+   "address": "7672 Montgomery Rd, Cincinnati, OH 45236",
+   "phone": "(513) 793-4933",
+   "website": "https://locations.theupsstore.com/oh/cincinnati/7672-montgomery-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cincinnati/7672-montgomery-rd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:30 PM",
+    "sunday": "9:00 AM–3:30 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/7672-montgomery-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/7672-montgomery-rd"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store (810 Eastgate North Drive)",
+   "area": "Eastgate · Eastgate North Dr (walk-in)",
+   "address": "810 Eastgate North Drive, Cincinnati, OH 45245",
+   "phone": "(513) 449-4728",
+   "website": "https://locations.theupsstore.com/oh/cincinnati/810-eastgate-north-drive/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cincinnati/810-eastgate-north-drive/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/810-eastgate-north-drive/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/810-eastgate-north-drive"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store (8190-A Beechmont Ave)",
+   "area": "Anderson Township · Beechmont Ave (walk-in)",
+   "address": "8190-A Beechmont Ave, Cincinnati, OH 45255",
+   "phone": "(513) 474-6405",
+   "website": "https://locations.theupsstore.com/oh/cincinnati/8190-a-beechmont-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cincinnati/8190-a-beechmont-ave/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:00 AM–3:00 PM; December 31 as 8:00 AM–7:00 PM; January 18, 2027 as 8:00 AM–7:00 PM; it lists the store closed on Christmas Day and New Year’s Day."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/8190-a-beechmont-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/8190-a-beechmont-ave"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store (9674 Colerain Ave)",
+   "area": "Colerain Township · Colerain Ave (walk-in)",
+   "address": "9674 Colerain Ave, Cincinnati, OH 45251",
+   "phone": "(513) 825-0400",
+   "website": "https://locations.theupsstore.com/oh/cincinnati/9674-colerain-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cincinnati/9674-colerain-ave/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:30 AM–3:00 PM; December 31 as 8:30 AM–3:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/9674-colerain-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/9674-colerain-ave"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store (9378 Mason Montgomery Rd)",
+   "area": "Mason · Mason Montgomery Rd (walk-in)",
+   "address": "9378 Mason Montgomery Rd, Mason, OH 45040",
+   "phone": "(513) 754-1578",
+   "website": "https://locations.theupsstore.com/oh/mason/9378-mason-montgomery-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/mason/9378-mason-montgomery-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/mason/9378-mason-montgomery-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/mason/9378-mason-montgomery-rd"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store (7723 Tylers Place Blvd)",
+   "area": "West Chester · Tylers Place Blvd (walk-in)",
+   "address": "7723 Tylers Place Blvd, West Chester, OH 45069",
+   "phone": "(513) 755-6662",
+   "website": "https://locations.theupsstore.com/oh/west-chester/7723-tylers-place-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/west-chester/7723-tylers-place-blvd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:30 AM–3:00 PM; December 31 as 8:30 AM–3:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/west-chester/7723-tylers-place-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/west-chester/7723-tylers-place-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store (8216 Princeton-Glendale Rd)",
+   "area": "West Chester · Princeton-Glendale Rd (walk-in)",
+   "address": "8216 Princeton-Glendale Rd, West Chester, OH 45069",
+   "phone": "(513) 860-9220",
+   "website": "https://locations.theupsstore.com/oh/west-chester/8216-princeton-glendale-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/west-chester/8216-princeton-glendale-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/west-chester/8216-princeton-glendale-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/west-chester/8216-princeton-glendale-rd"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  }
+ ]
+}
