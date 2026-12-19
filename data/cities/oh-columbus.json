@@ -1,0 +1,550 @@
+{
+ "slug": "oh-columbus",
+ "city": "Columbus",
+ "citySlug": "columbus",
+ "state": "OH",
+ "stateName": "Ohio",
+ "focus": "Columbus, Ohio — mobile notaries serving Columbus and Central Ohio, plus walk-in UPS Store notaries in the Short North, Graceland/Clintonville, Bethel Road, Northland, Easton, East Main, East Broad and Westpointe — and one Westerville-based mobile notary",
+ "lastUpdated": "2026-12-18",
+ "intro": "Most bank and office notaries in Columbus close by 5:00 PM. This first Columbus page lists 6 mobile notary services whose own websites advertise evening, weekend, or 24/7 availability — Horizon Mobile Notary (24/7 across Franklin County and surrounding counties, including hospital visits), Traveling Notary Columbus (late evenings until 10 PM, weekends, hospital and jail visits), Golden Ink Mobile Notary Services (evenings until 11:00 PM Tuesday through Sunday, plus remote online notarization), JBU Notary Services (evening and weekend appointments, mobile and remote online), Gantt Signing & Document Solutions (Monday–Friday 3:00 PM–8:00 PM, weekends upon request) and BSI Mobile Notary Services (based in Westerville; weekdays until 8:00 PM, weekends 9:00 AM–5:00 PM, emergency service outside those hours) — plus 8 UPS Store locations in Columbus whose official notary pages post weekday notary hours until 6:30 PM or 7:00 PM (N High Street, Graceland Boulevard, Bethel Road, E Dublin Granville Road, Stelzer Road, E Main Street in 43213, E Broad Street and Westpointe Plaza Drive). Six of those 8 stores also post Sunday notary hours (Stelzer Road and Westpointe Plaza Drive are closed Sundays). It is not a complete inventory: UPS Stores whose notary hours end by 5:00 PM (such as E Main Street in 43209, W 5th Avenue and Polaris Parkway), banks, downtown walk-in counters and suburbs such as Dublin, Hilliard, Grove City and Gahanna are not covered. Every hour, fee and service flag comes from the business’s own page and is dated when we last checked it. Call or text to confirm before you go or book.",
+ "listings": [
+  {
+   "name": "Horizon Mobile Notary",
+   "area": "Columbus, Franklin County and surrounding counties (mobile)",
+   "address": null,
+   "phone": "(614) 531-7365",
+   "website": "https://horizonmobilenotary.com/",
+   "bookingUrl": "https://horizonmobilenotary.com/book",
+   "hours": {
+    "monday": "24/7",
+    "tuesday": "24/7",
+    "wednesday": "24/7",
+    "thursday": "24/7",
+    "friday": "24/7",
+    "saturday": "24/7",
+    "sunday": "24/7",
+    "notes": "Homepage and contact page state “Available 24/7” and “24/7 — Mobile Notary Services”; booking slots include evenings, weekends and overnight."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary that comes to homes, hospitals, offices or other locations across the Columbus area. Offers general mobile notary work, estate planning documents, apostille services, loan signings and field inspections. Jail visits and remote online notarization are not mentioned on the pages checked.",
+   "feeNotes": "No prices are published on the homepage or contact page; the site says payment is completed at booking.",
+   "sources": [
+    {
+     "label": "Horizon Mobile Notary homepage (24/7, hospital visits, services)",
+     "url": "https://horizonmobilenotary.com/"
+    },
+    {
+     "label": "Horizon Mobile Notary contact page (phone, service area, booking)",
+     "url": "https://horizonmobilenotary.com/contact"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Traveling Notary Columbus",
+   "area": "Columbus and Central Ohio, within a 30-mile radius (mobile)",
+   "address": null,
+   "phone": "(380) 220-7749",
+   "website": "https://travelingnotarycolumbus.com/",
+   "bookingUrl": "https://travelingnotarycolumbus.com/",
+   "hours": {
+    "monday": "Late evenings until 10 PM",
+    "tuesday": "Late evenings until 10 PM",
+    "wednesday": "Late evenings until 10 PM",
+    "thursday": "Late evenings until 10 PM",
+    "friday": "Late evenings until 10 PM",
+    "saturday": "Weekend availability",
+    "sunday": "Weekend availability",
+    "notes": "Homepage lists “Same-day & after hours” and “Late evenings until 10 PM” plus “Weekend & holiday availability.” Opening times are not published."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Columbus-based traveling notary serving homes, offices, hospitals and jails across Franklin County and close-in suburbs (Dublin, Westerville, Worthington, Hilliard, Upper Arlington, Gahanna, Grove City, Reynoldsburg, Pickerington and New Albany). Lists hospital notarizations, jail visits to Franklin County Corrections, and emergency/same-day signings. Call or text to book. Remote online notarization is not mentioned on the homepage.",
+   "feeNotes": "No fixed prices are published; the homepage says each visit is quoted individually (flat travel fee plus the state-set per-signature rate) and emergency/after-hours visits are quoted based on timing and distance.",
+   "sources": [
+    {
+     "label": "Traveling Notary Columbus homepage (after hours, late evenings until 10 PM, weekends, hospital/jail)",
+     "url": "https://travelingnotarycolumbus.com/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "BSI Mobile Notary Services",
+   "area": "Westerville-based, serving Central Ohio including Columbus (mobile)",
+   "address": "47 S Hempstead Rd, Westerville, OH 43081",
+   "phone": "(614) 392-8803",
+   "website": "https://bsinotary.com/",
+   "bookingUrl": "https://bsinotary.com/contact",
+   "hours": {
+    "monday": "9:00 AM–8:00 PM",
+    "tuesday": "9:00 AM–8:00 PM",
+    "wednesday": "9:00 AM–8:00 PM",
+    "thursday": "9:00 AM–8:00 PM",
+    "friday": "9:00 AM–8:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Homepage lists business hours of 9am to 8pm Monday–Friday and 9am to 5pm on Saturday and Sunday, and says emergency service is available outside these hours. The mailing address is from the contact page."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary and notary signing agent based in Westerville that travels to meet clients across Central Ohio. Handles general notary work, I-9 verification and loan signings. Hospital/jail visits and remote online notarization are not mentioned on the pages checked.",
+   "feeNotes": "As listed on 2026-12-18 on the pricing page: notary certificate fee $5 each; mobile travel fee $25 up to 5 miles, $30 up to 10 miles, $35 up to 15 miles, $40 up to 20 miles, $40 plus $3 per mile over 20 miles; emergency/after-hours fee $45 in addition to the other charges. Standard loan signing fee $135.",
+   "sources": [
+    {
+     "label": "BSI Mobile Notary Services homepage (hours, emergency service)",
+     "url": "https://bsinotary.com/"
+    },
+    {
+     "label": "BSI Mobile Notary Services contact page (phone, mailing address)",
+     "url": "https://bsinotary.com/contact"
+    },
+    {
+     "label": "BSI Mobile Notary Services pricing page",
+     "url": "https://bsinotary.com/pricing"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Golden Ink Mobile Notary Services",
+   "area": "Columbus area, based in 43206 (mobile; library meet-ups at Driving Park and Parsons branches)",
+   "address": null,
+   "phone": "(614) 288-6545",
+   "website": "https://goldeninkmobilenotary.com/",
+   "bookingUrl": "https://goldeninkmobilenotary.com/book-services-online",
+   "hours": {
+    "monday": "6:00 AM–11:00 AM",
+    "tuesday": "6:00 AM–11:00 PM",
+    "wednesday": "6:00 AM–11:00 PM",
+    "thursday": "6:00 AM–11:00 PM",
+    "friday": "9:00 AM–11:00 PM",
+    "saturday": "6:00 AM–11:00 PM",
+    "sunday": "6:00 AM–11:00 PM",
+    "notes": "Hours table on the contact page lists Mon 6:00 am–11:00 am, Tue–Thu 6:00 am–11:00 pm, Fri 9:00 am–11:00 pm and Sat–Sun 6:00 am–11:00 pm. The same page shows a “24 Hours” label with “Open today 06:00 am – 11:45 pm,” so confirm hours when booking."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Mobile notary in the Columbus area offering library meet-ups, mobile visits to hospitals, nursing homes or other locations, and remote online notarization. The listed location is Columbus, Ohio 43206, with no street address published.",
+   "feeNotes": "As listed on 2026-12-18 on the homepage: library meet-up appointments $5 per act plus $10 travel; mobile service $5.00 per act plus a travel fee from $30 depending on location; remote online notarization $45 for the first act and $25 for each additional stamp, with a non-refundable $25 deposit.",
+   "sources": [
+    {
+     "label": "Golden Ink Mobile Notary Services homepage (services, fees, hospital/nursing home visits, RON)",
+     "url": "https://goldeninkmobilenotary.com/"
+    },
+    {
+     "label": "Golden Ink Mobile Notary Services contact page (hours, phone, location)",
+     "url": "https://goldeninkmobilenotary.com/contact"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "JBU Notary Services",
+   "area": "Columbus area (mobile) and Ohio/nationwide remote online notarization",
+   "address": null,
+   "phone": "(614) 683-3600",
+   "website": "https://www.jbunotary.com/",
+   "bookingUrl": "https://www.jbunotary.com/",
+   "hours": {
+    "monday": "Evening appointments available",
+    "tuesday": "Evening appointments available",
+    "wednesday": "Evening appointments available",
+    "thursday": "Evening appointments available",
+    "friday": "Evening appointments available",
+    "saturday": "Weekend appointments available",
+    "sunday": "Weekend appointments available",
+    "notes": "Homepage lists “Evening & Weekend Appointments” and an online booking calendar that includes evenings and weekends; specific clock hours are not published. “24/7 scheduling” on the page refers to booking online, not to appointment times."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Remote online and mobile notary serving the Columbus area. Mobile visits to homes, offices, hospitals, nursing facilities or agreed locations; also loan signings and general notary work. Same-day appointments depend on availability.",
+   "feeNotes": "No prices are published on the homepage.",
+   "sources": [
+    {
+     "label": "JBU Notary Services homepage (evening/weekend appointments, mobile, hospital, RON)",
+     "url": "https://www.jbunotary.com/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Gantt Signing & Document Solutions",
+   "area": "Columbus and surrounding areas (mobile, public meeting locations)",
+   "address": null,
+   "phone": "(614) 323-1873",
+   "website": "https://www.ganttsigning.com/",
+   "bookingUrl": "https://www.ganttsigning.com/",
+   "hours": {
+    "monday": "3:00 PM–8:00 PM",
+    "tuesday": "3:00 PM–8:00 PM",
+    "wednesday": "3:00 PM–8:00 PM",
+    "thursday": "3:00 PM–8:00 PM",
+    "friday": "3:00 PM–8:00 PM",
+    "saturday": "Upon request",
+    "sunday": "Upon request",
+    "notes": "Homepage availability: “Available Monday–Friday, 3:00 PM – 8:00 PM. Weekend, holiday, and after-hours appointments may be available upon request. Additional fees may apply.”"
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": true
+   },
+   "visitNotes": "Commissioned Ohio notary and loan signing agent offering mobile notary visits at mutually agreed public locations, remote online notarization and loan signings. Lists same-day and after-hours availability. Call or text to book.",
+   "feeNotes": "As listed on 2026-12-18 on the homepage: general notary $5 per notarized signature; mobile notary travel fees start at $25 and vary by location; remote online notary starting at $40 per session.",
+   "sources": [
+    {
+     "label": "Gantt Signing & Document Solutions homepage (availability, pricing, RON)",
+     "url": "https://www.ganttsigning.com/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "The UPS Store (6956 E Broad St)",
+   "area": "East Broad / Blacklick edge · E Broad St (walk-in)",
+   "address": "6956 E Broad St, Columbus, OH 43213",
+   "phone": "(614) 866-7990",
+   "website": "https://locations.theupsstore.com/oh/columbus/6956-e-broad-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/6956-e-broad-st/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:30 AM–3:00 PM; December 31 as 8:30 AM–3:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. 2 miles east of I-270, next to Kroger. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/columbus/6956-e-broad-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/columbus/6956-e-broad-st"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "The UPS Store (6031 East Main St)",
+   "area": "Far East / Whitehall edge · E Main St (walk-in)",
+   "address": "6031 East Main St, Columbus, OH 43213",
+   "phone": "(614) 755-9701",
+   "website": "https://locations.theupsstore.com/oh/columbus/6031-east-main-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/6031-east-main-st/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:30 AM–3:00 PM; December 31 as 8:30 AM–3:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In the Burlington Coat Factory & Value City shopping center. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/columbus/6031-east-main-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/columbus/6031-east-main-st"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "The UPS Store (829 Bethel Rd)",
+   "area": "Northwest Columbus / Olentangy · Bethel Rd (walk-in)",
+   "address": "829 Bethel Rd, Columbus, OH 43214",
+   "phone": "(614) 457-7225",
+   "website": "https://locations.theupsstore.com/oh/columbus/829-bethel-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/829-bethel-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–6:00 PM",
+    "sunday": "10:00 AM–6:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:30 AM–3:00 PM; December 25 (Christmas Day) as 1:00 AM–6:00 PM, as published; December 31, New Year’s Day and January 18, 2027 as 12:00 PM–6:00 PM."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Olentangy Plaza, corner of Olentangy River and Bethel Roads. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/columbus/829-bethel-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/columbus/829-bethel-rd"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "The UPS Store (118 Graceland Blvd)",
+   "area": "Clintonville / Graceland · Graceland Blvd (walk-in)",
+   "address": "118 Graceland Blvd, Columbus, OH 43214",
+   "phone": "(614) 431-0600",
+   "website": "https://locations.theupsstore.com/oh/columbus/118-graceland-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/118-graceland-blvd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In Graceland Shopping Center, across from the Target store. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/columbus/118-graceland-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/columbus/118-graceland-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "The UPS Store (605 N High St)",
+   "area": "Short North / Downtown · N High St (walk-in)",
+   "address": "605 N High St, Columbus, OH 43215",
+   "phone": "(614) 458-1126",
+   "website": "https://locations.theupsstore.com/oh/columbus/605-n-high-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/605-n-high-st/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Corner of Poplar and High; metered parking in front of the store. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/columbus/605-n-high-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/columbus/605-n-high-st"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "The UPS Store (2868 Stelzer Road)",
+   "area": "Easton / Northeast · Stelzer Rd (walk-in)",
+   "address": "2868 Stelzer Road, Columbus, OH 43219",
+   "phone": "(614) 418-9040",
+   "website": "https://locations.theupsstore.com/oh/columbus/2868-stelzer-road/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/2868-stelzer-road/notary",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "10:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. The location page says “Please call before coming for notary services.” Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/columbus/2868-stelzer-road/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/columbus/2868-stelzer-road"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "The UPS Store (5458 Westpointe Plaza Dr)",
+   "area": "Westpointe / West Side · Westpointe Plaza Dr (walk-in)",
+   "address": "5458 Westpointe Plaza Dr, Columbus, OH 43228",
+   "phone": "(614) 219-1439",
+   "website": "https://locations.theupsstore.com/oh/columbus/5458-westpointe-plaza-dr/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/5458-westpointe-plaza-dr/notary",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "10:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/columbus/5458-westpointe-plaza-dr/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/columbus/5458-westpointe-plaza-dr"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "The UPS Store (1933 E Dublin Granville Rd)",
+   "area": "Northland / Forest Park · E Dublin Granville Rd (walk-in)",
+   "address": "1933 E Dublin Granville Rd, Columbus, OH 43229",
+   "phone": "(614) 841-1661",
+   "website": "https://locations.theupsstore.com/oh/columbus/1933-e-dublin-granville-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/1933-e-dublin-granville-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "10:00 AM–3:00 PM",
+    "sunday": "10:00 AM–2:30 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Beechcroft Centre, next to The Newsstand. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/columbus/1933-e-dublin-granville-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/columbus/1933-e-dublin-granville-rd"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  }
+ ]
+}
