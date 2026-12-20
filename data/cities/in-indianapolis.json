@@ -1,0 +1,441 @@
+{
+ "slug": "in-indianapolis",
+ "city": "Indianapolis",
+ "citySlug": "indianapolis",
+ "state": "IN",
+ "stateName": "Indiana",
+ "focus": "Indianapolis, Indiana — walk-in UPS Store notaries in Downtown, Broad Ripple, the Northeast Side, the Far East Side, the East Side, Castleton/Shadeland, the Southeast and South Sides, Southport, the West Side and the Northwest Side",
+ "lastUpdated": "2026-12-19",
+ "intro": "This first Indianapolis page lists 11 UPS Store locations with Indianapolis addresses whose official notary pages post weekday notary hours until 7:00 PM, checked on December 19, 2026: Downtown (W Market Street), Broad Ripple (Broad Ripple Avenue), the Northeast Side (Fall Creek Road), the Far East Side (E Washington Street), the East Side (E 10th Street), Castleton/Shadeland (N Shadeland Avenue), the Southeast Side (E Thompson Road), the South Side (S Emerson Avenue), Southport (W Southport Road), the West Side (Rockville Road) and the Northwest Side (Lafayette Road). 8 of the 11 also post Sunday notary hours; W Southport Road, N Shadeland Avenue and Rockville Road list Sunday notary hours as closed. It is not a complete inventory: four other Indianapolis UPS Stores whose notary hours end at 5:00 PM on weekdays (E 86th Street, W 86th Street, E 82nd Street and E 96th Street) are not listed, and mobile notaries, banks, downtown walk-in counters and suburbs such as Carmel, Fishers, Greenwood, Lawrence and Avon are not covered yet. Every hour and service flag comes from the store’s own official page and is dated when we last checked it. Call ahead to confirm before you go.",
+ "listings": [
+  {
+   "name": "The UPS Store (133 W Market St)",
+   "area": "Downtown · W Market St (walk-in)",
+   "address": "133 W Market St, Indianapolis, IN 46204",
+   "phone": "(317) 236-0009",
+   "website": "https://locations.theupsstore.com/in/indianapolis/133-w-market-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/in/indianapolis/133-w-market-st/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. One block west of Monument Circle, between Illinois and Capitol Ave. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/in/indianapolis/133-w-market-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/in/indianapolis/133-w-market-st"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store (1075 Broad Ripple Ave)",
+   "area": "Broad Ripple · Broad Ripple Ave (walk-in)",
+   "address": "1075 Broad Ripple Ave, Indianapolis, IN 46220",
+   "phone": "(317) 466-9616",
+   "website": "https://locations.theupsstore.com/in/indianapolis/1075-broad-ripple-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/in/indianapolis/1075-broad-ripple-ave/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM, December 31 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In the heart of Broad Ripple Village, behind Einstein Bagels. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/in/indianapolis/1075-broad-ripple-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/in/indianapolis/1075-broad-ripple-ave"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store (9801 Fall Creek Rd)",
+   "area": "Northeast Side / Geist edge · Fall Creek Rd (walk-in)",
+   "address": "9801 Fall Creek Rd, Indianapolis, IN 46256",
+   "phone": "(317) 577-8266",
+   "website": "https://locations.theupsstore.com/in/indianapolis/9801-fall-creek-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/in/indianapolis/9801-fall-creek-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Next to Kroger, corner of Fall Creek Rd and 96th St. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/in/indianapolis/9801-fall-creek-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/in/indianapolis/9801-fall-creek-rd"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store (9702 E Washington St)",
+   "area": "Far East Side / Cumberland edge · E Washington St (walk-in)",
+   "address": "9702 E Washington St, Ste 400, Indianapolis, IN 46229",
+   "phone": "(317) 895-9990",
+   "website": "https://locations.theupsstore.com/in/indianapolis/9702-e-washington-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/in/indianapolis/9702-e-washington-st/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM, December 31 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Across from Cherry Tree Plaza. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/in/indianapolis/9702-e-washington-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/in/indianapolis/9702-e-washington-st"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store (6929 E 10th St)",
+   "area": "East Side / Irvington edge · E 10th St (walk-in)",
+   "address": "6929 E 10th St, Indianapolis, IN 46219",
+   "phone": "(317) 351-1200",
+   "website": "https://locations.theupsstore.com/in/indianapolis/6929-e-10th-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/in/indianapolis/6929-e-10th-st/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–6:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–4:00 PM, December 31 as 8:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Southeast corner of 10th and Shadeland. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/in/indianapolis/6929-e-10th-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/in/indianapolis/6929-e-10th-st"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store (7399 North Shadeland Ave)",
+   "area": "Castleton / Shadeland · N Shadeland Ave (walk-in)",
+   "address": "7399 North Shadeland Ave, Indianapolis, IN 46250",
+   "phone": "(317) 595-0005",
+   "website": "https://locations.theupsstore.com/in/indianapolis/7399-north-shadeland-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/in/indianapolis/7399-north-shadeland-ave/notary",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Shadeland Station at 75th and Shadeland. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/in/indianapolis/7399-north-shadeland-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/in/indianapolis/7399-north-shadeland-ave"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store (5351 E Thompson Rd)",
+   "area": "Southeast Side · E Thompson Rd (walk-in)",
+   "address": "5351 E Thompson Rd, Indianapolis, IN 46237",
+   "phone": "(317) 791-1993",
+   "website": "https://locations.theupsstore.com/in/indianapolis/5351-e-thompson-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/in/indianapolis/5351-e-thompson-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–6:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–4:00 PM, December 31 as 8:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Kroger shopping plaza between Emerson and Arlington. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/in/indianapolis/5351-e-thompson-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/in/indianapolis/5351-e-thompson-rd"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store (7915 S Emerson Ave)",
+   "area": "South Side · S Emerson Ave (walk-in)",
+   "address": "7915 S Emerson Ave, Indianapolis, IN 46237",
+   "phone": "(317) 859-9010",
+   "website": "https://locations.theupsstore.com/in/indianapolis/7915-s-emerson-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/in/indianapolis/7915-s-emerson-ave/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–6:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–4:00 PM, December 31 as 8:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Emerson and Stop 11 Road, next door to CVS. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/in/indianapolis/7915-s-emerson-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/in/indianapolis/7915-s-emerson-ave"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store (1480 West Southport Rd)",
+   "area": "Southport / South Side · W Southport Rd (walk-in)",
+   "address": "1480 West Southport Rd, Indianapolis, IN 46217",
+   "phone": "(317) 865-9100",
+   "website": "https://locations.theupsstore.com/in/indianapolis/1480-west-southport-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/in/indianapolis/1480-west-southport-rd/notary",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Corner of Southport and Bluff, in the Kroger shopping center. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/in/indianapolis/1480-west-southport-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/in/indianapolis/1480-west-southport-rd"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store (8206 Rockville Rd)",
+   "area": "West Side · Rockville Rd (walk-in)",
+   "address": "8206 Rockville Rd, Indianapolis, IN 46214",
+   "phone": "(317) 273-1906",
+   "website": "https://locations.theupsstore.com/in/indianapolis/8206-rockville-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/in/indianapolis/8206-rockville-rd/notary",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Three doors west of Kroger, at Rockville Road and Country Club. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/in/indianapolis/8206-rockville-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/in/indianapolis/8206-rockville-rd"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store (4525 Lafayette Rd)",
+   "area": "Northwest Side · Lafayette Rd (walk-in)",
+   "address": "4525 Lafayette Rd, Suite D, Indianapolis, IN 46254",
+   "phone": "(317) 377-4866",
+   "website": "https://locations.theupsstore.com/in/indianapolis/4525-lafayette-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/in/indianapolis/4525-lafayette-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Opposite Walmart on Lafayette Rd. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/in/indianapolis/4525-lafayette-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/in/indianapolis/4525-lafayette-rd"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  }
+ ]
+}
