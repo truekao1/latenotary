@@ -1,0 +1,480 @@
+{
+ "slug": "oh-cleveland",
+ "city": "Cleveland",
+ "citySlug": "cleveland",
+ "state": "OH",
+ "stateName": "Ohio",
+ "focus": "Cleveland, Ohio — a walk-in UPS Store notary in Downtown (St Clair Avenue) — plus nearby UPS Store notaries in Berea, Brecksville, Brooklyn, Garfield Heights, Lyndhurst, North Royalton, Pepper Pike, Rocky River, Strongsville and Westlake",
+ "lastUpdated": "2026-12-20",
+ "intro": "The official UPS Store locator lists only two stores under a Cleveland address, and only one of them, Downtown on St Clair Avenue, posts weekday notary hours until 7:00 PM. So this first Cleveland page also includes nearby suburbs. It lists 12 UPS Store locations whose official notary pages post weekday notary hours until 6:30 PM or later, checked on December 20, 2026: Downtown Cleveland (St Clair Avenue), plus Berea (W Bagley Road), Brecksville (Brecksville Road), Brooklyn (Ridge Road), Garfield Heights (Rockside Road), Lyndhurst (Mayfield Road), North Royalton (Royalton Road), Pepper Pike (Pinetree Road), Rocky River (Detroit Road, open until 8:00 PM on weekdays), Strongsville (Pearl Road) and Westlake (two stores on Detroit Road). 10 of the 12 also post Sunday notary hours; St Clair Avenue in Downtown Cleveland and Pinetree Road in Pepper Pike list Sunday notary hours as closed. It is not a complete inventory: the University Circle store on Mayfield Road and stores in Fairview Park, Mayfield Heights, North Olmsted, Parma, Solon and University Heights post weekday notary hours that end by 5:30 PM, so they are not listed, and the Lakewood and Shaker Heights notary pages list notary hours only on Sunday (12:00 PM–4:00 PM). Mobile notaries, banks, downtown walk-in counters and suburbs such as Euclid, Cleveland Heights and Mentor are not covered yet. Every hour and service flag comes from the store’s own official page and is dated when we last checked it. Call ahead to confirm before you go.",
+ "listings": [
+  {
+   "name": "The UPS Store (7 St Clair Ave)",
+   "area": "Downtown · St Clair Ave (walk-in)",
+   "address": "7 St Clair Ave, Cleveland, OH 44114",
+   "phone": "(216) 303-9360",
+   "website": "https://locations.theupsstore.com/oh/cleveland/7-st-clair-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cleveland/7-st-clair-ave/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–2:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. At the Huntington Convention Center of Cleveland. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/cleveland/7-st-clair-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/cleveland/7-st-clair-ave"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store (441 W Bagley Rd)",
+   "area": "Berea (southwest suburb) · W Bagley Rd (walk-in)",
+   "address": "441 W Bagley Rd, Berea, OH 44017",
+   "phone": "(440) 973-4980",
+   "website": "https://locations.theupsstore.com/oh/berea/441-w-bagley-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/berea/441-w-bagley-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–6:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–4:00 PM, December 31 as 8:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. At Lindbergh and W Bagley Rd. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/berea/441-w-bagley-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/berea/441-w-bagley-rd"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store (8803 Brecksville Rd Ste 7)",
+   "area": "Brecksville (south suburb) · Brecksville Rd (walk-in)",
+   "address": "8803 Brecksville Rd Ste 7, Brecksville, OH 44141",
+   "phone": "(440) 546-1141",
+   "website": "https://locations.theupsstore.com/oh/brecksville/8803-brecksville-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/brecksville/8803-brecksville-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In Millside Centre, next to Creekside Restaurant. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/brecksville/8803-brecksville-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/brecksville/8803-brecksville-rd"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store (4758 Ridge Rd)",
+   "area": "Brooklyn (southwest suburb) · Ridge Rd (walk-in)",
+   "address": "4758 Ridge Rd, Brooklyn, OH 44144",
+   "phone": "(216) 661-2232",
+   "website": "https://locations.theupsstore.com/oh/brooklyn/4758-ridge-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/brooklyn/4758-ridge-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–6:00 PM",
+    "sunday": "11:00 AM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–4:00 PM, December 31 as 8:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In Ridge Park Square at I-480 and Ridge Road. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/brooklyn/4758-ridge-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/brooklyn/4758-ridge-rd"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store (12600 Rockside Rd)",
+   "area": "Garfield Heights (southeast suburb) · Rockside Rd (walk-in)",
+   "address": "12600 Rockside Rd, Garfield Heights, OH 44125",
+   "phone": "(216) 220-7255",
+   "website": "https://locations.theupsstore.com/oh/garfield-heights/12600-rockside-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/garfield-heights/12600-rockside-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In Garfield Commons, next to Subway. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/garfield-heights/12600-rockside-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/garfield-heights/12600-rockside-rd"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store (5120 Mayfield Rd)",
+   "area": "Lyndhurst (east suburb) · Mayfield Rd (walk-in)",
+   "address": "5120 Mayfield Rd, Lyndhurst, OH 44124",
+   "phone": "(440) 421-9073",
+   "website": "https://locations.theupsstore.com/oh/lyndhurst/5120-mayfield-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/lyndhurst/5120-mayfield-rd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. At the southeast corner of Mayfield and Richmond Rd, next to Aldi. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/lyndhurst/5120-mayfield-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/lyndhurst/5120-mayfield-rd"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store (6090 Royalton Rd)",
+   "area": "North Royalton (south suburb) · Royalton Rd (walk-in)",
+   "address": "6090 Royalton Rd, North Royalton, OH 44133",
+   "phone": "(440) 628-8366",
+   "website": "https://locations.theupsstore.com/oh/north-royalton/6090-royalton-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/north-royalton/6090-royalton-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "11:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–4:00 PM, December 31 as 8:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. At the corner of Royalton and State roads. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/north-royalton/6090-royalton-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/north-royalton/6090-royalton-rd"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store (30799 Pinetree Rd)",
+   "area": "Pepper Pike (east suburb) · Pinetree Rd (walk-in)",
+   "address": "30799 Pinetree Rd, Pepper Pike, OH 44124",
+   "phone": "(216) 591-1668",
+   "website": "https://locations.theupsstore.com/oh/pepper-pike/30799-pinetree-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/pepper-pike/30799-pinetree-rd/notary",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "10:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM, December 31 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027. Notary hours differ from the store hours on some days, so go by the notary hours."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. At Chagrin Blvd and Lander Rd, next to Heinen’s. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/pepper-pike/30799-pinetree-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/pepper-pike/30799-pinetree-rd"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store (19885 Detroit Rd)",
+   "area": "Rocky River (west suburb) · Detroit Rd (walk-in)",
+   "address": "19885 Detroit Rd, Rocky River, OH 44116",
+   "phone": "(440) 333-4810",
+   "website": "https://locations.theupsstore.com/oh/rocky-river/19885-detroit-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/rocky-river/19885-detroit-rd/notary",
+   "hours": {
+    "monday": "9:00 AM–8:00 PM",
+    "tuesday": "9:00 AM–8:00 PM",
+    "wednesday": "9:00 AM–8:00 PM",
+    "thursday": "9:00 AM–8:00 PM",
+    "friday": "9:00 AM–8:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In River Square Plaza, next to the medical center. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/rocky-river/19885-detroit-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/rocky-river/19885-detroit-rd"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store (13500 Pearl Rd Ste 139)",
+   "area": "Strongsville (southwest suburb) · Pearl Rd (walk-in)",
+   "address": "13500 Pearl Rd Ste 139, Strongsville, OH 44136",
+   "phone": "(440) 846-6000",
+   "website": "https://locations.theupsstore.com/oh/strongsville/13500-pearl-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/strongsville/13500-pearl-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "9:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In Crossroads Market Plaza, one block north of Route 82. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/strongsville/13500-pearl-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/strongsville/13500-pearl-rd"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store (25935 Detroit Rd)",
+   "area": "Westlake (west suburb) · Detroit Rd (walk-in)",
+   "address": "25935 Detroit Rd, Westlake, OH 44145",
+   "phone": "(440) 835-2650",
+   "website": "https://locations.theupsstore.com/oh/westlake/25935-detroit-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/westlake/25935-detroit-rd/notary",
+   "hours": {
+    "monday": "10:00 AM–6:30 PM",
+    "tuesday": "10:00 AM–6:30 PM",
+    "wednesday": "10:00 AM–6:30 PM",
+    "thursday": "10:00 AM–6:30 PM",
+    "friday": "10:00 AM–6:30 PM",
+    "saturday": "10:00 AM–3:00 PM",
+    "sunday": "11:00 AM–2:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027. Notary hours differ from the store hours on some days, so go by the notary hours."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In Williamsburg Square, between Columbia and Canterbury. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/westlake/25935-detroit-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/westlake/25935-detroit-rd"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store (30628 Detroit Rd)",
+   "area": "Westlake (west suburb) · Detroit Rd (walk-in)",
+   "address": "30628 Detroit Rd, Westlake, OH 44145",
+   "phone": "(440) 899-7227",
+   "website": "https://locations.theupsstore.com/oh/westlake/30628-detroit-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/oh/westlake/30628-detroit-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. At the corner of Detroit and Bradley (Savannah Commons). Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/oh/westlake/30628-detroit-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/oh/westlake/30628-detroit-rd"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  }
+ ]
+}
