@@ -1,0 +1,597 @@
+{
+ "slug": "tn-nashville",
+ "city": "Nashville",
+ "citySlug": "nashville",
+ "state": "TN",
+ "stateName": "Tennessee",
+ "focus": "Nashville, Tennessee — walk-in UPS Store notaries with Nashville addresses in Belmont/12South, Green Hills, Belle Meade, Nippers Corner, Bellevue, West Nashville, Berry Hill and East Nashville — plus nearby UPS Store notaries in Antioch, Brentwood, Franklin and Hendersonville",
+ "lastUpdated": "2026-12-21",
+ "intro": "This first Nashville page lists 15 UPS Store locations whose official notary pages post weekday notary hours until 6:30 PM or 7:00 PM, checked on December 21, 2026. Nine have Nashville addresses: Belmont/12South (12th Avenue South, weekdays until 6:30 PM and closed Sundays), Green Hills (Hillsboro Pike), Belle Meade (Harding Pike), Nippers Corner (Edmondson Pike), Bellevue (Highway 70 South and Highway 100), West Nashville (White Bridge Road), Berry Hill (Thompson Lane) and East Nashville (Main Street). Because several other Nashville stores post shorter or irregular notary hours, the page also includes nearby suburbs: Antioch (Century Farms Parkway), Brentwood (Creekside Crossing and Southpointe Parkway), Franklin (Murfreesboro Road and Carothers Parkway) and Hendersonville (East Main Street). 13 of the 15 also post Sunday notary hours; 12th Avenue South in Nashville and East Main Street in Hendersonville list Sunday notary hours as closed. It is not a complete inventory: Downtown (250 5th Avenue South, inside the Omni Hotel) posts notary hours that end at 6:00 PM, the West End store on West End Avenue posts weekday notary hours until 5:00 PM, and the Donelson store on Lebanon Pike and the Southeast Nashville store on Murfreesboro Road list notary hours only on Monday, so they are not listed. The Charlotte Pike store is marked “Coming Soon,” and the store at 201 5th Avenue South says it is only open during scheduled convention events. Mobile notaries, banks, hospital and jail notaries, and suburbs such as Madison, Mt. Juliet and Gallatin are not covered yet. Every hour and service flag comes from the store’s own official page and is dated when we last checked it. Call ahead to confirm before you go.",
+ "listings": [
+  {
+   "name": "The UPS Store (1831 12th Ave S)",
+   "area": "Belmont / 12South · 12th Ave S (walk-in)",
+   "address": "1831 12th Ave S, Nashville, TN 37203",
+   "phone": "(615) 383-8824",
+   "website": "https://locations.theupsstore.com/tn/nashville/1831-12th-ave-s/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/1831-12th-ave-s/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027. Notary hours differ from the store hours on some days, so go by the notary hours."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. At the corner of 12th Ave S and Acklen Ave, at the Belmont University Mail Center. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tn/nashville/1831-12th-ave-s/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tn/nashville/1831-12th-ave-s"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store (4117 Hillsboro Pike #103)",
+   "area": "Green Hills · Hillsboro Pike (walk-in)",
+   "address": "4117 Hillsboro Pike #103, Nashville, TN 37215",
+   "phone": "(615) 298-1020",
+   "website": "https://locations.theupsstore.com/tn/nashville/4117-hillsboro-pike/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/4117-hillsboro-pike/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM, December 31 as 8:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In suite #103, next to Noshville, across from McDonald’s. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tn/nashville/4117-hillsboro-pike/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tn/nashville/4117-hillsboro-pike"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store (5133 Harding Pike Ste B10)",
+   "area": "Belle Meade · Harding Pike (walk-in)",
+   "address": "5133 Harding Pike Ste B10, Nashville, TN 37205",
+   "phone": "(615) 354-0064",
+   "website": "https://locations.theupsstore.com/tn/nashville/5133-harding-pike/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/5133-harding-pike/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "11:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In suite B10 in the Belle Meade Galleria. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tn/nashville/5133-harding-pike/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tn/nashville/5133-harding-pike"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store (5543 Edmondson Pike)",
+   "area": "Nippers Corner / South Nashville · Edmondson Pike (walk-in)",
+   "address": "5543 Edmondson Pike, Nashville, TN 37211",
+   "phone": "(615) 331-3300",
+   "website": "https://locations.theupsstore.com/tn/nashville/5543-edmondson-pike/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/5543-edmondson-pike/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–4:00 PM, December 31 as 8:00 AM–4:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027. The page also lists special store hours on other dates in late December 2026, so check the store page around the holidays."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In Nipper’s Corner, next to Starbucks (Old Hickory Blvd at Edmondson Pike). Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tn/nashville/5543-edmondson-pike/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tn/nashville/5543-edmondson-pike"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store (7051 Hwy 70 S)",
+   "area": "Bellevue · Hwy 70 S (walk-in)",
+   "address": "7051 Hwy 70 S, Nashville, TN 37221",
+   "phone": "(615) 662-9021",
+   "website": "https://locations.theupsstore.com/tn/nashville/7051-hwy-70-s/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/7051-hwy-70-s/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. On Hwy 70 in the Kroger shopping center, near Dalton’s Grill. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tn/nashville/7051-hwy-70-s/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tn/nashville/7051-hwy-70-s"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store (718 Thompson Ln Suite 108)",
+   "area": "Berry Hill · Thompson Ln (walk-in)",
+   "address": "718 Thompson Ln Suite 108, Nashville, TN 37204",
+   "phone": "(615) 301-5006",
+   "website": "https://locations.theupsstore.com/tn/nashville/718-thompson-ln/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/718-thompson-ln/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM, December 31 as 8:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In suite 108, between Applebee’s and Hugh-Baby’s in Berry Hill Square. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tn/nashville/718-thompson-ln/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tn/nashville/718-thompson-ln"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store (73 White Bridge Road Suite 103)",
+   "area": "West Nashville · White Bridge Rd (walk-in)",
+   "address": "73 White Bridge Road Suite 103, Nashville, TN 37205",
+   "phone": "(615) 353-9944",
+   "website": "https://locations.theupsstore.com/tn/nashville/73-white-bridge-road/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/73-white-bridge-road/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM, December 31 as 8:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In suite 103, across from Target in Paddock Place. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tn/nashville/73-white-bridge-road/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tn/nashville/73-white-bridge-road"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store (8161 Hwy 100)",
+   "area": "Bellevue · Hwy 100 (walk-in)",
+   "address": "8161 Hwy 100, Nashville, TN 37221",
+   "phone": "(615) 673-1440",
+   "website": "https://locations.theupsstore.com/tn/nashville/8161-hwy-100/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/8161-hwy-100/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM, December 31 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. On Highway 100 in the Kroger shopping center, across from Harpeth Valley Elementary School. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tn/nashville/8161-hwy-100/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tn/nashville/8161-hwy-100"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store (922 Main St Ste C)",
+   "area": "East Nashville · Main St (walk-in)",
+   "address": "922 Main St Ste C, Nashville, TN 37206",
+   "phone": "(615) 678-4817",
+   "website": "https://locations.theupsstore.com/tn/nashville/922-main-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/922-main-st/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM, December 31 as 8:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In suite C. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tn/nashville/922-main-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tn/nashville/922-main-st"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store (2141 Century Farms Parkway Suite 1013)",
+   "area": "Antioch (southeast suburb) · Century Farms Pkwy (walk-in)",
+   "address": "2141 Century Farms Parkway Suite 1013, Antioch, TN 37013",
+   "phone": "(615) 732-3334",
+   "website": "https://locations.theupsstore.com/tn/antioch/2141-century-farms-parkway/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tn/antioch/2141-century-farms-parkway/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–6:00 PM",
+    "sunday": "10:00 AM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM, December 31 as 9:00 AM–6:00 PM, January 18, 2027 as 8:00 AM–7:00 PM; it lists the store closed on December 25 (Christmas Day) and New Year’s Day."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In suite 1013. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tn/antioch/2141-century-farms-parkway/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tn/antioch/2141-century-farms-parkway"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store (101 Creekside Crossing Ste 1700)",
+   "area": "Brentwood (south suburb) · Creekside Crossing (walk-in)",
+   "address": "101 Creekside Crossing Ste 1700, Brentwood, TN 37027",
+   "phone": "(615) 377-8100",
+   "website": "https://locations.theupsstore.com/tn/brentwood/101-creekside-crossing/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tn/brentwood/101-creekside-crossing/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "10:00 AM–4:30 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In suite 1700, in the Publix shopping center at Penn Warren Dr and Cadillac Dr. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tn/brentwood/101-creekside-crossing/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tn/brentwood/101-creekside-crossing"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store (7115 Southpointe Pkwy Ste 5)",
+   "area": "Brentwood (south suburb) · Southpointe Pkwy (walk-in)",
+   "address": "7115 Southpointe Pkwy Ste 5, Brentwood, TN 37027",
+   "phone": "(615) 819-0031",
+   "website": "https://locations.theupsstore.com/tn/brentwood/7115-southpointe-pkwy/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tn/brentwood/7115-southpointe-pkwy/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM, December 31 as 8:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In suite 5, at the corner of Nolensville Rd and Pettus Rd, next to Aldi. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tn/brentwood/7115-southpointe-pkwy/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tn/brentwood/7115-southpointe-pkwy"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store (1113 Murfreesboro Rd Ste 106)",
+   "area": "Franklin (south suburb) · Murfreesboro Rd (walk-in)",
+   "address": "1113 Murfreesboro Rd Ste 106, Franklin, TN 37064",
+   "phone": "(615) 790-7929",
+   "website": "https://locations.theupsstore.com/tn/franklin/1113-murfreesboro-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tn/franklin/1113-murfreesboro-rd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–6:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM, New Year’s Day as 10:00 AM–4:00 PM; it lists the store closed on December 25 (Christmas Day), December 31 and January 18, 2027. Notary hours differ from the store hours on some days, so go by the notary hours."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In suite 106 in the Williamson Square shopping center. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tn/franklin/1113-murfreesboro-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tn/franklin/1113-murfreesboro-rd"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store (5050 Carothers Pkwy Unit 104)",
+   "area": "Franklin (south suburb) · Carothers Pkwy (walk-in)",
+   "address": "5050 Carothers Pkwy Unit 104, Franklin, TN 37067",
+   "phone": "(615) 996-1222",
+   "website": "https://locations.theupsstore.com/tn/franklin/5050-carothers-pkwy/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tn/franklin/5050-carothers-pkwy/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "8:00 AM–7:00 PM",
+    "sunday": "8:00 AM–7:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–5:00 PM, January 18, 2027 as 8:00 AM–7:00 PM; it lists the store closed on December 25 (Christmas Day), December 31 and New Year’s Day."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In unit 104, at the intersection of Carothers Parkway and Liberty Pike. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tn/franklin/5050-carothers-pkwy/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tn/franklin/5050-carothers-pkwy"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store (170 E Main St Ste D)",
+   "area": "Hendersonville (northeast suburb) · E Main St (walk-in)",
+   "address": "170 E Main St Ste D, Hendersonville, TN 37075",
+   "phone": "(615) 826-4069",
+   "website": "https://locations.theupsstore.com/tn/hendersonville/170-e-main-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/tn/hendersonville/170-e-main-st/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In suite D, in the Kroger shopping center at Indian Lake Boulevard. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/tn/hendersonville/170-e-main-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/tn/hendersonville/170-e-main-st"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  }
+ ]
+}
