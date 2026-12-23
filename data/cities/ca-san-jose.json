@@ -1,0 +1,597 @@
+{
+ "slug": "ca-san-jose",
+ "city": "San Jose",
+ "citySlug": "san-jose",
+ "state": "CA",
+ "stateName": "California",
+ "focus": "San Jose, California — walk-in UPS Store notaries with San Jose addresses in Downtown, North San Jose, The Alameda, West San Jose, the Bird Avenue area, East San Jose, Berryessa, Southeast San Jose and South San Jose",
+ "lastUpdated": "2026-12-22",
+ "intro": "This first San Jose page lists 15 UPS Store locations whose official notary pages post weekday notary hours until 6:30 PM, 7:00 PM or 7:30 PM, checked on December 22, 2026. All 15 have San Jose addresses: Downtown (South 3rd Street), North San Jose (Gateway Place inside the DoubleTree hotel, East Tasman Drive and East Brokaw Road), The Alameda, West San Jose (Stevens Creek Boulevard, South Winchester Boulevard and South De Anza Boulevard), the Bird Avenue area, East San Jose (South King Road and South White Road), Berryessa (Berryessa Road), Southeast San Jose (East Capitol Expressway) and South San Jose (West Capitol Expressway and Snell Avenue). All 15 post Saturday notary hours, and 12 also post Sunday notary hours; South King Road, Berryessa Road and South White Road list Sunday notary hours as closed. It is not a complete inventory: the official San Jose locator lists 22 stores, and 7 others are not listed here. Three of those post weekday notary hours that end before 6:30 PM (Meridian Avenue 1702 until 5:30 PM, Toyon Avenue until 4:30 PM and Prospect Road until 6:00 PM). Four more post evening weekday notary hours but are left for a later update: Almaden Expressway, Monterey Road and Meridian Avenue 6081, plus Camden Avenue. Mobile notaries, banks, hospital and jail notaries, and nearby cities such as Santa Clara, Campbell, Milpitas and Cupertino are not covered yet. Every hour and service flag comes from the store’s own official page and is dated when we last checked it. Call ahead to confirm before you go.",
+ "listings": [
+  {
+   "name": "The UPS Store (88 S 3rd St)",
+   "area": "Downtown · S 3rd St (walk-in)",
+   "address": "88 S 3rd St, San Jose, CA 95113",
+   "phone": "(408) 293-9803",
+   "website": "https://locations.theupsstore.com/ca/san-jose/88-s-3rd-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/88-s-3rd-st/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "10:00 AM–6:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. At South 3rd St and East San Fernando. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/88-s-3rd-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/88-s-3rd-st"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store (2050 Gateway Place Suite 100)",
+   "area": "North San Jose / airport area · Gateway Place (walk-in)",
+   "address": "2050 Gateway Place Suite 100, San Jose, CA 95110",
+   "phone": "(408) 573-8788",
+   "website": "https://locations.theupsstore.com/ca/san-jose/2050-gateway-place/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/2050-gateway-place/notary",
+   "hours": {
+    "monday": "9:00 AM–7:30 PM",
+    "tuesday": "9:00 AM–7:30 PM",
+    "wednesday": "9:00 AM–7:30 PM",
+    "thursday": "9:00 AM–7:30 PM",
+    "friday": "9:00 AM–7:30 PM",
+    "saturday": "10:30 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In suite 100, inside the DoubleTree hotel (the page notes free and validated parking). Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/2050-gateway-place/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/2050-gateway-place"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store (181 E Tasman Dr Ste 20)",
+   "area": "North San Jose · E Tasman Dr (walk-in)",
+   "address": "181 E Tasman Dr Ste 20, San Jose, CA 95134",
+   "phone": "(408) 474-5000",
+   "website": "https://locations.theupsstore.com/ca/san-jose/181-e-tasman-dr/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/181-e-tasman-dr/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "11:00 AM–6:00 PM",
+    "sunday": "11:00 AM–5:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In suite 20, on the northwest corner of Tasman and Zanker. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/181-e-tasman-dr/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/181-e-tasman-dr"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store (1055 E Brokaw Rd Ste 30)",
+   "area": "North San Jose · E Brokaw Rd (walk-in)",
+   "address": "1055 E Brokaw Rd Ste 30, San Jose, CA 95131",
+   "phone": "(408) 451-9837",
+   "website": "https://locations.theupsstore.com/ca/san-jose/1055-e-brokaw-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/1055-e-brokaw-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In suite 30. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1055-e-brokaw-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1055-e-brokaw-rd"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store (1346 The Alameda Ste 7)",
+   "area": "The Alameda · The Alameda (walk-in)",
+   "address": "1346 The Alameda Ste 7, San Jose, CA 95126",
+   "phone": "(408) 298-8778",
+   "website": "https://locations.theupsstore.com/ca/san-jose/1346-the-alameda/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/1346-the-alameda/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM, December 31 as 9:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In suite 7; the page lists Julian as the cross street. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1346-the-alameda/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1346-the-alameda"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store (3141 Stevens Creek Blvd)",
+   "area": "West San Jose · Stevens Creek Blvd (walk-in)",
+   "address": "3141 Stevens Creek Blvd, San Jose, CA 95117",
+   "phone": "(408) 816-8456",
+   "website": "https://locations.theupsstore.com/ca/san-jose/3141-stevens-creek-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/3141-stevens-creek-blvd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. On the corner of Stevens Creek and Winchester, with BevMo!. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/3141-stevens-creek-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/3141-stevens-creek-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store (1442 S Winchester Blvd)",
+   "area": "West San Jose · S Winchester Blvd (walk-in)",
+   "address": "1442 S Winchester Blvd, San Jose, CA 95128",
+   "phone": "(408) 429-8009",
+   "website": "https://locations.theupsstore.com/ca/san-jose/1442-s-winchester-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/1442-s-winchester-blvd/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. On the corner of Winchester Blvd and David Ave, next to 7-Eleven. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1442-s-winchester-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1442-s-winchester-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store (1512 S De Anza Blvd)",
+   "area": "West San Jose (Saratoga area) · S De Anza Blvd (walk-in)",
+   "address": "1512 S De Anza Blvd, San Jose, CA 95129",
+   "phone": "(408) 352-5456",
+   "website": "https://locations.theupsstore.com/ca/san-jose/1512-s-de-anza-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/1512-s-de-anza-blvd/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "10:00 AM–6:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Next to Silicon Valley Piano, across from the Sheriff’s department; the page refers to the Saratoga Shopping Center. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1512-s-de-anza-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1512-s-de-anza-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store (1120 Bird Ave Ste F)",
+   "area": "Bird Ave / Willow Glen area · Bird Ave (walk-in)",
+   "address": "1120 Bird Ave Ste F, San Jose, CA 95125",
+   "phone": "(408) 564-0909",
+   "website": "https://locations.theupsstore.com/ca/san-jose/1120-bird-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/1120-bird-ave/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:30 AM–5:00 PM",
+    "sunday": "9:30 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In suite F. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1120-bird-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1120-bird-ave"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store (1150 S King Rd Ste 40)",
+   "area": "East San Jose · S King Rd (walk-in)",
+   "address": "1150 S King Rd Ste 40, San Jose, CA 95122",
+   "phone": "(408) 251-6399",
+   "website": "https://locations.theupsstore.com/ca/san-jose/1150-s-king-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/1150-s-king-rd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM, December 31 as 9:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In suite 40, in Plaza de San Jose, next to Smart & Final. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1150-s-king-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1150-s-king-rd"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store (2530 Berryessa Rd)",
+   "area": "Berryessa / Northeast San Jose · Berryessa Rd (walk-in)",
+   "address": "2530 Berryessa Rd, San Jose, CA 95132",
+   "phone": "(408) 259-5800",
+   "website": "https://locations.theupsstore.com/ca/san-jose/2530-berryessa-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/2530-berryessa-rd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. At the corner of Capitol Ave and Berryessa Rd, in the Safeway shopping center. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/2530-berryessa-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/2530-berryessa-rd"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store (3240 S White Rd)",
+   "area": "East San Jose · S White Rd (walk-in)",
+   "address": "3240 S White Rd, San Jose, CA 95148",
+   "phone": "(408) 238-9478",
+   "website": "https://locations.theupsstore.com/ca/san-jose/3240-s-white-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/3240-s-white-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In the Lucky and CVS Pharmacy complex at White and Aborn. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/3240-s-white-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/3240-s-white-rd"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store (1009 E Capitol Expwy)",
+   "area": "Southeast San Jose · E Capitol Expwy (walk-in)",
+   "address": "1009 E Capitol Expwy, San Jose, CA 95121",
+   "phone": "(408) 365-8877",
+   "website": "https://locations.theupsstore.com/ca/san-jose/1009-e-capitol-expwy/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/1009-e-capitol-expwy/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In Gould Shopping Plaza, at Capitol Expressway and McLaughlin. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1009-e-capitol-expwy/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1009-e-capitol-expwy"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store (541 W Capitol Expwy Ste 10)",
+   "area": "South San Jose · W Capitol Expwy (walk-in)",
+   "address": "541 W Capitol Expwy Ste 10, San Jose, CA 95136",
+   "phone": "(408) 264-3000",
+   "website": "https://locations.theupsstore.com/ca/san-jose/541-w-capitol-expwy/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/541-w-capitol-expwy/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–2:30 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In suite 10, at West Capitol Expressway and Copperfield Dr, in the Lucky and CVS shopping center. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/541-w-capitol-expwy/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/541-w-capitol-expwy"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store (5669 Snell Ave)",
+   "area": "South San Jose · Snell Ave (walk-in)",
+   "address": "5669 Snell Ave, San Jose, CA 95123",
+   "phone": "(408) 578-8138",
+   "website": "https://locations.theupsstore.com/ca/san-jose/5669-snell-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/5669-snell-ave/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. In Bloom Plaza, at Blossom Hill and Snell. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/5669-snell-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/5669-snell-ave"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  }
+ ]
+}
