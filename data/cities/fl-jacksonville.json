@@ -1,0 +1,597 @@
+{
+ "slug": "fl-jacksonville",
+ "city": "Jacksonville",
+ "citySlug": "jacksonville",
+ "state": "FL",
+ "stateName": "Florida",
+ "focus": "Jacksonville, Florida — walk-in UPS Store notaries with Jacksonville addresses in Downtown, Riverside, Avondale, Deerwood, Baymeadows, the Mandarin area, Arlington, East Jacksonville, the Northside and Argyle",
+ "lastUpdated": "2026-12-23",
+ "intro": "This first Jacksonville page lists 15 UPS Store locations whose official notary pages post weekday notary hours until 6:30 PM or 7:00 PM, checked on December 23, 2026. All 15 have Jacksonville addresses: Downtown (North Hogan Street), Riverside (Margaret Street), Avondale (St. Johns Avenue), Deerwood and Southside (Deerwood Lake Parkway and Old Baymeadows Road), Baymeadows (Baymeadows Road), the Mandarin area (Old St. Augustine Road), Arlington and Regency (Arlington Expressway, Atlantic Boulevard, Monument Road and Merrill Road), East Jacksonville (St. Johns Bluff Road South), the Northside (Dunn Avenue 6765 and Duval Station Road) and Argyle (Argyle Forest Boulevard). All 15 post Saturday notary hours, and 12 also post Sunday notary hours; the ones that list Sunday notary hours as closed are named on their cards. It is not a complete inventory: the official Jacksonville locator lists 28 stores, and 13 others are not listed here. Several of those post weekday notary hours that end at 6:00 PM or earlier, including Dunn Avenue 1036, San Jose Boulevard, Beach Boulevard 12620 and 5800, Old St. Augustine Road 13720, Baymeadows Road 3832-10, Hendricks Avenue and County Road 210 West. Yellow Bluff Road posts notary hours only on Wednesday. State Road 13 North posts evening notary hours, but its page places it in St. Johns, Florida, so it is left off. Normandy Boulevard 11341 and 7749 and Beach Boulevard 14286 also post evening weekday notary hours and are left for a later update. Mobile notaries, banks, hospital and jail notaries, and nearby communities such as the beaches, Orange Park and Ponte Vedra are not covered yet. Every hour and service flag comes from the store’s own official page and is dated when we last checked it. Call ahead to confirm before you go.",
+ "listings": [
+  {
+   "name": "The UPS Store (221 N Hogan St)",
+   "area": "Downtown · N Hogan St (walk-in)",
+   "address": "221 N Hogan St, Jacksonville, FL 32202",
+   "phone": "(904) 355-4190",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/221-n-hogan-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/221-n-hogan-st/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/221-n-hogan-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/221-n-hogan-st"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store (1650-302 Margaret St)",
+   "area": "Riverside · Margaret St (walk-in)",
+   "address": "1650-302 Margaret St, Jacksonville, FL 32204",
+   "phone": "(904) 381-6678",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/1650-302-margaret-st/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/1650-302-margaret-st/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/1650-302-margaret-st/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/1650-302-margaret-st"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store (4530 St Johns Ave Ste 15)",
+   "area": "Avondale / Westside · St Johns Ave (walk-in)",
+   "address": "4530 St Johns Ave Ste 15, Jacksonville, FL 32210",
+   "phone": "(904) 388-7220",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/4530-st-johns-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/4530-st-johns-ave/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Located at the corner of St. Johns Avenue and Roosevelt Blvd. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/4530-st-johns-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/4530-st-johns-ave"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store (4320 Deerwood Lake Pkwy #101)",
+   "area": "Deerwood / Southside · Deerwood Lake Pkwy (walk-in)",
+   "address": "4320 Deerwood Lake Pkwy #101, Jacksonville, FL 32216",
+   "phone": "(904) 998-2000",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/4320-deerwood-lake-pkwy/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/4320-deerwood-lake-pkwy/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:30 AM–4:00 PM",
+    "sunday": "9:30 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/4320-deerwood-lake-pkwy/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/4320-deerwood-lake-pkwy"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store (10920 Baymeadows Rd Suite 29)",
+   "area": "Baymeadows / Southpoint · Baymeadows Rd (walk-in)",
+   "address": "10920 Baymeadows Rd Suite 29, Jacksonville, FL 32256",
+   "phone": "(904) 559-2101",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/10920-baymeadows-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/10920-baymeadows-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–3:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Located at Reedy Branch Commons. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/10920-baymeadows-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/10920-baymeadows-rd"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store (9838 Old Baymeadows Rd)",
+   "area": "Deerwood · Old Baymeadows Rd (walk-in)",
+   "address": "9838 Old Baymeadows Rd, Jacksonville, FL 32256",
+   "phone": "(904) 641-4999",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/9838-old-baymeadows-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/9838-old-baymeadows-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "11:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027; it lists December 31 as 8:00 AM–5:00 PM."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/9838-old-baymeadows-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/9838-old-baymeadows-rd"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store (11250 Old St Augustine Rd Ste 15)",
+   "area": "Mandarin area · Old St Augustine Rd (walk-in)",
+   "address": "11250 Old St Augustine Rd Ste 15, Jacksonville, FL 32257",
+   "phone": "(904) 292-2100",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/11250-old-st-augustine-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/11250-old-st-augustine-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "Closed",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/11250-old-st-augustine-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/11250-old-st-augustine-rd"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store (9378 Arlington Expressway)",
+   "area": "Arlington / Regency · Arlington Expressway (walk-in)",
+   "address": "9378 Arlington Expressway, Jacksonville, FL 32225",
+   "phone": "(904) 727-0027",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/9378-arlington-expressway/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/9378-arlington-expressway/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/9378-arlington-expressway/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/9378-arlington-expressway"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store (13245 Atlantic Blvd Ste 4)",
+   "area": "Intracoastal West / East Arlington · Atlantic Blvd (walk-in)",
+   "address": "13245 Atlantic Blvd Ste 4, Jacksonville, FL 32225",
+   "phone": "(904) 221-2345",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/13245-atlantic-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/13245-atlantic-blvd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Located Across Street From Publix Ctr At Atlantic & Hodges Blvd. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/13245-atlantic-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/13245-atlantic-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store (2771 Monument Rd Ste 29)",
+   "area": "Monument Rd / East Arlington · Monument Rd (walk-in)",
+   "address": "2771 Monument Rd Ste 29, Jacksonville, FL 32225",
+   "phone": "(904) 646-4941",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/2771-monument-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/2771-monument-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/2771-monument-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/2771-monument-rd"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store (3545 St Johns Bluff Rd South Ste 1)",
+   "area": "St. Johns Bluff / East Jacksonville · St Johns Bluff Rd (walk-in)",
+   "address": "3545 St Johns Bluff Rd South Ste 1, Jacksonville, FL 32224",
+   "phone": "(904) 642-6607",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/3545-st-johns-bluff-rd-south/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/3545-st-johns-bluff-rd-south/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–3:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Located Next To The Sears Outlet Center. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/3545-st-johns-bluff-rd-south/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/3545-st-johns-bluff-rd-south"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store (6999 Merrill Rd Ste 2)",
+   "area": "Arlington / Merrill Rd · Merrill Rd (walk-in)",
+   "address": "6999 Merrill Rd Ste 2, Jacksonville, FL 32277",
+   "phone": "(904) 743-0433",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/6999-merrill-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/6999-merrill-rd/notary",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:30 AM–4:00 PM",
+    "sunday": "9:30 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/6999-merrill-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/6999-merrill-rd"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store (6765 Dunn Ave B329)",
+   "area": "Northside · Dunn Ave (walk-in)",
+   "address": "6765 Dunn Ave B329, Jacksonville, FL 32219",
+   "phone": "(904) 586-2013",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/6765-dunn-ave/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/6765-dunn-ave/notary",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/6765-dunn-ave/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/6765-dunn-ave"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store (731 Duval Station Rd #107)",
+   "area": "Northside / Duval Station · Duval Station Rd (walk-in)",
+   "address": "731 Duval Station Rd #107, Jacksonville, FL 32218",
+   "phone": "(904) 751-6582",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/731-duval-station-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/731-duval-station-rd/notary",
+   "hours": {
+    "monday": "9:30 AM–6:30 PM",
+    "tuesday": "9:30 AM–6:30 PM",
+    "wednesday": "9:30 AM–6:30 PM",
+    "thursday": "9:30 AM–6:30 PM",
+    "friday": "9:30 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/731-duval-station-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/731-duval-station-rd"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store (6001 Argyle Forest Blvd Ste 21)",
+   "area": "Argyle / Southwest Jacksonville · Argyle Forest Blvd (walk-in)",
+   "address": "6001 Argyle Forest Blvd Ste 21, Jacksonville, FL 32244",
+   "phone": "(904) 778-3334",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/6001-argyle-forest-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/6001-argyle-forest-blvd/notary",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "8:30 AM–4:30 PM",
+    "sunday": "11:30 AM–4:30 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/6001-argyle-forest-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/6001-argyle-forest-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  }
+ ]
+}
