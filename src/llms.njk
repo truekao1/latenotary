@@ -1,0 +1,31 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{site.name | safe}}
+
+> {{site.tagline | safe}}
+
+{{site.description | safe}}
+
+City pages list notaries that publicly offer evening, weekend, mobile, or remote online notarization, with addresses, hours, and sources. Every listing names the public source it was copied from and the date it was checked. {{site.name | safe}} is an independent directory and does not take bookings.
+
+## Start here
+
+- [{{site.name | safe}} home](https://truekao1.github.io/latenotary/): overview and the full list of cities covered
+- [How to get a document notarized after hours or on a weekend](https://truekao1.github.io/latenotary/guides/notarize-after-hours-or-weekend/)
+- [About {{site.name | safe}}](https://truekao1.github.io/latenotary/about/): how listings are chosen and checked
+
+## States
+
+{% for state in states %}- [{{state.stateName | safe}}](https://truekao1.github.io/latenotary/{{ state.stateSlug }}/)
+{% endfor %}
+
+## Cities
+
+{% for c in cities %}- [{{c.city | safe}}, {{c.state | safe}}](https://truekao1.github.io/latenotary/{{ c.state | lower }}/{{ c.citySlug }}/){% if c.lastUpdated %} - updated {{c.lastUpdated | safe}}{% endif %}
+{% endfor %}
+
+## Related directories
+
+- [FaxItToday](https://truekao1.github.io/faxittoday/): where to send or receive a fax today
