@@ -1,0 +1,605 @@
+{
+ "slug": "va-virginia-beach",
+ "city": "Virginia Beach",
+ "citySlug": "virginia-beach",
+ "state": "VA",
+ "stateName": "Virginia",
+ "focus": "Virginia Beach, Virginia — mobile notaries who publish evening, weekend, after-hours or 24-hour service in Virginia Beach and Hampton Roads, plus walk-in UPS Store notaries with Virginia Beach addresses that post Sunday notary hours",
+ "lastUpdated": "2026-12-24",
+ "intro": "Most Virginia Beach UPS Store notary hours end at 3:00 PM on weekdays, so after work the realistic options are mostly mobile. This first Virginia Beach page lists 9 mobile notaries whose own websites publish evening, weekend, after-hours or 24-hour service in Virginia Beach or across Hampton Roads, checked on December 24, 2026. Four of them (Ashley’s Mobile Notary Services, DYP Mobile Notary Services, Notary Services of Virginia and Lynwood Cribb) say they operate 24 hours or 24/7; Lee Alexander lists weekday appointments from 4:00 to 10:00 PM and weekends; Noteworthy Notary Solutions lists daily hours until 8:00 PM; 757 Mobile Notary Service lists weekday appointments until 9:30 PM; Kyndis Alexander lists evening and weekend appointments; and VB Notary says after-hours requests are OK. Three list hospital or jail visits: Kyndis Alexander and 757 Mobile Notary Service (hospitals) and Lynwood Cribb (hospitals and jails). The page also lists 6 UPS Store locations with Virginia Beach addresses whose official notary pages post both Saturday and Sunday notary hours: Virginia Beach Boulevard 4001-117, Upton Drive, North Great Neck Road, Shore Drive, Lynnhaven Parkway 2085 and Landstown Center Way. Only Virginia Beach Boulevard posts evening weekday notary hours (until 7:00 PM); Upton Drive posts weekday notary hours until 6:00 PM, and the other four post weekday notary hours until 3:00 PM. It is not a complete inventory: the official Virginia Beach locator lists 10 stores, and the four left off (Fordham Drive, which posts Sunday notary hours, plus Independence Boulevard, North Birdneck Road and Lynnhaven Parkway 869, which list Sunday notary hours as closed) are saved for a later update. Banks, library notaries, and nearby cities such as Norfolk and Chesapeake are covered only through the mobile services that list them. Every hour, fee, and service flag comes from the business’s own page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you go or book.",
+ "listings": [
+  {
+   "name": "Lee Alexander Mobile Notary",
+   "area": "Virginia Beach and Hampton Roads (mobile)",
+   "address": null,
+   "phone": "(757) 301-1453",
+   "website": "https://leeanotary.com/",
+   "bookingUrl": "https://leeanotary.com/",
+   "hours": {
+    "monday": "4:00 PM–10:00 PM",
+    "tuesday": "4:00 PM–10:00 PM",
+    "wednesday": "4:00 PM–10:00 PM",
+    "thursday": "4:00 PM–10:00 PM",
+    "friday": "4:00 PM–10:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "The site lists appointment hours as “Mon – Fri · 4:00 – 10:00 PM” and “Sat – Sun · 9:00 AM – 5:00 PM,” and says days the notary is at a convention or market are closed automatically. Appointments are booked at least 48 hours ahead; for sooner appointments the site says to text for availability."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary serving Virginia Beach, Norfolk, Chesapeake, Portsmouth, Suffolk, Hampton and Newport News. The site lists the notary as a Virginia Notary Public for the Commonwealth at Large. Remote online notarization is listed as “Coming soon,” so it is not flagged. No street address is published.",
+   "feeNotes": "Prices as listed on 2026-12-24 on the homepage: $10.00 per traditional notarial act, plus travel at $0.75 a mile, disclosed and agreed before you pay.",
+   "sources": [
+    {
+     "label": "Lee Alexander Mobile Notary homepage",
+     "url": "https://leeanotary.com/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Ashley’s Mobile Notary Services and Apostille Agent",
+   "area": "Virginia Beach, Norfolk and Chesapeake (mobile only)",
+   "address": null,
+   "phone": "757-376-4810",
+   "website": "https://www.ashleysmobilenotaryservices.com/",
+   "bookingUrl": "https://squareup.com/appointments/book/LYCBQKXB05BZR",
+   "hours": {
+    "monday": "24 hours",
+    "tuesday": "24 hours",
+    "wednesday": "24 hours",
+    "thursday": "24 hours",
+    "friday": "24 hours",
+    "saturday": "24 hours",
+    "sunday": "24 hours",
+    "notes": "The services page says “Operating 24 hours, Ashley's Mobile Notary Services serves as your after-hours and weekend notary,” and that same-day service is offered but appointments are preferred. The homepage says “We are your evening and weekend notary but work around the clock to make sure your needs are met.”"
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": true
+   },
+   "visitNotes": "The homepage says the business is mobile only and based in Virginia Beach, serving Virginia Beach, Norfolk and Chesapeake. The services page lists “Mobile/ Electronic Notary Services.” The FAQ says a mobile notary can come to a home, office or hospital, but does not specifically say this business makes hospital or jail visits, so that flag is not set. No street address is published.",
+   "feeNotes": "No fees published on the pages we checked.",
+   "sources": [
+    {
+     "label": "Ashley’s Mobile Notary homepage",
+     "url": "https://www.ashleysmobilenotaryservices.com/"
+    },
+    {
+     "label": "Our Notary Services page",
+     "url": "https://www.ashleysmobilenotaryservices.com/our-notary-services"
+    },
+    {
+     "label": "Contact page (phone)",
+     "url": "https://www.ashleysmobilenotaryservices.com/contact"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Kyndis Alexander Notary & Signing",
+   "area": "Virginia Beach and Hampton Roads (mobile)",
+   "address": null,
+   "phone": "(757) 202-0502",
+   "website": "https://www.kyndisalexandernotaryandsigning.com/",
+   "bookingUrl": "https://www.kyndisalexandernotaryandsigning.com/contact",
+   "hours": {
+    "monday": "By appointment, 7 days a week",
+    "tuesday": "By appointment, 7 days a week",
+    "wednesday": "By appointment, 7 days a week",
+    "thursday": "By appointment, 7 days a week",
+    "friday": "By appointment, 7 days a week",
+    "saturday": "By appointment, 7 days a week",
+    "sunday": "By appointment, 7 days a week",
+    "notes": "The site says “Available 7 Days a Week,” and the services and contact pages list “Evening and weekend appointments.” Specific clock times are not published. The site lists a 24-hour response time and says same-day service is often available."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary serving Virginia Beach, Norfolk, Chesapeake, Portsmouth and Suffolk; the service-areas page calls Virginia Beach “Our Primary Location.” The services page lists hospital bedside signings. No street address is published.",
+   "feeNotes": "Prices as listed on 2026-12-24 on the service-areas page: $10 per notarization (described as the Virginia maximum rate), $45 travel fee up to 9 miles, and $55 extended travel for 10–16 miles.",
+   "sources": [
+    {
+     "label": "Kyndis Alexander Notary & Signing homepage",
+     "url": "https://www.kyndisalexandernotaryandsigning.com/"
+    },
+    {
+     "label": "Services page (evening and weekend appointments, hospital bedside signings)",
+     "url": "https://www.kyndisalexandernotaryandsigning.com/services"
+    },
+    {
+     "label": "Service areas and pricing page",
+     "url": "https://www.kyndisalexandernotaryandsigning.com/service-areas"
+    },
+    {
+     "label": "Contact page (availability)",
+     "url": "https://www.kyndisalexandernotaryandsigning.com/contact"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "DYP Mobile Notary Services",
+   "area": "Virginia Beach and Hampton Roads (mobile)",
+   "address": "1225 Kempsville Road #65342, Virginia Beach, VA 23467",
+   "phone": "757-512-8659",
+   "website": "https://www.virginiamobileremotenotary.com/",
+   "bookingUrl": "https://www.virginiamobileremotenotary.com/",
+   "hours": {
+    "monday": "24 hours",
+    "tuesday": "24 hours",
+    "wednesday": "24 hours",
+    "thursday": "24 hours",
+    "friday": "24 hours",
+    "saturday": "24 hours",
+    "sunday": "24 hours",
+    "notes": "The homepage hours list shows “24 hours” for every day, Sunday through Saturday. The services page lists “24/7 Support.”"
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": true
+   },
+   "visitNotes": "Mobile notary serving Virginia Beach, Chesapeake, Suffolk, Portsmouth, Norfolk, Newport News and Hampton. Services listed include mobile notary, remote online notarization, apostille, loan signing and ink fingerprinting. The published address uses a unit number that looks like a mailbox, so treat it as a mailing address rather than a walk-in office.",
+   "feeNotes": "Prices as listed on 2026-12-24 on the services page: mobile notary starting at $50 (includes 1 stamp/signature, $5 each additional, and travel up to 25 miles); remote online notarization $25.00 state allowed fee per electronic notarial act plus a $15 nonrefundable platform fee for one document.",
+   "sources": [
+    {
+     "label": "DYP Mobile Notary Services homepage (hours and address)",
+     "url": "https://www.virginiamobileremotenotary.com/"
+    },
+    {
+     "label": "DYP services and pricing page",
+     "url": "https://www.virginiamobileremotenotary.com/services-1"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Noteworthy Notary Solutions",
+   "area": "Virginia Beach and Hampton Roads (mobile)",
+   "address": null,
+   "phone": "(757) 453-7060",
+   "website": "https://noteworthynotarysolutions.com/home/",
+   "bookingUrl": "https://calendly.com/noteworthynotary",
+   "hours": {
+    "monday": "8:00 AM–8:00 PM",
+    "tuesday": "8:00 AM–8:00 PM",
+    "wednesday": "8:00 AM–8:00 PM",
+    "thursday": "8:00 AM–8:00 PM",
+    "friday": "8:00 AM–8:00 PM",
+    "saturday": "8:00 AM–8:00 PM",
+    "sunday": "8:00 AM–8:00 PM",
+    "notes": "The homepage lists hours as “Daily: 8am – 8pm” and “Available 7 Days A Week.” The fees page says an after-hours service fee is invoiced between 8:00 PM and 8:00 AM, so appointments outside the posted hours may be possible; confirm directly."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": true
+   },
+   "visitNotes": "Mobile notary serving Virginia Beach, Norfolk, Hampton, Chesapeake, Newport News, Suffolk and Portsmouth. The services page lists remote online notary (RON) and “Jail documents,” but does not say the notary visits jails, so the hospital/jail flag is not set. No street address is published; the homepage lists “Virginia Beach, VA.”",
+   "feeNotes": "Prices as listed on 2026-12-24 on the notary fees page: notarial acts $5 each; mobile fee for Suffolk and Virginia Beach $35 (Chesapeake, Norfolk and Portsmouth $25); Saturday and Sunday administrative fees are higher for some services; after-hours service fee of $20 between 8:00 PM and 8:00 AM.",
+   "sources": [
+    {
+     "label": "Noteworthy Notary Solutions homepage (hours and service area)",
+     "url": "https://noteworthynotarysolutions.com/home/"
+    },
+    {
+     "label": "Notary fees page",
+     "url": "https://noteworthynotarysolutions.com/notary-fees/"
+    },
+    {
+     "label": "Services page (RON)",
+     "url": "https://noteworthynotarysolutions.com/services/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Notary Services of Virginia (Bette Andrews)",
+   "area": "Virginia Beach and surrounding areas (mobile)",
+   "address": "900 First Colonial Rd, Virginia Beach, VA 23454",
+   "phone": "(757) 650-6666",
+   "website": "https://notaryservicesofvirginia.com/",
+   "bookingUrl": "https://notaryservicesofvirginia.com/",
+   "hours": {
+    "monday": "Available 24/7",
+    "tuesday": "Available 24/7",
+    "wednesday": "Available 24/7",
+    "thursday": "Available 24/7",
+    "friday": "Available 24/7",
+    "saturday": "Available 24/7",
+    "sunday": "Available 24/7",
+    "notes": "The homepage lists hours as “Available 24/7” and advertises “24/7 notary services in Virginia Beach, VA., & surrounding areas.” It also says “Appointments available daily.”"
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "The homepage says “No walk ins - appointments only” and lists mobile services. The address comes from the map link on the homepage; because there are no walk-ins, treat it as a business address rather than a place to visit without an appointment.",
+   "feeNotes": "No fees published on the homepage; it says “Call for free estimate.”",
+   "sources": [
+    {
+     "label": "Notary Services of Virginia homepage",
+     "url": "https://notaryservicesofvirginia.com/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Lynwood Cribb, Notary Public — 24-Hour Mobile Notary Services",
+   "area": "Hampton Roads, including Virginia Beach (mobile; based in Hampton)",
+   "address": null,
+   "phone": "757-508-2167",
+   "website": "https://lynwoodcribb.com/",
+   "bookingUrl": "https://lynwoodcribb.com/?page_id=21",
+   "hours": {
+    "monday": "24 hours, 7 days a week",
+    "tuesday": "24 hours, 7 days a week",
+    "wednesday": "24 hours, 7 days a week",
+    "thursday": "24 hours, 7 days a week",
+    "friday": "24 hours, 7 days a week",
+    "saturday": "24 hours, 7 days a week",
+    "sunday": "24 hours, 7 days a week",
+    "notes": "The site says “We are available 24 Hours A Day, 7 Days A Week for our Mobile Notary Service!” and “We can be reached anytime by calling 757-508-2167.”"
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Based in Hampton, VA. The site lists Virginia Beach among the Hampton Roads areas it serves, and its service-area zip code list includes Virginia Beach zip codes 23450–23467. It says its notaries travel to hospitals and medical facilities and to jails, prisons and detention centers in Hampton Roads. It offers eNotary services for corporate and business clients. No street address is published.",
+   "feeNotes": "Prices as listed on 2026-12-24 on the fees page: $10 per seal plus travel (round trip, 9:00 AM–5:00 PM: $60 for 0–10 miles, $80 for 11–20 miles, $110 for 21–40 miles); after-hours fees $75 (5:00–9:00 PM) and $110 (9:00 PM–9:00 AM); Saturday/Sunday fee $60; Thanksgiving/Christmas fee $110. The fees page banner says “Mobile Notary Services Starting at $45 this month!”",
+   "sources": [
+    {
+     "label": "Lynwood Cribb homepage",
+     "url": "https://lynwoodcribb.com/"
+    },
+    {
+     "label": "Mobile Notary page",
+     "url": "https://lynwoodcribb.com/?page_id=19"
+    },
+    {
+     "label": "Our Fees page",
+     "url": "https://lynwoodcribb.com/?page_id=20"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "757 Mobile Notary Service",
+   "area": "Norfolk, Virginia Beach and Hampton Roads (mobile)",
+   "address": null,
+   "phone": "757-469-8430",
+   "website": "https://www.757mobilenotaryservice.com/",
+   "bookingUrl": "https://757mobilenotary.setmore.com/757mobilenotaryservice",
+   "hours": {
+    "monday": "9:00 AM–9:30 PM",
+    "tuesday": "9:00 AM–9:30 PM",
+    "wednesday": "9:00 AM–9:30 PM",
+    "thursday": "9:00 AM–9:30 PM",
+    "friday": "9:00 AM–9:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "The homepage says “Appointments are available Monday–Friday, 9:00 a.m.–9:30 p.m., and Saturday–Sunday, 9:00 a.m.–5:00 p.m.” The mobile notary service page says instead “We operate from 8:00 a.m. to 9:00 p.m. on weekdays and until 5:00 p.m. on Saturdays and Sundays.” The homepage hours are shown here; confirm when booking."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "The homepage says its mobile notaries serve Norfolk, Virginia Beach, Chesapeake, Portsmouth, Suffolk, Hampton, Newport News and other Virginia cities, and that agents come to hospitals, assisted living facilities, homes, coffee shops and hotel lobbies. Walk-up service in Norfolk is by appointment only. Questions by text at 757-469-8430. No street address is published.",
+   "feeNotes": "Prices as listed on 2026-12-24 on the mobile notary service page: mobile notary public fees starting at $60; $10 for each additional notary seal after the first two.",
+   "sources": [
+    {
+     "label": "757 Mobile Notary Service homepage",
+     "url": "https://www.757mobilenotaryservice.com/"
+    },
+    {
+     "label": "Mobile Notary Public Service page (fees)",
+     "url": "https://www.757mobilenotaryservice.com/mobile-notary-public-service"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "VB Notary (Corey) — Mobile Notary Virginia Beach",
+   "area": "All Virginia Beach zip codes (mobile)",
+   "address": null,
+   "phone": "757-679-7164",
+   "website": "https://vbnotary.com/",
+   "bookingUrl": "https://vbnotary.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "No daily hours are published. The homepage says “Call or text 757-679-7164 for immediate service • Same-day & after-hours OK” and that the notary can usually be at your door in Virginia Beach within 1 hour. Weekend availability is not stated, so the Saturday and Sunday flags are not set."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": false,
+    "sunday": false,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary who comes to you anywhere in Virginia Beach; the homepage lists every Virginia Beach zip code from 23450 to 23467 and 23471 and 23479. Appointments can be requested with a form on the homepage, meeting at an address or at a Starbucks. No street address is published.",
+   "feeNotes": "No fees published on the homepage; it offers an instant estimate by zip code.",
+   "sources": [
+    {
+     "label": "VB Notary homepage",
+     "url": "https://vbnotary.com/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "The UPS Store (4001-117 Virginia Beach Blvd)",
+   "area": "Virginia Beach Blvd · Virginia Beach Blvd (walk-in)",
+   "address": "4001-117 Virginia Beach Blvd, Virginia Beach, VA 23452",
+   "phone": "(757) 963-2741",
+   "website": "https://locations.theupsstore.com/va/virginia-beach/4001-117-virginia-beach-blvd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/va/virginia-beach/4001-117-virginia-beach-blvd/notary",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/4001-117-virginia-beach-blvd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/4001-117-virginia-beach-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "The UPS Store (2133 Upton Dr Ste 126)",
+   "area": "Great Neck area · Upton Dr (walk-in)",
+   "address": "2133 Upton Dr Ste 126, Virginia Beach, VA 23454",
+   "phone": "(757) 430-7881",
+   "website": "https://locations.theupsstore.com/va/virginia-beach/2133-upton-dr/notary",
+   "bookingUrl": "https://locations.theupsstore.com/va/virginia-beach/2133-upton-dr/notary",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "11:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/2133-upton-dr/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/2133-upton-dr"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "The UPS Store (1340 N Great Neck Rd Ste 1272)",
+   "area": "Great Neck · N Great Neck Rd (walk-in)",
+   "address": "1340 N Great Neck Rd Ste 1272, Virginia Beach, VA 23454",
+   "phone": "(757) 496-9584",
+   "website": "https://locations.theupsstore.com/va/virginia-beach/1340-n-great-neck-rd/notary",
+   "bookingUrl": "https://locations.theupsstore.com/va/virginia-beach/1340-n-great-neck-rd/notary",
+   "hours": {
+    "monday": "8:30 AM–3:00 PM",
+    "tuesday": "8:30 AM–3:00 PM",
+    "wednesday": "8:30 AM–3:00 PM",
+    "thursday": "8:30 AM–3:00 PM",
+    "friday": "8:30 AM–3:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/1340-n-great-neck-rd/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/1340-n-great-neck-rd"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "The UPS Store (4701 Shore Drive Ste 103)",
+   "area": "Shore Drive area · Shore Drive (walk-in)",
+   "address": "4701 Shore Drive Ste 103, Virginia Beach, VA 23455",
+   "phone": "(757) 460-2753",
+   "website": "https://locations.theupsstore.com/va/virginia-beach/4701-shore-drive/notary",
+   "bookingUrl": "https://locations.theupsstore.com/va/virginia-beach/4701-shore-drive/notary",
+   "hours": {
+    "monday": "8:30 AM–3:00 PM",
+    "tuesday": "8:30 AM–3:00 PM",
+    "wednesday": "8:30 AM–3:00 PM",
+    "thursday": "8:30 AM–3:00 PM",
+    "friday": "8:30 AM–3:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "11:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/4701-shore-drive/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/4701-shore-drive"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "The UPS Store (2085 Lynnhaven Pkwy Ste 106)",
+   "area": "Lynnhaven Pkwy south · Lynnhaven Pkwy (walk-in)",
+   "address": "2085 Lynnhaven Pkwy Ste 106, Virginia Beach, VA 23456",
+   "phone": "(757) 471-6471",
+   "website": "https://locations.theupsstore.com/va/virginia-beach/2085-lynnhaven-pkwy/notary",
+   "bookingUrl": "https://locations.theupsstore.com/va/virginia-beach/2085-lynnhaven-pkwy/notary",
+   "hours": {
+    "monday": "8:30 AM–3:00 PM",
+    "tuesday": "8:30 AM–3:00 PM",
+    "wednesday": "8:30 AM–3:00 PM",
+    "thursday": "8:30 AM–3:00 PM",
+    "friday": "8:30 AM–3:00 PM",
+    "saturday": "8:30 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/2085-lynnhaven-pkwy/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/2085-lynnhaven-pkwy"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "The UPS Store (1909 Landstown Center Way Ste 160)",
+   "area": "Landstown · Landstown Center Way (walk-in)",
+   "address": "1909 Landstown Center Way Ste 160, Virginia Beach, VA 23456",
+   "phone": "(757) 430-6300",
+   "website": "https://locations.theupsstore.com/va/virginia-beach/1909-landstown-center-way/notary",
+   "bookingUrl": "https://locations.theupsstore.com/va/virginia-beach/1909-landstown-center-way/notary",
+   "hours": {
+    "monday": "8:30 AM–3:00 PM",
+    "tuesday": "8:30 AM–3:00 PM",
+    "wednesday": "8:30 AM–3:00 PM",
+    "thursday": "8:30 AM–3:00 PM",
+    "friday": "8:30 AM–3:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Notary hours from the official UPS Store location notary page. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "flags": {
+    "evenings": false,
+    "saturday": true,
+    "sunday": true,
+    "mobile": false,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "In-store notary at this franchise location. Bring a valid government-issued photo ID and complete, unsigned documents. The notary may not be on duty at every moment of the posted hours, so call ahead.",
+   "feeNotes": "No notary fee published on the location page we checked.",
+   "sources": [
+    {
+     "label": "UPS Store location notary page",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/1909-landstown-center-way/notary"
+    },
+    {
+     "label": "UPS Store location page (address and holiday hours)",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/1909-landstown-center-way"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  }
+ ]
+}
