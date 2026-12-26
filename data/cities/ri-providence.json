@@ -1,0 +1,468 @@
+{
+ "slug": "ri-providence",
+ "city": "Providence",
+ "citySlug": "providence",
+ "state": "RI",
+ "stateName": "Rhode Island",
+ "focus": "Providence, Rhode Island — mobile notaries based in Providence or serving Providence and statewide Rhode Island that publish evening, weekend, after-hours or 24/7 availability, including several found only on Yahoo Local listings",
+ "lastUpdated": "2026-12-25",
+ "intro": "This first Providence page lists 12 mobile notaries that publish evening, weekend, after-hours or 24/7 availability, checked on December 25, 2026. Eight have their own websites. Gareimyna Solutions, based in Providence, says it works 7 days a week by appointment, including evenings and weekends, and visits hospitals. Melo Professional Services lists evening hours of 5:00 to 8:00 PM Monday through Wednesday and Friday, 9:00 AM to 8:00 PM on weekends, and is closed Thursdays. Stellar Notary Services lists service hours of 7:00 AM to 7:00 PM every day and offers remote online notarization. KB Notary Works of RI, based in Warwick, lists Monday–Friday hours from 6:00 PM to 2:30 AM and weekend hours from 11:00 AM to 2:30 AM, and lists hospital and correctional visits. Ink Mobile Notary says it is available 24/7 across Rhode Island. Pasgrove Notary Services says appointments are available 24/7 by scheduling and offers hospital signings. Kent County Tax Pros offers day and evening appointments on weekdays and weekends across Rhode Island. CJG Notary of RI lists an after-hours fee for meetings after 6:30 PM and a weekend fee. Four more Providence listings come from Yahoo Local because no business website was found: CD Notary (until 11:00 PM), Odette Notary (weekday evenings and hospital visits), Vinas Notary (evenings and Saturday) and Jason Niemann Mobile Notary Public (listed as open 24 hours). RI Notary Partners publishes evenings and weekends, but its site says it is a new website demo, so it is left off for now. Walk-in UPS Store notaries in Providence are not listed: the two Providence stores post Saturday notary hours but list Sunday notary hours as closed, and neither posts weekday notary hours past 6:00 PM. Every hour, fee, and service flag comes from the cited page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you book.",
+ "listings": [
+  {
+   "name": "Gareimyna Solutions, LLC (Gareimyna Notary & Signing Services)",
+   "area": "Providence (mobile and remote)",
+   "address": null,
+   "phone": "(401) 484-7525",
+   "website": "https://sites.google.com/gareimynasolutions.com/gareimynasolutionsllc/home",
+   "bookingUrl": "https://sites.google.com/gareimynasolutions.com/gareimynasolutionsllc/home",
+   "hours": {
+    "monday": "7 days a week, by appointment",
+    "tuesday": "7 days a week, by appointment",
+    "wednesday": "7 days a week, by appointment",
+    "thursday": "7 days a week, by appointment",
+    "friday": "7 days a week, by appointment",
+    "saturday": "7 days a week, by appointment",
+    "sunday": "7 days a week, by appointment",
+    "notes": "The homepage lists “Hours: 7 Days a Week, By Appointment” and “Providence, RI · Available 7 Days a Week.” It says you can book “evenings and weekends included,” and its FAQ answers “Are you available on weekends and evenings?” with “Absolutely. Gareimyna Solutions operates 7 days a week… mornings, evenings, and weekends.” No clock times are published."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Mobile notary and loan signing service. The site says it is based in Providence and available throughout Providence County and nearby communities, and that Reina meets clients at home, office, hospital, or virtually. Remote online notarization is offered; the FAQ says Reina is authorized for RON in RI, CT and NY. Services are offered in English, French, Haitian Creole and Spanish. No street address is published.",
+   "feeNotes": "Prices as listed on 2026-12-25 on the Payments & Pricing page: mobile notary service starting at $60 plus a travel fee based on distance; after-hours / weekend notary starting at $85 plus travel (if applicable), listed as available evenings, weekends, and urgent requests; remote online notary $50 per standard session; in-person office visit starting at $25.",
+   "sources": [
+    {
+     "label": "Gareimyna Solutions homepage (hours, service area, hospital visits, RON)",
+     "url": "https://sites.google.com/gareimynasolutions.com/gareimynasolutionsllc/home"
+    },
+    {
+     "label": "Gareimyna Solutions Payments & Pricing page",
+     "url": "https://sites.google.com/gareimynasolutions.com/gareimynasolutionsllc/payments-pricing"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Melo Professional Services",
+   "area": "Providence area (mobile and remote)",
+   "address": null,
+   "phone": "(401) 249-0027",
+   "website": "https://www.meloproservices.com/",
+   "bookingUrl": "https://www.meloproservices.com/contact",
+   "hours": {
+    "monday": "5:00 PM–8:00 PM",
+    "tuesday": "5:00 PM–8:00 PM",
+    "wednesday": "5:00 PM–8:00 PM",
+    "thursday": "Closed",
+    "friday": "5:00 PM–8:00 PM",
+    "saturday": "9:00 AM–8:00 PM",
+    "sunday": "9:00 AM–8:00 PM",
+    "notes": "The contact page says “Available Evenings & Weekends” and lists: Mon - Wed 5 pm – 8 pm; Thursday closed; Friday 5 pm – 8 pm; Sat - Sun 9 am – 8 pm."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": true
+   },
+   "visitNotes": "Notary, apostille and document services. The contact page lists the service area as Providence, Cranston, Johnston, Pawtucket, Warwick, Central Falls, East Providence, North Providence, West Warwick, Cumberland and Lincoln. The homepage lists in-person (Rhode Island) notarization and remote online notarization (RON). No street address is published.",
+   "feeNotes": "No notary fee published on the pages we checked.",
+   "sources": [
+    {
+     "label": "Melo Professional Services contact page (hours and service area)",
+     "url": "https://www.meloproservices.com/contact"
+    },
+    {
+     "label": "Melo Professional Services homepage (in-person and RON notary services)",
+     "url": "https://www.meloproservices.com/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Stellar Notary Services",
+   "area": "Providence (mobile and remote)",
+   "address": null,
+   "phone": "833-403-5300",
+   "website": "https://stellarnotaryservices.net/",
+   "bookingUrl": "https://stellarnotaryservices.net/calendar",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–7:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "7:00 AM–7:00 PM",
+    "notes": "Service hours listed on the official contact page: Sunday through Saturday, 7:00am - 7:00pm. The homepage FAQ says the business offers evening and weekend services and can provide services outside normal business hours case by case for an additional fee. A Yahoo Local listing for the same business shows Sunday as closed, which conflicts with the official contact page; the official page is used here."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": true
+   },
+   "visitNotes": "Mobile notary, loan signing and remote online notarization. The remote online notary page says its RON services are available 24/7. The homepage FAQ asks for at least a 3 hour window when scheduling. A Yahoo Local listing gives a Providence address at 596 Charles St, but the business’s own pages we checked do not publish a street address, so none is listed here.",
+   "feeNotes": "No notary fee published on the pages we checked; the FAQ says witnesses are available for an additional fee and services outside normal business hours may carry an additional fee.",
+   "sources": [
+    {
+     "label": "Stellar Notary Services contact page (service hours)",
+     "url": "https://stellarnotaryservices.net/get-in-touch-with-us"
+    },
+    {
+     "label": "Stellar Notary Services homepage (evening and weekend FAQ)",
+     "url": "https://stellarnotaryservices.net/"
+    },
+    {
+     "label": "Stellar Notary Services remote online notary page",
+     "url": "https://stellarnotaryservices.net/Remote-Online-Notary-Services"
+    },
+    {
+     "label": "Yahoo Local listing for Stellar Notary Services (Sunday conflict)",
+     "url": "https://local.yahoo.com/info-236548854-stellar-notary-services-providence/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "KB Notary Works of RI",
+   "area": "Warwick-based, serving Rhode Island including the Providence area (mobile)",
+   "address": null,
+   "phone": "(401) 889-4770",
+   "website": "https://kbnotaryworks.square.site/",
+   "bookingUrl": "https://kbnotaryworks.square.site/",
+   "hours": {
+    "monday": "6:00 PM–2:30 AM",
+    "tuesday": "6:00 PM–2:30 AM",
+    "wednesday": "6:00 PM–2:30 AM",
+    "thursday": "6:00 PM–2:30 AM",
+    "friday": "6:00 PM–2:30 AM",
+    "saturday": "11:00 AM–2:30 AM",
+    "sunday": "11:00 AM–2:30 AM",
+    "notes": "Contact & Hours on the official site: “Monday - Friday 06:00 pm - 2:30 am” and “Saturday - Sunday 11:00 am - 2:30 am.” The site headline reads “Evening & Weekend Mobile Notary — Serving Warwick & Greater Rhode Island,” and says urgent late-night emergency dispatch after midnight is available by phone."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary. The site says it is Warwick-based, serves Rhode Island with evening, weekend, and by-appointment availability, and travels statewide to residences, businesses, hospitals, care facilities, hotels, airports, police stations, and correctional facilities. The site does not show a street address. Remote online notarization is not mentioned.",
+   "feeNotes": "Prices as listed on 2026-12-25 on the official site: $25 per statutory notarial act; mobile travel $25 for the first 0–14 miles round trip, then $1.25 per mile beyond 14 miles; hospital access $20; care facility $15; police station / detention holding $35; high-security / correctional access (up to 2 hours) $130; late-night / emergency dispatch after midnight $25.",
+   "sources": [
+    {
+     "label": "KB Notary Works of RI official site (hours, fees, facilities served)",
+     "url": "https://kbnotaryworks.square.site/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Ink Mobile Notary",
+   "area": "Serving Rhode Island (mobile)",
+   "address": null,
+   "phone": "401.484.8812",
+   "website": "https://www.inkri.net/",
+   "bookingUrl": "https://www.inkri.net/",
+   "hours": {
+    "monday": "Available 24/7",
+    "tuesday": "Available 24/7",
+    "wednesday": "Available 24/7",
+    "thursday": "Available 24/7",
+    "friday": "Available 24/7",
+    "saturday": "Available 24/7",
+    "sunday": "Available 24/7",
+    "notes": "The official site header and footer say “Serving Rhode Island | Available 24/7.” No day-by-day clock hours are published."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary, courier, apostille and fingerprinting. The site says it serves individuals and businesses throughout Rhode Island and describes itself as a home-based, service-area mobile notary and loan signing business with no public storefront. A Yahoo Local listing places it in East Providence.",
+   "feeNotes": "No notary fee published on the homepage or pricing page we checked.",
+   "sources": [
+    {
+     "label": "Ink Mobile Notary homepage",
+     "url": "https://www.inkri.net/"
+    },
+    {
+     "label": "Yahoo Local listing for Ink Mobile Notary (East Providence)",
+     "url": "https://local.yahoo.com/info-240543706-ink-mobile-notary-east-providence/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Pasgrove Notary Services",
+   "area": "Cranston-based, serving Rhode Island and Southern Massachusetts (mobile and remote)",
+   "address": null,
+   "phone": "(401) 271-3325",
+   "website": "https://pasgrovegroup.com/",
+   "bookingUrl": "https://pasgrovegroup.com/contact-us",
+   "hours": {
+    "monday": "Appointments available 24/7 by scheduling",
+    "tuesday": "Appointments available 24/7 by scheduling",
+    "wednesday": "Appointments available 24/7 by scheduling",
+    "thursday": "Appointments available 24/7 by scheduling",
+    "friday": "Appointments available 24/7 by scheduling",
+    "saturday": "Appointments available 24/7 by scheduling",
+    "sunday": "Appointments available 24/7 by scheduling",
+    "notes": "The official contact page says “Office Hours: Appointments available 24/7 by scheduling,” and that phone and administrative inquiries are returned during business hours. It separately lists business hours of Monday–Thursday 9am–7pm, Friday 9am–5pm, Saturday 9am–12pm and Sunday 9am–12pm."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": true
+   },
+   "visitNotes": "Mobile and remote notary, courier and delivery services throughout Rhode Island and Southern Massachusetts. The site lists bedside and facility-based notarization for hospitals, nursing homes, assisted living communities and rehabilitation facilities, and its hospital page offers on-call and after-hours notary support for hospital staff, with mobile and remote notary services. A Yahoo Local listing gives 114 Magnolia St, Cranston, RI 02910; the business’s own pages we checked do not publish a street address, so none is listed here.",
+   "feeNotes": "No notary fee published on the pages we checked.",
+   "sources": [
+    {
+     "label": "Pasgrove Notary Services contact page (office and business hours)",
+     "url": "https://pasgrovegroup.com/contact-us"
+    },
+    {
+     "label": "Pasgrove Notary Services homepage (service area, hospital and remote services)",
+     "url": "https://pasgrovegroup.com/"
+    },
+    {
+     "label": "Pasgrove hospital notary page",
+     "url": "https://pasgrovegroup.com/home-notariesforhospitals"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Kent County Tax Pros — RI Mobile Notary",
+   "area": "West Warwick office, serving all of Rhode Island including Providence (mobile or in office)",
+   "address": "294 Cowesett Ave Ste 2, W. Warwick, RI 02893",
+   "phone": "401-889-3668",
+   "website": "https://www.kentcountytaxpros.com/notary",
+   "bookingUrl": "https://www.kentcountytaxpros.com/notary",
+   "hours": {
+    "monday": "By appointment; day and evening appointments available",
+    "tuesday": "By appointment; day and evening appointments available",
+    "wednesday": "By appointment; day and evening appointments available",
+    "thursday": "By appointment; day and evening appointments available",
+    "friday": "By appointment; day and evening appointments available",
+    "saturday": "By appointment; day and evening appointments available",
+    "sunday": "By appointment; day and evening appointments available",
+    "notes": "The notary page says “Weekdays, weekends, day, and evening appointments available,” and “We offer extended hours for last-minute evening or weekend notary requests.” It lists a fee for “Evening (after 7pm), Weekend, and Holiday Service.” No day-by-day clock hours are published. For service within 24 hours the page says to email rather than use the booking tool."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "Mobile or in-office notary. The page says the notary serves all of Rhode Island, and Providence is in its published service-area list. The office address is in West Warwick. Appointments can be at your location, at the office, or somewhere in between.",
+   "feeNotes": "Prices as listed on 2026-12-25 on the notary page (page says updated July 24, 2026): $25.00 per notarized page; $10.00 administrative fee per appointment session; travel $0.76 per mile round trip from the West Warwick office; evening (after 7pm), weekend, and holiday service $15.00; witness fee $10.00.",
+   "sources": [
+    {
+     "label": "Kent County Tax Pros RI Mobile Notary page",
+     "url": "https://www.kentcountytaxpros.com/notary"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "CJG Notary of RI, LLC",
+   "area": "Cranston-based, serving Rhode Island and Massachusetts (mobile)",
+   "address": "4000 Chapel View Blvd #300, Box 1061, Cranston, RI 02920",
+   "phone": "401-249-6808",
+   "website": "https://www.cjgnotaryofri.info/",
+   "bookingUrl": "https://www.cjgnotaryofri.info/",
+   "hours": {
+    "monday": "By appointment; after-hours and weekend service offered",
+    "tuesday": "By appointment; after-hours and weekend service offered",
+    "wednesday": "By appointment; after-hours and weekend service offered",
+    "thursday": "By appointment; after-hours and weekend service offered",
+    "friday": "By appointment; after-hours and weekend service offered",
+    "saturday": "By appointment; after-hours and weekend service offered",
+    "sunday": "By appointment; after-hours and weekend service offered",
+    "notes": "The official fees page lists an “AFTER HOURS/EMERGENCY SERVICE” charge for a request to meet after 6:30p, and a “Weekend or Holiday Service” charge. No day-by-day clock hours are published on the business’s own site."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "Mobile notary. The homepage says the notary serves Rhode Island and Massachusetts and lists the Cranston address above plus a South Attleboro, MA address. The fees page lists a hospital visit fee, which replaces mileage. The homepage also lists 833-352-4084. Remote online notarization is not described on the pages we checked.",
+   "feeNotes": "Prices as listed on 2026-12-25 on the notarization fees page: state maximum $25 per notarized page; $10.00 administrative fee per event; mileage at the federal reimbursement rate, 0.76/mile round trip effective July 2026; after-hours/emergency request to meet after 6:30p adds $20 plus each notarial act and mileage; weekend or holiday service $20; hospital visit $10 (replaces mileage).",
+   "sources": [
+    {
+     "label": "CJG Notary of RI homepage (address and phone)",
+     "url": "https://www.cjgnotaryofri.info/"
+    },
+    {
+     "label": "CJG Notary of RI notarization fees page (after-hours and weekend fees)",
+     "url": "https://www.cjgnotaryofri.info/notarization-fees"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "CD Notary",
+   "area": "Providence · N Main St (02904) (mobile and online)",
+   "address": "555 N Main St, Providence, RI 02904",
+   "phone": "(401) 592-4833",
+   "website": "https://local.yahoo.com/info-236218633-cd-notary-providence/",
+   "bookingUrl": "https://local.yahoo.com/info-236218633-cd-notary-providence/",
+   "hours": {
+    "monday": "3:30 PM–11:00 PM",
+    "tuesday": "5:00 AM–11:00 PM",
+    "wednesday": "5:00 AM–11:00 PM",
+    "thursday": "3:30 PM–11:00 PM",
+    "friday": "3:30 PM–11:00 PM",
+    "saturday": "5:00 AM–11:00 PM",
+    "sunday": "5:00 AM–11:00 PM",
+    "notes": "Hours from the Yahoo Local listing, checked on 2026-12-25: Mon 3:30 PM–11:00 PM; Tue 5:00 AM–11:00 PM; Wed 5:00 AM–11:00 PM; Thu 3:30 PM–11:00 PM; Fri 3:30 PM–11:00 PM; Sat 5:00 AM–11:00 PM; Sun 5:00 AM–11:00 PM. No business website was found to confirm these hours."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": true
+   },
+   "visitNotes": "The Yahoo Local listing describes CD Notary as an online and mobile notary service for Rhode Island residents, offering traditional and remote notarizations, and says it serves Providence and beyond. The listing gives the Providence address above; a Yelp result labels the same street address as North Providence. No own website was found, so the listing page is used as the website link.",
+   "feeNotes": "No notary fee published on the listing we checked.",
+   "sources": [
+    {
+     "label": "Yahoo Local listing for CD Notary (address, phone, hours)",
+     "url": "https://local.yahoo.com/info-236218633-cd-notary-providence/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Odette Notary",
+   "area": "Providence (02909) (mobile)",
+   "address": null,
+   "phone": "(646) 342-4131",
+   "website": "https://local.yahoo.com/info-241819056-odette-notary-providence/",
+   "bookingUrl": "https://local.yahoo.com/info-241819056-odette-notary-providence/",
+   "hours": {
+    "monday": "6:00 PM–9:00 PM",
+    "tuesday": "6:00 PM–9:00 PM",
+    "wednesday": "6:00 PM–9:00 PM",
+    "thursday": "6:00 PM–9:00 PM",
+    "friday": "3:00 PM–9:00 PM",
+    "saturday": "Listed as 12:00 AM–12:00 AM",
+    "sunday": "Listed as 12:00 AM–12:00 AM",
+    "notes": "Hours from the Yahoo Local listing, checked on 2026-12-25: Mon–Thu 6:00 PM–9:00 PM; Fri 3:00 PM–9:00 PM; Sat and Sun listed as 12:00 AM–12:00 AM. The listing does not explain the weekend entry, so it is copied as shown rather than read as open all day or closed. No business website was found to confirm these hours."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": false,
+    "sunday": false,
+    "mobile": true,
+    "hospitalJail": true,
+    "ron": false
+   },
+   "visitNotes": "The Yahoo Local listing says Odette Notary provides mobile notary services throughout Rhode Island and travels to homes, offices, hospitals, nursing homes, and other agreed-upon locations. The listing shows Providence, RI 02909 without a street address. No own website was found, so the listing page is used as the website link.",
+   "feeNotes": "No notary fee published on the listing we checked.",
+   "sources": [
+    {
+     "label": "Yahoo Local listing for Odette Notary (phone, hours, hospital visits)",
+     "url": "https://local.yahoo.com/info-241819056-odette-notary-providence/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Vinas Notary",
+   "area": "Providence (02909) (mobile)",
+   "address": null,
+   "phone": "(401) 307-3178",
+   "website": "https://local.yahoo.com/info-232626231-vinas-notary-providence/",
+   "bookingUrl": "https://local.yahoo.com/info-232626231-vinas-notary-providence/",
+   "hours": {
+    "monday": "3:30 PM–7:30 PM",
+    "tuesday": "3:30 PM–8:00 PM",
+    "wednesday": "3:30 PM–8:00 PM",
+    "thursday": "3:30 PM–8:00 PM",
+    "friday": "3:30 PM–8:00 PM",
+    "saturday": "9:30 AM–7:30 PM",
+    "sunday": "Closed",
+    "notes": "Hours from the Yahoo Local listing, checked on 2026-12-25: Mon 3:30 PM–7:30 PM; Tue–Fri 3:30 PM–8:00 PM; Sat 9:30 AM–7:30 PM; Sun closed. No business website was found to confirm these hours."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": false,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "The Yahoo Local listing says the notary is also a certified loan signing agent and, as a mobile notary, comes to you or meets at a safe location. It says to visit the notary’s Instagram page for booking and that a deposit is required to reserve a booking. The listing shows Providence, RI 02909 without a street address. No own website was found, so the listing page is used as the website link.",
+   "feeNotes": "No notary fee published on the listing we checked.",
+   "sources": [
+    {
+     "label": "Yahoo Local listing for Vinas Notary (phone and hours)",
+     "url": "https://local.yahoo.com/info-232626231-vinas-notary-providence/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Jason Niemann Mobile Notary Public",
+   "area": "Providence · Hillview Ave (02908) (mobile)",
+   "address": "9 Hillview Ave, Providence, RI 02908",
+   "phone": "(508) 369-1013",
+   "website": "https://local.yahoo.com/info-242580403-jason-niemann-mobile-notary-public-providence/",
+   "bookingUrl": "https://local.yahoo.com/info-242580403-jason-niemann-mobile-notary-public-providence/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The Yahoo Local listing, checked on 2026-12-25, shows “Open 24 Hours” for every day, Monday through Sunday. No business website was found to confirm these hours."
+   },
+   "flags": {
+    "evenings": true,
+    "saturday": true,
+    "sunday": true,
+    "mobile": true,
+    "hospitalJail": false,
+    "ron": false
+   },
+   "visitNotes": "Yahoo Local listing named Jason Niemann Mobile Notary Public, with a Providence address on Hillview Ave. The listing does not describe services beyond the business name. No own website was found, so the listing page is used as the website link.",
+   "feeNotes": "No notary fee published on the listing we checked.",
+   "sources": [
+    {
+     "label": "Yahoo Local listing for Jason Niemann Mobile Notary Public (address, phone, hours)",
+     "url": "https://local.yahoo.com/info-242580403-jason-niemann-mobile-notary-public-providence/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  }
+ ]
+}
