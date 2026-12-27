@@ -1,0 +1,378 @@
+{
+  "slug": "nc-raleigh",
+  "city": "Raleigh",
+  "citySlug": "raleigh",
+  "state": "NC",
+  "stateName": "North Carolina",
+  "focus": "Raleigh, North Carolina — mobile notaries serving Raleigh, including businesses based in nearby Garner and Apex, that publish evening, weekend or 24/7 availability",
+  "lastUpdated": "2026-12-26",
+  "intro": "This first Raleigh page lists 10 notaries that publish evening, weekend or 24/7 availability, checked on December 26, 2026. Triangle Notary Services has a downtown Raleigh office and also makes mobile visits. Seal Signature & Beyond says it is available 24/7 by appointment, and On-Call Seal & Ink lists 10:00 AM–8:00 PM every day. Bespoke Signatures and Creative Balance Notary Services are in Garner, and June Notary in Apex offers remote online notarization; all three serve Raleigh. Hours for Efficient Mobile Notary Services NC come from Yahoo Local. Mobile Midnight Notary, Honest Mobile Notary Services and Ambru Notary Services are listed from Yahoo Local because no business website was found. Businesses whose websites said they were not accepting new appointments are left off. Every hour, fee, and service flag comes from the cited page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you book.",
+  "listings": [
+    {
+      "name": "Triangle Notary Services",
+      "area": "Downtown Raleigh · Seawell Ave (office and mobile)",
+      "address": "5 Seawell Ave #104, Raleigh, NC 27601",
+      "phone": "(919) 341-9179",
+      "website": "https://trianglenotary.com",
+      "bookingUrl": "https://trianglenotaryservices.setmore.com/",
+      "hours": {
+        "monday": "8:00 AM–8:00 PM",
+        "tuesday": "8:00 AM–8:00 PM",
+        "wednesday": "8:00 AM–8:00 PM",
+        "thursday": "8:00 AM–8:00 PM",
+        "friday": "8:00 AM–8:00 PM",
+        "saturday": "10:00 AM–5:00 PM",
+        "sunday": "10:00 AM–5:00 PM",
+        "notes": "Hours are by appointment, from the official services page. The business’s Setmore booking page lists weekend hours of 9:00 AM–5:00 PM; the official services page, which lists Saturday and Sunday 10:00 AM–5:00 PM, is used here. The official page says the business is typically available Monday–Friday 8:00 AM–5:00 PM for same-day service and requests 24 hours’ notice for nights and weekends, though notice is not required."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Offers mobile notary visits to homes, offices, hospitals and care facilities, as well as appointments at its downtown office. The official page lists cash, checks, most major credit cards, Zelle, Venmo and PayPal.",
+      "feeNotes": "Prices as listed on 2026-12-26: $10 per notarial act; mobile service adds travel reimbursement for actual mileage at the federal business mileage rate if agreed in writing before travel. The booking page lists loan signing service at $175 and Form I-9 verification at $20.",
+      "sources": [
+        {
+          "label": "Triangle Notary Services official services page",
+          "url": "https://www.trianglenotary.com/services"
+        },
+        {
+          "label": "Triangle Notary Services booking page",
+          "url": "https://trianglenotaryservices.setmore.com/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Bespoke Signatures",
+      "area": "Garner (mobile; serves Raleigh, Wake and Johnston counties)",
+      "address": null,
+      "phone": "919-300-6872",
+      "website": "https://bespokesignatures.com/services",
+      "bookingUrl": "https://bespokesignatures.com/services",
+      "hours": {
+        "monday": "9:00 AM–8:00 PM",
+        "tuesday": "10:00 AM–8:00 PM",
+        "wednesday": "9:00 AM–8:00 PM",
+        "thursday": "9:00 AM–8:00 PM",
+        "friday": "9:00 AM–8:00 PM",
+        "saturday": "9:00 AM–8:00 PM",
+        "sunday": "Closed",
+        "notes": "The services page lists Monday 9 am–8 pm, Tuesday 10 am–8 pm, Wednesday–Saturday 9 am–8 pm and Sunday closed. The page header also says “CAll anytime”; the published daily hours are used here."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": false,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Located in Garner and serves Raleigh, Garner, Clayton and surrounding areas. Offers general mobile notarization, loan signing, estate plan signing and apostille facilitation.",
+      "feeNotes": "No notary fee amounts are published on the services page; it says additional travel fees apply outside Wake and Johnston counties.",
+      "sources": [
+        {
+          "label": "Bespoke Signatures services page",
+          "url": "https://bespokesignatures.com/services"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Seal Signature & Beyond, LLC",
+      "area": "Raleigh and surrounding Wake County (mobile)",
+      "address": null,
+      "phone": "(984) 275-5726",
+      "website": "https://www.sealsignaturebeyond.com/",
+      "bookingUrl": "https://www.sealsignaturebeyond.com/",
+      "hours": {
+        "monday": "24/7 by appointment",
+        "tuesday": "24/7 by appointment",
+        "wednesday": "24/7 by appointment",
+        "thursday": "24/7 by appointment",
+        "friday": "24/7 by appointment",
+        "saturday": "24/7 by appointment",
+        "sunday": "24/7 by appointment",
+        "notes": "The homepage says “Available 24/7 by Appointment” and lists emergency and after-hours service."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary serving Raleigh, Wake Forest, Rolesville, Knightdale, Zebulon, Apex and surrounding communities. Meets clients at home, office, hospital or nursing home. Call or text to schedule.",
+      "feeNotes": "No notary fee published on the pages we checked.",
+      "sources": [
+        {
+          "label": "Seal Signature & Beyond homepage",
+          "url": "https://www.sealsignaturebeyond.com/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "On-Call Seal & Ink Mobile Services",
+      "area": "Wake County and greater Raleigh-Durham area (mobile)",
+      "address": null,
+      "phone": "(984) 212-3386",
+      "website": "https://oncallsealandink.com/",
+      "bookingUrl": "https://oncallsealandink.com/",
+      "hours": {
+        "monday": "10:00 AM–8:00 PM",
+        "tuesday": "10:00 AM–8:00 PM",
+        "wednesday": "10:00 AM–8:00 PM",
+        "thursday": "10:00 AM–8:00 PM",
+        "friday": "10:00 AM–8:00 PM",
+        "saturday": "10:00 AM–8:00 PM",
+        "sunday": "10:00 AM–8:00 PM",
+        "notes": "The contact page lists 10:00 AM–8:00 PM every day, Monday through Sunday. The homepage offers evening and weekend appointments."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary serving Wake, Franklin, Durham and Johnston counties. Meets clients at an office, home, hospital or job site. Offers same-day scheduling within a 50-mile radius.",
+      "feeNotes": "Prices as listed on 2026-12-26: $10 per notarized signature plus a travel fee of $0.76 per mile round trip; loan signing starting at $175; Form I-9 verification $50 plus travel; apostille services starting at $200.",
+      "sources": [
+        {
+          "label": "On-Call Seal & Ink homepage",
+          "url": "https://oncallsealandink.com/"
+        },
+        {
+          "label": "On-Call Seal & Ink contact page (hours)",
+          "url": "https://oncallsealandink.com/contact/"
+        },
+        {
+          "label": "On-Call Seal & Ink pricing page",
+          "url": "https://oncallsealandink.com/pricing/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "June Notary",
+      "area": "Apex (mobile and remote; serves Raleigh)",
+      "address": null,
+      "phone": "302-442-3467",
+      "website": "https://junenotary.com/",
+      "bookingUrl": "https://junenotary.com/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "By appointment (evenings & weekends)",
+        "sunday": "By appointment (evenings & weekends)",
+        "notes": "The homepage lists “Hours: By appointment (evenings & weekends)” and says evenings and weekends are available. It does not publish separate hours for each day or any clock times."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": true
+      },
+      "visitNotes": "Serves Apex, Cary, Holly Springs, Raleigh and beyond. Offers mobile notarization and remote online notarization, as well as loan signing.",
+      "feeNotes": "No notary fee published on the pages we checked.",
+      "sources": [
+        {
+          "label": "June Notary homepage",
+          "url": "https://junenotary.com/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Creative Balance Notary Services",
+      "area": "Garner (mobile; serves Raleigh and the Triangle)",
+      "address": null,
+      "phone": "828-475-5922",
+      "website": "https://www.creativebalancenotary.com/",
+      "bookingUrl": "https://www.creativebalancenotary.com/",
+      "hours": {
+        "monday": "Seven days a week, flexible hours",
+        "tuesday": "Seven days a week, flexible hours",
+        "wednesday": "Seven days a week, flexible hours",
+        "thursday": "Seven days a week, flexible hours",
+        "friday": "Seven days a week, flexible hours",
+        "saturday": "Seven days a week, flexible hours",
+        "sunday": "Seven days a week, flexible hours",
+        "notes": "The homepage says the business is available seven days a week with flexible hours and scheduling. No clock times or specific evening hours are published."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Travels within a 25-mile radius of Garner, including Raleigh, to homes, workplaces, hospitals, nursing homes and correctional facilities. The homepage says a free 15-minute consultation is required to book an appointment.",
+      "feeNotes": "Prices as listed on 2026-12-26: a $15 refundable deposit holds an appointment. Other fee amounts are not published on the homepage.",
+      "sources": [
+        {
+          "label": "Creative Balance Notary Services homepage",
+          "url": "https://www.creativebalancenotary.com/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Efficient Mobile Notary Services NC",
+      "area": "Raleigh (27616) (mobile)",
+      "address": null,
+      "phone": "(919) 295-2476",
+      "website": "https://popplewellenterprises.com/",
+      "bookingUrl": "https://local.yahoo.com/info-237213072-efficient-mobile-notary-services-raleigh/",
+      "hours": {
+        "monday": "6:30 PM–9:30 PM",
+        "tuesday": "6:30 PM–9:30 PM",
+        "wednesday": "6:30 PM–9:30 PM",
+        "thursday": "6:30 PM–9:30 PM",
+        "friday": "6:30 PM–9:30 PM",
+        "saturday": "7:30 AM–8:30 PM",
+        "sunday": "11:00 AM–7:00 PM",
+        "notes": "Hours from the Yahoo Local listing, checked on 2026-12-26. The business’s own website, Popplewell Enterprises LLC, confirms that it operates Efficient Mobile Notary Services NC but does not publish hours."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Yahoo Local describes mobile notary services 7 days a week, evenings and weekends, across Raleigh, Wake Forest, Rolesville and surrounding towns. Popplewell Enterprises describes the business as providing mobile notary and loan signing services.",
+      "feeNotes": "No notary fee published on the pages we checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing for Efficient Mobile Notary Services (hours and phone)",
+          "url": "https://local.yahoo.com/info-237213072-efficient-mobile-notary-services-raleigh/"
+        },
+        {
+          "label": "Popplewell Enterprises LLC homepage",
+          "url": "https://efficientmobilenotaryservicesnc.com/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Mobile Midnight Notary",
+      "area": "Raleigh (27615) (mobile)",
+      "address": null,
+      "phone": "(919) 348-9550",
+      "website": "https://local.yahoo.com/info-240439882-mobile-midnight-notary-raleigh/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "6:00 PM–12:00 AM",
+        "tuesday": "6:00 PM–12:00 AM",
+        "wednesday": "6:30 PM–12:00 AM",
+        "thursday": "6:00 PM–12:00 AM",
+        "friday": "6:00 PM–12:00 AM",
+        "saturday": "6:30 PM–12:00 AM",
+        "sunday": "6:00 PM–12:00 AM",
+        "notes": "Hours from the Yahoo Local listing, checked on 2026-12-26. No business website was found to confirm these hours."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Yahoo Local describes a mobile notary service serving the Raleigh–Durham community, including after-hours notarizations, loan signings, powers of attorney and medical forms. No own website was found, so the listing page is used as the website link.",
+      "feeNotes": "No notary fee published on the pages we checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing for Mobile Midnight Notary",
+          "url": "https://local.yahoo.com/info-240439882-mobile-midnight-notary-raleigh/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Honest Mobile Notary Services",
+      "area": "Raleigh (27610) (mobile)",
+      "address": null,
+      "phone": "(919) 827-7357",
+      "website": "https://local.yahoo.com/info-224614279-honest-mobile-notary-services-raleigh/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Hours from the Yahoo Local listing, checked on 2026-12-26. No business website was found to confirm these hours."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Yahoo Local describes a mobile notary serving the Raleigh/Durham area that comes to the customer, and lists the business as open 24 hours every day. No own website was found, so the listing page is used as the website link.",
+      "feeNotes": "No notary fee published on the pages we checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing for Honest Mobile Notary Services",
+          "url": "https://local.yahoo.com/info-224614279-honest-mobile-notary-services-raleigh/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Ambru Notary Services",
+      "area": "North Raleigh · Creedmoor Rd (27612) (mobile)",
+      "address": null,
+      "phone": "(984) 389-3290",
+      "website": "https://local.yahoo.com/info-228834562-ambru-notary-services-raleigh/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:30 AM–5:00 PM",
+        "sunday": "10:30 AM–5:00 PM",
+        "notes": "Hours from the Yahoo Local listing, checked on 2026-12-26. No business website was found to confirm these hours."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Yahoo Local says the business is based in North Raleigh, sends mobile agents to surrounding areas, and facilitates apostilles and I-9 verification. It mentions remote solutions but does not specifically state that it offers remote online notarization. No own website was found, so the listing page is used as the website link.",
+      "feeNotes": "No notary fee published on the pages we checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing for Ambru Notary Services",
+          "url": "https://local.yahoo.com/info-228834562-ambru-notary-services-raleigh/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    }
+  ]
+}
