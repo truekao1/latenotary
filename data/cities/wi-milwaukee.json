@@ -1,0 +1,413 @@
+{
+  "slug": "wi-milwaukee",
+  "city": "Milwaukee",
+  "citySlug": "milwaukee",
+  "state": "WI",
+  "stateName": "Wisconsin",
+  "focus": "Milwaukee, Wisconsin — notaries listed in Milwaukee, or serving Milwaukee, that publish evening, weekend or 24-hour availability",
+  "lastUpdated": "2026-12-27",
+  "intro": "This first Milwaukee page lists 11 notaries that publish evening, weekend or 24-hour availability, checked on December 27, 2026. Badger State Notary, Signatures by AFB, AM Mobile Notary Services and More, On Call & Mobile and JW Notary 'N More are linked to their own websites. Several other listings rely on Yahoo Local for hours and contact details; each listing cites its sources. Nita Notary is left off because its official website lists regular hours of Monday–Friday 9:00 AM–5:00 PM. Every hour, fee, and service flag comes from the cited page and is dated when we last checked it. If we could not verify a detail, we left it out. Call or text to confirm before you book.",
+  "listings": [
+    {
+      "name": "Badger State Notary",
+      "area": "Milwaukee · 53212",
+      "address": "2056 N Riverboat Rd, Milwaukee, WI 53212",
+      "phone": "(414) 200-5862",
+      "website": "https://badgerstatenotary.com/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The official website says the notary is available days, evenings and weekends, with same-day appointments available. The 24-hour schedule shown here is from Yahoo Local; the official website does not publish a daily timetable."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "The official website offers mobile visits to homes, offices, hospitals or care facilities across the Milwaukee metro, and remote online notarization for qualifying documents.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Badger State Notary official website",
+          "url": "https://badgerstatenotary.com/"
+        },
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-240615402-badger-state-notary-milwaukee/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "JW Notary 'N More",
+      "area": "Milwaukee and surrounding counties (mobile and remote)",
+      "address": null,
+      "phone": "(414) 759-6953",
+      "website": "https://jwnotary.net/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "7:30 AM–11:00 PM",
+        "tuesday": "7:30 AM–11:00 PM",
+        "wednesday": "7:30 AM–11:00 PM",
+        "thursday": "24 hours",
+        "friday": "24 hours",
+        "saturday": "Appointment only",
+        "sunday": "Appointment only",
+        "notes": "Hours from the official website, which lists Monday–Wednesday 7:30am–11pm, Thursday–Friday 24 hours, and Saturday–Sunday appointment only."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": true
+      },
+      "visitNotes": "Offers mobile notary services and remote online notarization in Milwaukee, Waukesha, Ozaukee, Washington, Racine and Kenosha counties.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "JW Notary 'N More official website",
+          "url": "https://jwnotary.net/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Signatures by AFB Mobile Notary Signing Services",
+      "area": "Milwaukee · 53223",
+      "address": null,
+      "phone": "(262) 235-0769",
+      "website": "https://www.signaturesbyafbmobilenotarysigningservices.com/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "9:00 AM–9:00 PM",
+        "tuesday": "9:00 AM–9:00 PM",
+        "wednesday": "9:00 AM–9:00 PM",
+        "thursday": "9:00 AM–9:00 PM",
+        "friday": "9:00 AM–9:00 PM",
+        "saturday": "9:00 AM–9:00 PM",
+        "sunday": "1:00 PM–5:00 PM",
+        "notes": "Hours from the official website: Monday–Saturday 9:00 AM–9:00 PM and Sunday 1:00 PM–5:00 PM. Yahoo Local lists shorter Saturday hours of 12:00 PM–5:00 PM; the official website is used here. The official site also says after-hours appointments are available and remote online notarization is available 24/7."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": true
+      },
+      "visitNotes": "Mobile notary serving Southeastern Wisconsin in person and remotely. Contact for appointments. The official website still displays COVID-19 precautions, so confirm current requirements.",
+      "feeNotes": "The official website says payment is due at the time of service and the exact rate is provided with final appointment confirmation. It mentions a cancellation fee without proper cancellation within two hours of the appointment but does not state the amount.",
+      "sources": [
+        {
+          "label": "Signatures by AFB Mobile Notary Signing Services official website",
+          "url": "https://www.signaturesbyafbmobilenotarysigningservices.com/"
+        },
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-227366834-signatures-by-afb-mobile-notary-signing-services-milwaukee/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "AM Mobile Notary Services and More",
+      "area": "Milwaukee · 53212",
+      "address": "616 W Garfield Ave, Milwaukee, WI 53212",
+      "phone": "(414) 360-6141",
+      "website": "https://www.aprilmccaskill.com/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "10:00 AM–7:00 PM",
+        "tuesday": "10:00 AM–7:00 PM",
+        "wednesday": "10:00 AM–7:00 PM",
+        "thursday": "10:00 AM–7:00 PM",
+        "friday": "10:00 AM–7:00 PM",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "notes": "Hours from the Yahoo Local listing. Confirm before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": false,
+        "sunday": false,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "The official website offers mobile visits to homes, offices, hospitals, care facilities or another preferred location in Milwaukee.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "AM Mobile Notary Services and More official website",
+          "url": "https://www.aprilmccaskill.com/"
+        },
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-238220624-am-mobile-notary-services-and-more-milwaukee/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "On Call & Mobile - Online & Mobile Notary",
+      "area": "Milwaukee · 53205",
+      "address": null,
+      "phone": "(414) 207-9090",
+      "website": "https://oncallandmobile.com/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm before booking. Yahoo Local lists this number; the official website also lists 844-246-7446."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "Yahoo Local describes mobile and online notary, loan signing and apostille services throughout Wisconsin, including hospital, nursing home and home visits. The official website lists hospital notary services.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "On Call & Mobile - Online & Mobile Notary official website",
+          "url": "https://oncallandmobile.com/"
+        },
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-231530535-on-call-mobile-online-mobile-notary-milwaukee/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Prestige 24Seven Services",
+      "area": "Milwaukee · 53209",
+      "address": null,
+      "phone": "(414) 533-4690",
+      "website": "https://local.yahoo.com/info-231661987-prestige-24seven-services-milwaukee/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "9:00 AM–8:00 PM",
+        "tuesday": "9:00 AM–8:00 PM",
+        "wednesday": "9:00 AM–8:00 PM",
+        "thursday": "9:00 AM–8:00 PM",
+        "friday": "9:00 AM–8:00 PM",
+        "saturday": "9:00 AM–6:00 PM",
+        "sunday": "Closed",
+        "notes": "Hours from the Yahoo Local listing. Confirm before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": false,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Yahoo Local describes mobile notary service in Milwaukee.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-231661987-prestige-24seven-services-milwaukee/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "By Your Side Mobile Notary",
+      "area": "Milwaukee · 53202",
+      "address": "1345 N Jefferson St, Milwaukee, WI 53202",
+      "phone": "(414) 807-4194",
+      "website": "https://local.yahoo.com/info-227219143-by-your-side-mobile-notary-milwaukee/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Mobile notarizing and signing agent services in Milwaukee County, Ozaukee County and Waukesha County, according to Yahoo Local.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-227219143-by-your-side-mobile-notary-milwaukee/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Liz Ama Mobile Notary Services",
+      "area": "Milwaukee · 53210",
+      "address": null,
+      "phone": "(262) 219-4330",
+      "website": "https://local.yahoo.com/info-228219839-liz-ama-mobile-notary-services-milwaukee/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "7:00 AM–5:00 PM",
+        "tuesday": "7:00 AM–5:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "5:00 PM–9:00 PM",
+        "friday": "5:00 PM–9:00 PM",
+        "saturday": "10:00 AM–8:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Listed on Yahoo Local as a mobile notary service; the description invites clients to come to the notary. Call to confirm whether the appointment is mobile or at another location.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-228219839-liz-ama-mobile-notary-services-milwaukee/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Neana Mobile Notary",
+      "area": "Milwaukee · 53209",
+      "address": null,
+      "phone": "(262) 259-9312",
+      "website": "https://local.yahoo.com/info-238036082-neana-mobile-notary-milwaukee/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "9:00 AM–8:00 PM",
+        "tuesday": "9:00 AM–8:00 PM",
+        "wednesday": "9:00 AM–8:00 PM",
+        "thursday": "9:00 AM–8:00 PM",
+        "friday": "9:00 AM–8:00 PM",
+        "saturday": "10:00 AM–6:00 PM",
+        "sunday": "10:00 AM–6:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Yahoo Local says this notary will come to you for your notary needs.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-238036082-neana-mobile-notary-milwaukee/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Cream City Notary",
+      "area": "Milwaukee · 53224",
+      "address": "11414 W Park Pl, Milwaukee, WI 53224",
+      "phone": "(262) 873-7070",
+      "website": "https://local.yahoo.com/info-225729192-cream-city-notary-milwaukee/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "5:00 AM–11:30 PM",
+        "tuesday": "5:00 AM–11:30 PM",
+        "wednesday": "5:00 AM–11:30 PM",
+        "thursday": "5:00 AM–11:30 PM",
+        "friday": "5:00 AM–11:30 PM",
+        "saturday": "5:00 AM–11:30 PM",
+        "sunday": "5:00 AM–11:30 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Yahoo Local describes mobile curbside service at a client’s workplace, home or hospital, and service at its local notary office. Contact the business for office details.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-225729192-cream-city-notary-milwaukee/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Signed, Sealed, Delivered Notary",
+      "area": "Milwaukee · 53209",
+      "address": "4310 N 15th St, Milwaukee, WI 53209",
+      "phone": "(262) 289-0689",
+      "website": "https://local.yahoo.com/info-242550619-signed-sealed-delivered-notary-milwaukee/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Yahoo Local lists this as a Milwaukee notary open 24 hours. The listing does not describe mobile service.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-242550619-signed-sealed-delivered-notary-milwaukee/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    }
+  ]
+}
