@@ -1,0 +1,475 @@
+{
+  "slug": "ok-oklahoma-city",
+  "city": "Oklahoma City",
+  "citySlug": "oklahoma-city",
+  "state": "OK",
+  "stateName": "Oklahoma",
+  "focus": "Oklahoma City, Oklahoma — notaries listed in Oklahoma City, or serving Oklahoma City from Edmond or Midwest City, that publish evening, weekend or 24-hour availability",
+  "lastUpdated": "2026-12-28",
+  "intro": "This first Oklahoma City page lists 13 notaries that publish evening, weekend or 24-hour availability, checked on December 28, 2026. M&M’s Notary, Redline Mobile Notary Services and Edmond Mobile Notary are sourced from their own websites; the last two are based in Midwest City and Edmond and serve Oklahoma City. The other listings rely on Yahoo Local for hours and contact details. If we could not verify a detail, we left it out. Call or text to confirm before you book.",
+  "listings": [
+    {
+      "name": "M&M’s Notary",
+      "area": "Serves Oklahoma City, Bethany, Edmond, Norman, Moore, Yukon and Midwest City",
+      "address": null,
+      "phone": "405-265-5195",
+      "website": "https://www.mandmsnotary.com/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official website offers evenings, weekends and late nights, including after-hours service, and lists a direct line to call or text 24/7. It does not publish a daily timetable."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "Mobile notary visits to homes, offices, hospitals, nursing homes and assisted living facilities. Remote online notarization is also offered.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "M&M’s Notary official website",
+          "url": "https://www.mandmsnotary.com/"
+        },
+        {
+          "label": "M&M’s Notary pricing and FAQ",
+          "url": "https://www.mandmsnotary.com/services-and-pricing"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Redline Mobile Notary Services",
+      "area": "Based in Midwest City; serves Oklahoma City and surrounding areas",
+      "address": null,
+      "phone": "405-630-0057",
+      "website": "https://redlinemobilenotary.com/",
+      "bookingUrl": "https://calendly.com/kanitha-redlinemobilenotary",
+      "hours": {
+        "monday": "2:00 PM–9:00 PM",
+        "tuesday": "2:00 PM–9:00 PM",
+        "wednesday": "2:00 PM–9:00 PM",
+        "thursday": "2:00 PM–9:00 PM",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "8:00 AM–9:00 PM",
+        "notes": "Hours from the official website and its pricing page. After-hours emergency notary services are available by appointment."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "Mobile appointments at homes, offices, hospitals and assisted living facilities. The business also lists remote online notarization and jail/detention visits.",
+      "feeNotes": "As listed on 2026-12-28: general notarization $5 per stamp; mobile travel starting at $60 for 1–25 miles and $100 for 26–50 miles; after-hours emergency starting at $50 plus standard rates; remote online notarization starting at $25 per session.",
+      "sources": [
+        {
+          "label": "Redline Mobile Notary Services official website",
+          "url": "https://redlinemobilenotary.com/"
+        },
+        {
+          "label": "Redline Mobile Notary Services pricing",
+          "url": "https://redlinemobilenotary.com/pricing"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Edmond Mobile Notary",
+      "area": "Based in Edmond; serves Oklahoma City, Edmond, Guthrie and surrounding communities",
+      "address": null,
+      "phone": "405-751-0004",
+      "website": "https://notaryedmond.com/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "9:00 AM–8:00 PM",
+        "tuesday": "9:00 AM–8:00 PM",
+        "wednesday": "9:00 AM–8:00 PM",
+        "thursday": "9:00 AM–8:00 PM",
+        "friday": "9:00 AM–8:00 PM",
+        "saturday": "9:00 AM–8:00 PM",
+        "sunday": "1:00 PM–7:00 PM",
+        "notes": "By appointment only. Mobile-only service; call, text or email to schedule."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Travels to homes, offices, hospitals, nursing homes, assisted living facilities, coffee shops and public meeting spots.",
+      "feeNotes": "As listed on 2026-12-28: $5 per notary stamp, plus a $50 travel fee for Edmond and Oklahoma City. Real estate and loan signing packages are quoted separately.",
+      "sources": [
+        {
+          "label": "Edmond Mobile Notary official website",
+          "url": "https://notaryedmond.com/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Tomison Mobile Notary",
+      "area": "Oklahoma City · 73170",
+      "address": "308 SW 172nd Cir, Oklahoma City, OK 73170",
+      "phone": "(405) 501-1411",
+      "website": "https://local.yahoo.com/info-206295133-tomison-mobile-notary-oklahoma-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "10:00 AM–7:00 PM",
+        "tuesday": "10:00 AM–7:00 PM",
+        "wednesday": "10:00 AM–7:00 PM",
+        "thursday": "10:00 AM–7:00 PM",
+        "friday": "10:00 AM–7:00 PM",
+        "saturday": "11:00 AM–6:00 PM",
+        "sunday": "12:00 PM–6:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Travels to customers in Oklahoma City and surrounding counties, specializing in mortgage documents, affidavits, powers of attorney, quit claim deeds and vehicle titles.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-206295133-tomison-mobile-notary-oklahoma-city/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "OKC Notary",
+      "area": "Oklahoma City · 73008",
+      "address": null,
+      "phone": "(405) 443-7119",
+      "website": "https://local.yahoo.com/info-214809280-okc-notary-oklahoma-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Traveling notary service in Oklahoma City, Edmond and Norman.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-214809280-okc-notary-oklahoma-city/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "JK Loan Signing and Mobile Notary",
+      "area": "Oklahoma City · 73139",
+      "address": "1000 SW 100th Cir, Oklahoma City, OK 73139",
+      "phone": "(405) 256-3636",
+      "website": "https://jk-loan-signing-and-mobile-notary.square.site/",
+      "bookingUrl": "https://jk-loan-signing-and-mobile-notary.square.site/",
+      "hours": {
+        "monday": "9:00 AM–9:00 PM",
+        "tuesday": "9:00 AM–9:00 PM",
+        "wednesday": "9:00 AM–9:00 PM",
+        "thursday": "9:00 AM–9:00 PM",
+        "friday": "9:00 AM–9:00 PM",
+        "saturday": "9:00 AM–9:00 PM",
+        "sunday": "9:00 AM–9:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Offers curbside, mobile and online notary appointments, and travels to local hospitals, nursing homes and private residences.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-229504378-jk-loan-signing-and-mobile-notary-oklahoma-city/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Reign Notary",
+      "area": "Oklahoma City · 73111",
+      "address": "2620 NE 18th St, Oklahoma City, OK 73111",
+      "phone": "(405) 684-0191",
+      "website": "https://local.yahoo.com/info-230246790-reign-notary-oklahoma-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "The listing describes a 24-hour mobile signing service.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-230246790-reign-notary-oklahoma-city/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Christine Labat Notary",
+      "area": "Oklahoma City · 73118",
+      "address": "1217 NW 43rd St, Oklahoma City, OK 73118",
+      "phone": "(405) 365-6331",
+      "website": "https://local.yahoo.com/info-233012262-christine-labat-notary-oklahoma-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "The listing says the mobile notary provides services 24/7, including weekends and holidays.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-233012262-christine-labat-notary-oklahoma-city/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Oklahoma Notary Public",
+      "area": "Oklahoma City · 73129",
+      "address": null,
+      "phone": "(405) 584-3581",
+      "website": "https://local.yahoo.com/info-233301628-oklahoma-notary-public-oklahoma-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Yahoo Local business description says “Open 24/7”; it does not provide a separate daily timetable."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "The listing description says this is a mobile notary public open 24/7.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-233301628-oklahoma-notary-public-oklahoma-city/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Barlow's Notary",
+      "area": "Oklahoma City · 73119",
+      "address": null,
+      "phone": "(405) 202-4130",
+      "website": "https://local.yahoo.com/info-236192621-barlow-s-notary-oklahoma-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": true
+      },
+      "visitNotes": "Mobile notary services. Remote online notarizations are available through the Proof platform.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-236192621-barlow-s-notary-oklahoma-city/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Nichelle's Notary",
+      "area": "Oklahoma City · 73179",
+      "address": null,
+      "phone": "(405) 541-5955",
+      "website": "https://local.yahoo.com/info-237509741-nichelle-s-notary-oklahoma-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "The listing describes a 24-hour notary service available to travel to multiple cities around Oklahoma City.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-237509741-nichelle-s-notary-oklahoma-city/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Prestige Notary Services",
+      "area": "Oklahoma City · 73116",
+      "address": "6608 N Western Ave, Ste 3360, Oklahoma City, OK 73116",
+      "phone": "(405) 541-0670",
+      "website": "https://local.yahoo.com/info-239946480-prestige-notary-services-oklahoma-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "6:00 AM–8:30 AM, 5:30 PM–9:30 PM",
+        "tuesday": "6:00 AM–8:30 AM, 5:30 PM–9:30 PM",
+        "wednesday": "6:00 AM–8:30 AM, 5:30 PM–9:30 PM",
+        "thursday": "6:00 AM–8:30 AM, 5:30 PM–9:30 PM",
+        "friday": "6:00 AM–8:30 AM, 5:30 PM–9:30 PM",
+        "saturday": "7:00 AM–8:00 PM",
+        "sunday": "7:00 AM–8:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": false,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Offers notary services, loan signing and property inspections, including late evenings, weekends and holidays.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-239946480-prestige-notary-services-oklahoma-city/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Benson Notary & Signing",
+      "area": "Oklahoma City · 73159",
+      "address": null,
+      "phone": "(405) 824-7149",
+      "website": "https://local.yahoo.com/info-241263973-benson-notary-signing-oklahoma-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "5:00 PM–10:00 PM",
+        "tuesday": "Closed",
+        "wednesday": "Closed",
+        "thursday": "Closed",
+        "friday": "6:00 AM–10:00 PM",
+        "saturday": "6:00 AM–11:00 PM",
+        "sunday": "2:00 PM–8:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Based in South Oklahoma City; serves Oklahoma City, Moore, Norman and surrounding areas at homes, offices or public locations. Evening and weekend appointments are available.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-241263973-benson-notary-signing-oklahoma-city/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    }
+  ]
+}
