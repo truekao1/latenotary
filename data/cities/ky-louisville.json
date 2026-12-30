@@ -1,0 +1,588 @@
+{
+  "slug": "ky-louisville",
+  "city": "Louisville",
+  "citySlug": "louisville",
+  "state": "KY",
+  "stateName": "Kentucky",
+  "focus": "Louisville, Kentucky — notaries in Louisville or serving Louisville that publish evening, weekend or 24-hour availability",
+  "lastUpdated": "2026-12-29",
+  "intro": "This first Louisville page lists 16 notaries that publish evening, weekend or 24-hour availability, checked on December 29, 2026. The first six are also sourced from their own websites; the others rely on Yahoo Local for hours and contact details. If we could not verify a detail, we left it out. Call or text to confirm before you book.",
+  "listings": [
+    {
+      "name": "Signature Mobile Notary, LLC",
+      "area": "Serves Louisville and Jefferson County, Kentucky",
+      "address": "240 Whittington Pkwy STE 100, Louisville, KY 40222",
+      "phone": "(502) 835-8535",
+      "website": "https://signaturenotaryllc.com/",
+      "bookingUrl": "https://signaturenotaryllc.com/about-us/how-to-book-6986136",
+      "hours": {
+        "monday": "4:00 PM–9:00 PM",
+        "tuesday": "4:00 PM–9:00 PM",
+        "wednesday": "4:00 PM–9:00 PM",
+        "thursday": "4:00 PM–9:00 PM",
+        "friday": "8:00 AM–11:00 AM, 4:00 PM–9:00 PM",
+        "saturday": "9:00 AM–3:00 PM",
+        "sunday": "By appointment only",
+        "notes": "The official website's timetable marks Sunday Closed, but the same website says Sunday appointments are available on request. Every appointment request is confirmed by reply. Daytime hours may open up on holidays and school-out days."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Mobile visits to homes, offices, hospitals and nursing facilities. Kentucky only; does not travel to Indiana. Bring completed, unsigned documents and current government photo ID; all signers must be present.",
+      "feeNotes": "As listed on 2026-12-29: affidavits from $70; power of attorney $90; car titles $75; living trusts and living wills $70; parental consent for travel $40. Printing 25¢ per black-and-white page or 75¢ per color page, plus $2 per mile for travel. Final quote after the notary sees the documents.",
+      "sources": [
+        {
+          "label": "Signature Mobile Notary official website",
+          "url": "https://signaturenotaryllc.com/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Louisville Mobile Notary",
+      "area": "Serves Louisville, Jefferson County and surrounding communities",
+      "address": null,
+      "phone": "(502) 221-3509",
+      "website": "https://louisvillemobilenotary.com/",
+      "bookingUrl": "https://request.louisvillemobilenotary.com/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official website offers appointments seven days a week, including early mornings, evenings and weekends, depending on availability. Yahoo Local lists weekdays and Saturday 8:00 AM–5:00 PM and Sunday Closed; we follow the official website for availability."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "A service of The Embry Group. Travels to homes, offices, hospitals and assisted living facilities; also offers remote online notarization.",
+      "feeNotes": "As listed on 2026-12-29: mobile travel fees start at $25 and vary by location; notarization, printing and document delivery are additional.",
+      "sources": [
+        {
+          "label": "Louisville Mobile Notary official website",
+          "url": "https://louisvillemobilenotary.com/"
+        },
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-242021446-louisville-mobile-notary-louisville/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Notary Services by Torie",
+      "area": "St. Matthews, Jefferson County and surrounding areas",
+      "address": null,
+      "phone": "(502) 512-2104",
+      "website": "https://www.notarybytorie.com/",
+      "bookingUrl": "https://www.notarybytorie.com/schedule",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official website offers flexible scheduling, including evenings, weekends and after-hours service. It does not publish a daily timetable."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "In-person mobile notary at homes, offices, coffee shops, hospitals and nursing homes. The website says it currently provides in-person mobile services rather than online notarization. Call to ask about travel fees.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Notary Services by Torie official website",
+          "url": "https://www.notarybytorie.com/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Tiff's Mobile Notary Service",
+      "area": "Serves Louisville and surrounding counties",
+      "address": null,
+      "phone": "(502) 415-2334",
+      "website": "https://tiffsnotary.com/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official website advertises 24/7 availability and shows by-appointment hours. Yahoo Local lists Monday–Friday 6:30 AM–10:30 PM and Saturday–Sunday 9:00 AM–10:30 PM. Confirm your appointment before traveling."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary at residential addresses, businesses, nursing homes and hospitals, plus in-office services in Louisville.",
+      "feeNotes": "As listed on 2026-12-29: general mobile notary $65, with an additional fee for after-hours and holidays; general notary at office $25; mortgage signings $150. Commercial, nursing home and hospital visits incur an additional fee. The website says quoted prices are subject to change.",
+      "sources": [
+        {
+          "label": "Tiff's Mobile Notary Service official website",
+          "url": "https://tiffsnotary.com/"
+        },
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-223793615-tiff-s-mobile-notary-service-louisville/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Louisville Notary Service",
+      "area": "Serves Louisville",
+      "address": null,
+      "phone": "502-600-2141",
+      "website": "https://louisvillenotaryservice.com/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official website says it offers some 24/7 notary appointments and bills after-hours and weekends at an emergency rate. Yahoo Local lists the business as open 24 hours every day. Confirm availability directly."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Notary services, loan and legal document signings, and tax preparation. Yahoo Local describes it as a mobile service visiting homes, offices, nursing homes and assisted living.",
+      "feeNotes": "After-hours and weekend appointments are billed at an emergency rate; the amount is not published.",
+      "sources": [
+        {
+          "label": "Louisville Notary Service official website",
+          "url": "https://louisvillenotaryservice.com/"
+        },
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-211148329-louisville-notary-service-louisville/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Notary Choices",
+      "area": "Serves Jefferson County, Kentucky",
+      "address": null,
+      "phone": "(502) 419-7104",
+      "website": "https://notarychoices.com/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "9:00 AM–5:00 PM",
+        "tuesday": "9:00 AM–5:00 PM",
+        "wednesday": "9:00 AM–5:00 PM",
+        "thursday": "9:00 AM–5:00 PM",
+        "friday": "9:00 AM–5:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "9:00 AM–4:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": true
+      },
+      "visitNotes": "Mobile and in-person electronic notarization, plus remote online notarization. Handles loan documents, estate documents, title transfers and powers of attorney.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Notary Choices official website",
+          "url": "https://notarychoices.com/"
+        },
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-241380180-notary-choices-louisville/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "LR Duke Notary",
+      "area": "Louisville · 40208",
+      "address": null,
+      "phone": "(502) 819-0606",
+      "website": "https://local.yahoo.com/info-234806548-lr-duke-notary-louisville/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Describes itself as a 24-hour mobile notary public and loan signing agent; call or text if the listed time does not work.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-234806548-lr-duke-notary-louisville/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Black Ink Notary",
+      "area": "Louisville",
+      "address": null,
+      "phone": "(502) 632-9900",
+      "website": "https://local.yahoo.com/info-226571361-black-ink-notary-louisville/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary serving the Kentuckiana region.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-226571361-black-ink-notary-louisville/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "502 Mobile Notary",
+      "area": "Louisville · 40222",
+      "address": "1800 Herr Ln, Louisville, KY 40222",
+      "phone": "(502) 694-2806",
+      "website": "https://local.yahoo.com/info-232737310-502-mobile-notary-louisville/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "4:00 PM–8:00 PM",
+        "tuesday": "4:00 PM–8:00 PM",
+        "wednesday": "4:00 PM–8:00 PM",
+        "thursday": "4:00 PM–8:00 PM",
+        "friday": "4:00 PM–8:00 PM",
+        "saturday": "9:00 AM–8:00 PM",
+        "sunday": "12:00 PM–8:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Lists mortgage loan signings, wills, vehicle titles, powers of attorney and consent for traveling minors.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-232737310-502-mobile-notary-louisville/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "First Lady Notary",
+      "area": "Louisville · 40202",
+      "address": null,
+      "phone": "(502) 319-1904",
+      "website": "https://local.yahoo.com/info-241571241-first-lady-notary-louisville/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary services.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-241571241-first-lady-notary-louisville/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Russell Mobile Notary",
+      "area": "Louisville · 40219",
+      "address": null,
+      "phone": "(502) 232-8382",
+      "website": "https://local.yahoo.com/info-236172169-russell-mobile-notary-louisville/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "9:00 AM–9:00 PM",
+        "tuesday": "9:00 AM–9:00 PM",
+        "wednesday": "9:00 AM–9:00 PM",
+        "thursday": "9:00 AM–9:00 PM",
+        "friday": "9:00 AM–9:00 PM",
+        "saturday": "9:00 AM–9:00 PM",
+        "sunday": "10:00 AM–6:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-236172169-russell-mobile-notary-louisville/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "For You Notary",
+      "area": "Louisville · 40203",
+      "address": "508 S 18th St, Louisville, KY 40203",
+      "phone": "(502) 383-9379",
+      "website": "https://local.yahoo.com/info-229859840-for-you-notary-louisville/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "2:00 PM–8:00 PM",
+        "tuesday": "2:00 PM–8:00 PM",
+        "wednesday": "2:00 PM–8:00 PM",
+        "thursday": "2:00 PM–8:00 PM",
+        "friday": "2:00 PM–10:00 PM",
+        "saturday": "11:00 AM–10:00 PM",
+        "sunday": "2:00 PM–8:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary services.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-229859840-for-you-notary-louisville/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "The Notary Queen",
+      "area": "Louisville · 40216",
+      "address": null,
+      "phone": "(502) 644-5457",
+      "website": "https://local.yahoo.com/info-214829908-the-notary-queen-louisville/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "7:00 AM–9:00 PM",
+        "tuesday": "7:00 AM–9:00 PM",
+        "wednesday": "7:15 AM–9:00 PM",
+        "thursday": "7:00 AM–9:00 PM",
+        "friday": "7:00 AM–9:30 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "12:00 PM–4:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary that travels to homes, offices or care facilities.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-214829908-the-notary-queen-louisville/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Hall Family Notary",
+      "area": "Louisville · 40206",
+      "address": null,
+      "phone": "(502) 277-2771",
+      "website": "https://local.yahoo.com/info-234867303-hall-family-notary-louisville/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Offers mobile notary services 24/7 and comes to a location convenient for the customer.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-234867303-hall-family-notary-louisville/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Graycious Mobile Notary",
+      "area": "Louisville · 40215",
+      "address": null,
+      "phone": "(502) 631-7961",
+      "website": "https://local.yahoo.com/info-236472629-graycious-mobile-notary-louisville/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary for affidavits, mortgages and deeds, auto titles, trusts, wills and powers of attorney; lists services in English and Spanish.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-236472629-graycious-mobile-notary-louisville/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Expedited Notary",
+      "area": "Louisville · 40205",
+      "address": null,
+      "phone": "(502) 645-9244",
+      "website": "https://local.yahoo.com/info-236531251-expedited-notary-louisville/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Available outside standard business hours; can travel within Kentucky.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-236531251-expedited-notary-louisville/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    }
+  ]
+}
