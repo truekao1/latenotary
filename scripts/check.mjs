@@ -1,3 +1,4 @@
+import { checkPrivacy } from "./privacy.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -397,6 +398,8 @@ if (warnings.length) {
   console.log("Warnings:");
   warnings.forEach((w) => console.log("  -", w));
 }
+checkPrivacy(root, fail);
+
 if (errors.length) {
   console.error(`\n${errors.length} problem(s):`);
   errors.forEach((e) => console.error("  -", e));
