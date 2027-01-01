@@ -1,0 +1,409 @@
+{
+  "slug": "tn-memphis",
+  "city": "Memphis",
+  "citySlug": "memphis",
+  "state": "TN",
+  "stateName": "Tennessee",
+  "focus": "Memphis, Tennessee — notaries in Memphis or serving Memphis that publish evening, weekend or 24-hour availability",
+  "lastUpdated": "2026-12-31",
+  "intro": "This first Memphis page lists 11 notaries serving Memphis and, for some providers, nearby Shelby County communities that publish evening, weekend or 24-hour availability, checked on December 31, 2026. The first four are sourced primarily from their own websites; the others rely on Yahoo Local. If we could not verify a detail, we left it out. Call or text to confirm before you book.",
+  "listings": [
+    {
+      "name": "McDaniel's Mobile Notary Services",
+      "area": "Serving Memphis and surrounding areas",
+      "address": null,
+      "phone": "(901) 661-8793",
+      "website": "https://mcdanielsmobilenotary.com/",
+      "bookingUrl": "https://mcdanielsmobilenotary.com/",
+      "hours": {
+        "monday": "9:00 AM–6:00 PM",
+        "tuesday": "9:00 AM–6:00 PM",
+        "wednesday": "9:00 AM–6:00 PM",
+        "thursday": "9:00 AM–6:00 PM",
+        "friday": "9:00 AM–6:00 PM",
+        "saturday": "By appointment",
+        "sunday": "By appointment",
+        "notes": "The website offers flexible scheduling, including evenings, weekends and emergencies. Weekend service is by appointment only."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Meets customers at their location. Call or use the appointment form on the website to schedule.",
+      "feeNotes": "As listed on 2026-12-31: prices depend on mileage from the business’s base location and the number of documents. The website states a notary fee of $25.00 per stamp after 2 pages Monday–Friday and $30.00 per stamp after 2 pages on Saturday and Sunday; weekend services are subject to additional fees.",
+      "sources": [
+        {
+          "label": "McDaniel's Mobile Notary Services official website",
+          "url": "https://mcdanielsmobilenotary.com/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Last Second Notary",
+      "area": "Memphis, Germantown, Collierville, Bartlett and other areas of West Tennessee and Eastern Arkansas",
+      "address": null,
+      "phone": "(901) 596-2336",
+      "website": "https://lastsecondnotary.com/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "8:00 AM–8:00 PM",
+        "tuesday": "8:00 AM–8:00 PM",
+        "wednesday": "8:00 AM–8:00 PM",
+        "thursday": "8:00 AM–8:00 PM",
+        "friday": "8:00 AM–8:00 PM",
+        "saturday": "8:00 AM–4:00 PM",
+        "sunday": "8:00 AM–4:00 PM",
+        "notes": "Hours are from the official website. Yahoo Local lists the business as open 24 hours every day; the official website’s hours are used here. The Yahoo Local listing also mentions same-day, weekend and after-hours appointments."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Mobile appointments at homes, offices, hospitals, nursing homes and jails.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Last Second Notary official website",
+          "url": "https://lastsecondnotary.com/"
+        },
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-190524686-last-second-notary-memphis/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "MsKay The Notary",
+      "area": "Memphis, Tennessee",
+      "address": null,
+      "phone": "(901) 215-7297",
+      "website": "https://www.mktn.org/",
+      "bookingUrl": "https://calendly.com/mskaywealthsolutions/mobile-remote-online-notary",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "By appointment",
+        "sunday": "By appointment",
+        "notes": "The website offers flexible scheduling with evenings and weekends available; it does not publish specific daily hours."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "Travels to homes, offices, hospitals, nursing homes or jails; also offers remote online notarization.",
+      "feeNotes": "As listed on 2026-12-31: travel fees apply based on distance; no fee amounts are published.",
+      "sources": [
+        {
+          "label": "MsKay The Notary official website",
+          "url": "https://www.mktn.org/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Tabor Notary Services",
+      "area": "Memphis metro area",
+      "address": null,
+      "phone": "(901) 801-0864",
+      "website": "https://www.taboronlinenotary.com/home",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Closed",
+        "tuesday": "Closed",
+        "wednesday": "Closed",
+        "thursday": "Closed",
+        "friday": "Closed",
+        "saturday": "8:00 AM–3:00 PM",
+        "sunday": "Closed",
+        "notes": "The official contact page lists only Saturday, 8:00 AM–3:00 PM, and marks the other days closed. The official FAQ separately gives Monday–Friday, 8:00 AM–12:00 PM CST, as a time to call about problems with a notarization. Confirm an appointment before booking."
+      },
+      "flags": {
+        "evenings": false,
+        "saturday": true,
+        "sunday": false,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "On-site notarization at homes, offices, hospitals, nursing homes, assisted living facilities, jails and detention centers; remote online notarization is also offered.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Tabor Notary Services official website",
+          "url": "https://www.taboronlinenotary.com/home"
+        },
+        {
+          "label": "Tabor Notary Services contact page",
+          "url": "https://www.taboronlinenotary.com/contact"
+        },
+        {
+          "label": "Tabor Notary Services FAQ",
+          "url": "https://www.taboronlinenotary.com/faq"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Shar Mobile Notary",
+      "area": "Memphis (38115)",
+      "address": "2838 Hickory Hill Rd, Unit 28, Memphis, TN 38115",
+      "phone": "(901) 697-1126",
+      "website": "https://local.yahoo.com/info-240602762-shar-mobile-notary-memphis/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 Hours",
+        "tuesday": "Open 24 Hours",
+        "wednesday": "Open 24 Hours",
+        "thursday": "Open 24 Hours",
+        "friday": "Open 24 Hours",
+        "saturday": "Open 24 Hours",
+        "sunday": "Open 24 Hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Travels to homes, offices, hospitals, nursing facilities and public locations. Evening and weekend appointments are available.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-240602762-shar-mobile-notary-memphis/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Grand Finale Mobile Notary Services",
+      "area": "Memphis (38184)",
+      "address": null,
+      "phone": "(901) 232-8591",
+      "website": "https://local.yahoo.com/info-224584295-grand-finale-mobile-notary-services-memphis/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 Hours",
+        "tuesday": "Open 24 Hours",
+        "wednesday": "Open 24 Hours",
+        "thursday": "Open 24 Hours",
+        "friday": "Open 24 Hours",
+        "saturday": "Open 24 Hours",
+        "sunday": "Open 24 Hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary for deeds, powers of attorney, trusts and other documents; also offers jail and hospital notarizations.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-224584295-grand-finale-mobile-notary-services-memphis/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Principle Mobile Notary",
+      "area": "Greater Memphis area",
+      "address": null,
+      "phone": "(901) 308-8376",
+      "website": "https://local.yahoo.com/info-228761368-principle-mobile-notary-memphis/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "6:00 AM–10:00 PM",
+        "tuesday": "6:00 AM–10:00 PM",
+        "wednesday": "6:00 AM–10:00 PM",
+        "thursday": "6:00 AM–10:00 PM",
+        "friday": "6:00 AM–10:00 PM",
+        "saturday": "8:00 AM–8:00 PM",
+        "sunday": "10:00 AM–8:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary service throughout the Greater Memphis area.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-228761368-principle-mobile-notary-memphis/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Clarks Mobile Notary",
+      "area": "Memphis (38133)",
+      "address": null,
+      "phone": "(901) 351-4622",
+      "website": "https://local.yahoo.com/info-227225336-clarks-mobile-notary-memphis/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "6:00 AM–7:00 PM",
+        "tuesday": "6:00 AM–7:00 PM",
+        "wednesday": "6:00 AM–7:00 PM",
+        "thursday": "6:00 AM–7:00 PM",
+        "friday": "6:00 AM–7:00 PM",
+        "saturday": "6:00 AM–4:00 PM",
+        "sunday": "6:00 AM–4:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Listed as a mobile notary. Confirm appointment details directly.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-227225336-clarks-mobile-notary-memphis/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Bluff City Notary",
+      "area": "Memphis and surrounding areas",
+      "address": null,
+      "phone": "(901) 206-2634",
+      "website": "https://local.yahoo.com/info-236725630-bluff-city-notary-memphis/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "9:00 AM–8:00 PM",
+        "tuesday": "9:00 AM–8:00 PM",
+        "wednesday": "9:00 AM–8:00 PM",
+        "thursday": "9:00 AM–8:00 PM",
+        "friday": "9:00 AM–8:00 PM",
+        "saturday": "8:00 AM–9:00 PM",
+        "sunday": "9:00 AM–8:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Mobile notaries come to your preferred location, such as a home, office or coffee shop.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-236725630-bluff-city-notary-memphis/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Commoncents Notary",
+      "area": "Memphis and Shelby County",
+      "address": null,
+      "phone": "(901) 422-1098",
+      "website": "https://local.yahoo.com/info-238784081-commoncents-notary-memphis/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 Hours",
+        "tuesday": "Open 24 Hours",
+        "wednesday": "Open 24 Hours",
+        "thursday": "Open 24 Hours",
+        "friday": "Open 24 Hours",
+        "saturday": "Open 24 Hours",
+        "sunday": "Open 24 Hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary services in Memphis and Shelby County, including wills, powers of attorney and contracts.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-238784081-commoncents-notary-memphis/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Reeds Notary",
+      "area": "Memphis (38112)",
+      "address": null,
+      "phone": "(901) 603-1576",
+      "website": "https://local.yahoo.com/info-240917664-reeds-notary-memphis/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 Hours",
+        "tuesday": "Open 24 Hours",
+        "wednesday": "Open 24 Hours",
+        "thursday": "Open 24 Hours",
+        "friday": "Open 24 Hours",
+        "saturday": "Open 24 Hours",
+        "sunday": "Open 24 Hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "The listing describes Reeds Notary as a mobile notary service available 24/7.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-240917664-reeds-notary-memphis/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    }
+  ]
+}
