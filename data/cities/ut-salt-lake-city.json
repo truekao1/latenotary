@@ -1,0 +1,510 @@
+{
+  "slug": "ut-salt-lake-city",
+  "city": "Salt Lake City",
+  "citySlug": "salt-lake-city",
+  "state": "UT",
+  "stateName": "Utah",
+  "focus": "Salt Lake City, Utah — mobile notaries in Salt Lake City or serving Salt Lake City that publish evening, weekend or 24-hour availability",
+  "lastUpdated": "2027-01-01",
+  "intro": "This first Salt Lake City page lists 14 notaries serving Salt Lake City and, for some providers, the wider Wasatch Front that publish evening, weekend or 24-hour availability, checked on January 1, 2027. The first five include information from their own websites; the others rely on Yahoo Local. If we could not verify a detail, we left it out. Confirm availability before you book.",
+  "listings": [
+    {
+      "name": "Salt Lake City Notary Services",
+      "area": "Salt Lake City and Salt Lake County",
+      "address": null,
+      "phone": "(385) 244-4928",
+      "website": "https://www.slcnotaryservices.com/",
+      "bookingUrl": "https://www.slcnotaryservices.com/mobile-notary-services",
+      "hours": {
+        "monday": "10:30 AM–7:00 PM",
+        "tuesday": "10:30 AM–7:00 PM",
+        "wednesday": "10:30 AM–7:00 PM",
+        "thursday": "10:30 AM–7:00 PM",
+        "friday": "10:30 AM–7:00 PM",
+        "saturday": "10:30 AM–8:00 PM",
+        "sunday": "10:30 AM–8:00 PM",
+        "notes": "Hours from the official website. Yahoo Local lists different hours; we use the official website. Online appointments only."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": true
+      },
+      "visitNotes": "Mobile-only service with no office. Schedule online; the website says phone service is available for customers only.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Salt Lake City Notary Services official website",
+          "url": "https://www.slcnotaryservices.com/"
+        },
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-224228138-salt-lake-city-notary-services-salt-lake-city/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Wasatch Seal Notary",
+      "area": "Salt Lake City and the Wasatch Front",
+      "address": null,
+      "phone": "(801) 792-2088",
+      "website": "https://www.wasatchsealnotary.com/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Available 24/7",
+        "tuesday": "Available 24/7",
+        "wednesday": "Available 24/7",
+        "thursday": "Available 24/7",
+        "friday": "Available 24/7",
+        "saturday": "Available 24/7",
+        "sunday": "Available 24/7",
+        "notes": "The official website says the service is available 24/7. Call, text or email to check current availability."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Travels to customers, including hospitals and care facilities, for medical powers of attorney and directives.",
+      "feeNotes": "As listed on 2027-01-01: real estate loans from $135; power of attorney from $75; wills and trusts from $150. Call or text for a quote.",
+      "sources": [
+        {
+          "label": "Wasatch Seal Notary official website",
+          "url": "https://www.wasatchsealnotary.com/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Kay Notary & Business Services LLC",
+      "area": "Salt Lake City and communities across Utah",
+      "address": "220 W 300 N, #4, Salt Lake City, UT 84103",
+      "phone": "(801) 949-5169",
+      "website": "https://www.kaynotary.com/",
+      "bookingUrl": "https://outlook.office.com/book/KayNotaryBusinessServicesLLC1@kaynotary.com/?ismsaljsauthenabled=true",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "notes": "Regular hours are from Yahoo Local. The official website says same-day, evening, weekend and emergency appointments may be available by confirmation."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "Mobile service at homes, offices, hospitals, care facilities and hotels, plus office and remote online notarization. The website says remote notarization is available for eligible documents after current credentials and approved-platform readiness are confirmed.",
+      "feeNotes": "As listed on 2027-01-01: mobile notarization up to $10 per permitted act plus 72.5¢ per business mile; office notary $10 maximum per signature/act; online notary up to $25 per permitted remote item; loan signing packages from $125.",
+      "sources": [
+        {
+          "label": "Kay Notary & Business Services official website",
+          "url": "https://www.kaynotary.com/"
+        },
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-241779523-kay-notary-business-services-salt-lake-city/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Anderson Attorney Services",
+      "area": "Salt Lake City and throughout Utah",
+      "address": "2174 S. Main St., Salt Lake City, UT 84115",
+      "phone": "(801) 773-8220",
+      "website": "https://www.andersonattorneyservices.com/services/mobile-notary",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "By appointment",
+        "sunday": "By appointment",
+        "notes": "The official website offers evening and weekend mobile notary appointments but does not publish specific daily hours."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary service for attorneys, law firms and others; travels to offices, homes, hospitals, care facilities and courthouses.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Anderson Attorney Services mobile notary page",
+          "url": "https://www.andersonattorneyservices.com/services/mobile-notary"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Mountain West Notary",
+      "area": "Serving Salt Lake City and Northern Utah",
+      "address": null,
+      "phone": "(925) 813-8039",
+      "website": "https://darylrogersnotary.com/services",
+      "bookingUrl": "https://darylrogersnotary.com/contact",
+      "hours": {
+        "monday": "8:00 AM–10:00 PM",
+        "tuesday": "8:00 AM–10:00 PM",
+        "wednesday": "8:00 AM–10:00 PM",
+        "thursday": "8:00 AM–10:00 PM",
+        "friday": "8:00 AM–10:00 PM",
+        "saturday": "8:00 AM–10:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Hours from the official website. After-hours appointments are available upon request."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Travels to homes, offices, hospitals or coffee shops. Does not currently offer online notarization. Bring your own witness if one is needed.",
+      "feeNotes": "As listed on 2027-01-01: travel fees may apply based on location.",
+      "sources": [
+        {
+          "label": "Mountain West Notary official services page",
+          "url": "https://darylrogersnotary.com/services"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Happy Valley Mobile Notary",
+      "area": "Salt Lake City (84115)",
+      "address": "1817 S Main St, Salt Lake City, UT 84115",
+      "phone": "(801) 441-2528",
+      "website": "https://local.yahoo.com/info-231954524-happy-valley-mobile-notary-salt-lake-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "8:00 AM–8:00 PM",
+        "tuesday": "8:00 AM–8:00 PM",
+        "wednesday": "8:00 AM–8:00 PM",
+        "thursday": "8:00 AM–8:00 PM",
+        "friday": "8:00 AM–8:00 PM",
+        "saturday": "8:00 AM–8:00 PM",
+        "sunday": "10:00 AM–8:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary and loan signing agent services.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-231954524-happy-valley-mobile-notary-salt-lake-city/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "All Things Notary",
+      "area": "Downtown Salt Lake City (84102)",
+      "address": "515 E 100 S, Salt Lake City, UT 84102",
+      "phone": "(815) 636-2522",
+      "website": "https://local.yahoo.com/info-240755153-all-things-notary-salt-lake-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "6:30 AM–11:00 PM",
+        "tuesday": "6:30 AM–11:00 PM",
+        "wednesday": "6:30 AM–11:00 PM",
+        "thursday": "6:30 AM–11:00 PM",
+        "friday": "6:30 AM–11:00 PM",
+        "saturday": "6:30 AM–11:00 PM",
+        "sunday": "6:30 AM–11:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": true
+      },
+      "visitNotes": "Located in the lobby of Arbor 515. Also offers mobile visits, including medical facilities and jails, and remote online notarization. Call or text for an appointment.",
+      "feeNotes": "As listed on 2027-01-01: an additional fee applies to late-night and early-morning appointments; the amount is not published.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-240755153-all-things-notary-salt-lake-city/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Utah Nomad Notary",
+      "area": "Salt Lake City (84123)",
+      "address": null,
+      "phone": "(385) 229-0818",
+      "website": "https://local.yahoo.com/info-235520682-utah-nomad-notary-salt-lake-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "9:00 AM–9:30 PM",
+        "tuesday": "9:00 AM–9:30 PM",
+        "wednesday": "9:00 AM–9:30 PM",
+        "thursday": "9:00 AM–9:30 PM",
+        "friday": "9:00 AM–9:30 PM",
+        "saturday": "12:00 PM–9:30 PM",
+        "sunday": "12:00 PM–4:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": true
+      },
+      "visitNotes": "Offers mobile notary services and remote online notarization.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-235520682-utah-nomad-notary-salt-lake-city/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Nancy's Notary on the Go",
+      "area": "Salt Lake City (84116)",
+      "address": null,
+      "phone": "(801) 769-6977",
+      "website": "https://local.yahoo.com/info-239256040-nancy-s-notary-on-the-go-salt-lake-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 Hours",
+        "tuesday": "Open 24 Hours",
+        "wednesday": "Open 24 Hours",
+        "thursday": "Open 24 Hours",
+        "friday": "Open 24 Hours",
+        "saturday": "Open 24 Hours",
+        "sunday": "Open 24 Hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary that travels to the customer 24 hours a day, seven days a week, including holidays.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-239256040-nancy-s-notary-on-the-go-salt-lake-city/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Mobile Notary and Signing Agent Services",
+      "area": "Salt Lake City (84118)",
+      "address": null,
+      "phone": "(385) 210-5000",
+      "website": "https://local.yahoo.com/info-232293710-mobile-notary-and-signing-agent-services-salt-lake-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 Hours",
+        "tuesday": "Open 24 Hours",
+        "wednesday": "Open 24 Hours",
+        "thursday": "Open 24 Hours",
+        "friday": "Open 24 Hours",
+        "saturday": "Open 24 Hours",
+        "sunday": "Open 24 Hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": true,
+        "ron": false
+      },
+      "visitNotes": "Travels to customers' homes, offices, hospitals and care facilities; advertises 24/7 availability.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-232293710-mobile-notary-and-signing-agent-services-salt-lake-city/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "LCS Concierge Services",
+      "area": "Salt Lake City (84118)",
+      "address": null,
+      "phone": "(801) 288-2399",
+      "website": "https://local.yahoo.com/info-237001955-lcs-concierge-services-salt-lake-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 Hours",
+        "tuesday": "Open 24 Hours",
+        "wednesday": "Open 24 Hours",
+        "thursday": "Open 24 Hours",
+        "friday": "Open 24 Hours",
+        "saturday": "Open 24 Hours",
+        "sunday": "Open 24 Hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "24-hour mobile notary service, also offering apostille services.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-237001955-lcs-concierge-services-salt-lake-city/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Black Diamond Signature Services",
+      "area": "Salt Lake County; Weber County to Utah County",
+      "address": null,
+      "phone": "(801) 656-8625",
+      "website": "https://local.yahoo.com/info-234387895-black-diamond-signature-services-salt-lake-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "11:00 AM–3:00 PM",
+        "sunday": "Closed",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": false,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Mobile notary based in Salt Lake County, offering loan document notarizations, powers of attorney and other notarizations.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-234387895-black-diamond-signature-services-salt-lake-city/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Notarized by Kym",
+      "area": "Greater Salt Lake City area",
+      "address": null,
+      "phone": "(801) 441-0011",
+      "website": "https://local.yahoo.com/info-238882406-notarized-by-kym-salt-lake-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "9:00 AM–10:00 PM",
+        "tuesday": "9:00 AM–10:00 PM",
+        "wednesday": "9:00 AM–10:00 PM",
+        "thursday": "9:00 AM–10:00 PM",
+        "friday": "9:00 AM–10:00 PM",
+        "saturday": "10:00 AM–10:00 PM",
+        "sunday": "10:00 AM–10:00 PM",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": true
+      },
+      "visitNotes": "Mobile notary and notary signing agent in the Greater SLC area; the listing mentions in-person electronic and remote online notarizations (IPENs and RONs).",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-238882406-notarized-by-kym-salt-lake-city/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Signed by Sugar",
+      "area": "Salt Lake, Utah, Weber and Davis counties",
+      "address": null,
+      "phone": "(801) 432-0458",
+      "website": "https://local.yahoo.com/info-233214844-signed-by-sugar-salt-lake-city/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "Open 24 Hours",
+        "tuesday": "Open 24 Hours",
+        "wednesday": "Open 24 Hours",
+        "thursday": "Open 24 Hours",
+        "friday": "Open 24 Hours",
+        "saturday": "Open 24 Hours",
+        "sunday": "Open 24 Hours",
+        "notes": "Hours from the Yahoo Local listing. Confirm availability before booking."
+      },
+      "flags": {
+        "evenings": true,
+        "saturday": true,
+        "sunday": true,
+        "mobile": true,
+        "hospitalJail": false,
+        "ron": false
+      },
+      "visitNotes": "Comes to the customer and offers notarizations, apostille and courier services.",
+      "feeNotes": "Fees not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Yahoo Local listing",
+          "url": "https://local.yahoo.com/info-233214844-signed-by-sugar-salt-lake-city/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    }
+  ]
+}
